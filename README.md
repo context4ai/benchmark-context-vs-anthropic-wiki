@@ -1,6 +1,6 @@
 # Context vs. Anthropic Wiki on the Same Dataset
 
-**[Benchmark website](https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/)** · **[Knowledge site built by Context](https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/kb/)** · English / 中文
+**[Benchmark website](https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/)** · **[Knowledge site built by Context](https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/kb/)**
 
 Two ways of turning the same documents into a knowledge base for agents, compared on the same questions, the same models and the same judge.
 **Accuracy is level on this question set. With Haiku, Context answers cost 31% less and arrive about 8.5 s sooner.**
