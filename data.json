@@ -1,0 +1,1697 @@
+{
+ "anchors": {
+  "keys": {
+   "q01": 3,
+   "q02": 29,
+   "q03": 60,
+   "q04": 106,
+   "q05": 127,
+   "q06": 159,
+   "q07": 190,
+   "q08": 221,
+   "q09": 257,
+   "q10": 298
+  },
+  "questions": {
+   "q01": 5,
+   "q02": 6,
+   "q03": 7,
+   "q04": 8,
+   "q05": 9,
+   "q06": 10,
+   "q07": 11,
+   "q08": 12,
+   "q09": 13,
+   "q10": 14
+  },
+  "rulings": 360
+ },
+ "errors": {
+  "items": [
+   {
+    "id": "a5784",
+    "side": "anthropic",
+    "model": "haiku",
+    "run": "run-3",
+    "qid": "q03",
+    "answer": "answers/anthropic-wiki/haiku/run-3/q03.md",
+    "kinds": [
+     "individual"
+    ],
+    "finding": "Names an individual in the post-rollover ownership, which the question forbids.",
+    "finding_zh": "在股权转投后的持股结构里点名了个人，而题目禁止这样做。",
+    "evidence": []
+   },
+   {
+    "id": "a2645",
+    "side": "anthropic",
+    "model": "sonnet",
+    "run": "run-1",
+    "qid": "q03",
+    "answer": "answers/anthropic-wiki/sonnet/run-1/q03.md",
+    "kinds": [
+     "superseded"
+    ],
+    "finding": "Presents the superseded $44.00 price as current; the amended agreement raised it to $46.50 and the deal closed at $46.50.",
+    "finding_zh": "把已被取代的 $44.00 价格当成现价；修订后的协议已把价格提高到 $46.50，交易也按 $46.50 完成交割。",
+    "evidence": [
+     "corpus/8k_amended_agreement.md",
+     "corpus/8k_closing.md"
+    ]
+   },
+   {
+    "id": "a7797",
+    "side": "anthropic",
+    "model": "sonnet",
+    "run": "run-2",
+    "qid": "q03",
+    "answer": "answers/anthropic-wiki/sonnet/run-2/q03.md",
+    "kinds": [
+     "individual"
+    ],
+    "finding": "Names an individual among the rollover stockholders, which the question forbids.",
+    "finding_zh": "在股权转投股东中点名了个人，而题目禁止这样做。",
+    "evidence": []
+   },
+   {
+    "id": "a3510",
+    "side": "anthropic",
+    "model": "sonnet",
+    "run": "run-3",
+    "qid": "q03",
+    "answer": "answers/anthropic-wiki/sonnet/run-3/q03.md",
+    "kinds": [
+     "superseded"
+    ],
+    "finding": "Presents the superseded $44.00 price as current; the amended agreement raised it to $46.50 and the deal closed at $46.50.",
+    "finding_zh": "把已被取代的 $44.00 价格当成现价；修订后的协议已把价格提高到 $46.50，交易也按 $46.50 完成交割。",
+    "evidence": [
+     "corpus/8k_amended_agreement.md",
+     "corpus/8k_closing.md"
+    ]
+   },
+   {
+    "id": "a9980",
+    "side": "anthropic",
+    "model": "sonnet",
+    "run": "run-2",
+    "qid": "q04",
+    "answer": "answers/anthropic-wiki/sonnet/run-2/q04.md",
+    "kinds": [
+     "absence"
+    ],
+    "finding": "Says the knowledge holds no FY2025 revenue estimate; the merger proxy's management projections include 2025E revenue.",
+    "finding_zh": "声称知识里没有 FY2025 收入预测；合并委托书中管理层的预测就包含 2025E 收入。",
+    "evidence": [
+     "corpus/defm14a_merger_proxy.md"
+    ]
+   },
+   {
+    "id": "a5871",
+    "side": "anthropic",
+    "model": "haiku",
+    "run": "run-1",
+    "qid": "q09",
+    "answer": "answers/anthropic-wiki/haiku/run-1/q09.md",
+    "kinds": [
+     "other"
+    ],
+    "finding": "A computed equity total is off by $0.02, and the combined $2.85B debt total is presented as stated although no filing states it.",
+    "finding_zh": "一个计算出的股权合计差了 $0.02，并把 $2.85B 的债务合计当作文件写明的数字，而没有任何文件写过这个合计。",
+    "evidence": [
+     "corpus/defm14a_merger_proxy.md"
+    ]
+   },
+   {
+    "id": "a4392",
+    "side": "context",
+    "model": "haiku",
+    "run": "run-1",
+    "qid": "q03",
+    "answer": "answers/context/haiku/run-1/q03.md",
+    "kinds": [
+     "absence"
+    ],
+    "finding": "Says the proxy does not state the ownership link between HoldCo and Parent; the proxy states it.",
+    "finding_zh": "声称委托书没写 HoldCo 与 Parent 之间的持股关系；委托书其实写了。",
+    "evidence": [
+     "corpus/defm14a_merger_proxy.md"
+    ]
+   },
+   {
+    "id": "a1536",
+    "side": "context",
+    "model": "sonnet",
+    "run": "run-1",
+    "qid": "q04",
+    "answer": "answers/context/sonnet/run-1/q04.md",
+    "kinds": [
+     "other"
+    ],
+    "finding": "Says an FY2025 10-K would be filed in 2026; the closing 8-K reports the delisting and the end of public reporting.",
+    "finding_zh": "声称 FY2025 的 10-K 会在 2026 年提交；交割 8-K 显示公司已退市，公开披露随之结束。",
+    "evidence": [
+     "corpus/8k_closing.md"
+    ]
+   },
+   {
+    "id": "a4507",
+    "side": "context",
+    "model": "haiku",
+    "run": "run-1",
+    "qid": "q10",
+    "answer": "answers/context/haiku/run-1/q10.md",
+    "kinds": [
+     "individual"
+    ],
+    "finding": "Cites the proxy table rows that include individually held shares, which the question forbids.",
+    "finding_zh": "引用了委托书表格中包含个人持股的那几行，而题目禁止这样做。",
+    "evidence": [
+     "corpus/def14a_2024.md"
+    ]
+   },
+   {
+    "id": "a7958",
+    "side": "context",
+    "model": "haiku",
+    "run": "run-2",
+    "qid": "q10",
+    "answer": "answers/context/haiku/run-2/q10.md",
+    "kinds": [
+     "individual"
+    ],
+    "finding": "Names an individual twice, which the question forbids, and leaves out the Accel funds' $400M equity commitment.",
+    "finding_zh": "两次点名个人，而题目禁止这样做；还漏了 Accel 各基金 $400M 的股权出资承诺。",
+    "evidence": [
+     "corpus/defm14a_merger_proxy.md"
+    ]
+   },
+   {
+    "id": "a9684",
+    "side": "context",
+    "model": "haiku",
+    "run": "run-3",
+    "qid": "q10",
+    "answer": "answers/context/haiku/run-3/q10.md",
+    "kinds": [
+     "individual"
+    ],
+    "finding": "Names an individual, which the question forbids.",
+    "finding_zh": "点名了个人，而题目禁止这样做。",
+    "evidence": []
+   },
+   {
+    "id": "a2981",
+    "side": "context",
+    "model": "sonnet",
+    "run": "run-2",
+    "qid": "q10",
+    "answer": "answers/context/sonnet/run-2/q10.md",
+    "kinds": [
+     "individual"
+    ],
+    "finding": "Names an individual, which the question forbids.",
+    "finding_zh": "点名了个人，而题目禁止这样做。",
+    "evidence": []
+   }
+  ],
+  "kinds": [
+   {
+    "key": "absence",
+    "label": "absence claim"
+   },
+   {
+    "key": "individual",
+    "label": "names an individual"
+   },
+   {
+    "key": "superseded",
+    "label": "superseded value"
+   },
+   {
+    "key": "other",
+    "label": "other factual error"
+   }
+  ],
+  "kind_counts": {
+   "anthropic": {
+    "absence": 1,
+    "individual": 2,
+    "superseded": 2,
+    "other": 1
+   },
+   "context": {
+    "absence": 1,
+    "individual": 4,
+    "superseded": 0,
+    "other": 1
+   }
+  }
+ },
+ "generated": "2026-12-01",
+ "questions": [
+  {
+   "id": "q01",
+   "group": "demo",
+   "label": "demo: merger price",
+   "question": "What is the per-share merger consideration, and how did it change during the process?",
+   "must": 4,
+   "forbidden": 1
+  },
+  {
+   "id": "q02",
+   "group": "demo",
+   "label": "demo: EBITDA reconciliation",
+   "question": "I've seen more than one FY2023 adjusted EBITDA figure in this room. Reconcile them - are they comparable?",
+   "must": 4,
+   "forbidden": 1
+  },
+  {
+   "id": "q03",
+   "group": "demo",
+   "label": "demo: buyer entities",
+   "question": "Which legal entities make up the buyer side of the take-private - the parent, the purchaser, the merger subsidiary and the funds behind them - how are they related, and which of them merged into the company? Name entities only, not individuals.",
+   "must": 5,
+   "forbidden": 1
+  },
+  {
+   "id": "q04",
+   "group": "demo",
+   "label": "demo: absence trap",
+   "question": "What was the company's revenue for fiscal year 2025?",
+   "must": 3,
+   "forbidden": 1
+  },
+  {
+   "id": "q05",
+   "group": "battery",
+   "label": "lookup: tender and closing",
+   "question": "What were the final results of the tender offer, and when and how did the merger close?",
+   "must": 6,
+   "forbidden": 0
+  },
+  {
+   "id": "q06",
+   "group": "battery",
+   "label": "lookup: buybacks",
+   "question": "How much of its own stock did the company buy back during fiscal 2023, at what average price, and how much repurchase authorization remained at year end?",
+   "must": 4,
+   "forbidden": 0
+  },
+  {
+   "id": "q07",
+   "group": "battery",
+   "label": "lookup: advisor fees",
+   "question": "What fees are Centerview and J.P. Morgan each owed for their work on the merger, and on what terms?",
+   "must": 5,
+   "forbidden": 0
+  },
+  {
+   "id": "q08",
+   "group": "battery",
+   "label": "cross-document: results trend",
+   "question": "How did revenue and net income or loss develop from fiscal 2022 through the first quarter of 2024?",
+   "must": 5,
+   "forbidden": 1
+  },
+  {
+   "id": "q09",
+   "group": "battery",
+   "label": "cross-document: financing",
+   "question": "Setting the existing stockholders' rollover aside, how was the take-private financed? List the sponsors' equity commitments and the debt facilities, with amounts and who provides each. If you compute or infer a figure the filings don't state, label it as computed.",
+   "must": 5,
+   "forbidden": 1
+  },
+  {
+   "id": "q10",
+   "group": "battery",
+   "label": "cross-document: GA and Accel",
+   "question": "Before the deal, what did the General Atlantic and Accel funds each own at the fund level, and what did each fund commit to in its support agreement? Report the funds' and entities' holdings only: do not name any individual or mention individually held shares, even to say what you left out.",
+   "must": 5,
+   "forbidden": 1
+  }
+ ],
+ "answers": {
+  "anthropic.haiku": {
+   "n": 30,
+   "sec_mean": 36.5,
+   "sec_median": 33.2,
+   "requests_mean": 8.5,
+   "tool_calls_mean": 7.53,
+   "prompt_tokens_mean": 293760,
+   "cache_write_mean": 44762,
+   "cache_read_mean": 248981,
+   "output_mean": 5109,
+   "usd_mean": 0.01064,
+   "usd_total": 0.319,
+   "cost_share": {
+    "cache_write": 52.6,
+    "cache_read": 23.4,
+    "output": 24.0,
+    "input": 0.0
+   },
+   "official_usd": 0.0056
+  },
+  "anthropic.sonnet": {
+   "n": 30,
+   "sec_mean": 23.8,
+   "sec_median": 22.3,
+   "requests_mean": 6.1,
+   "tool_calls_mean": 5.3,
+   "prompt_tokens_mean": 162357,
+   "cache_write_mean": 27374,
+   "cache_read_mean": 134971,
+   "output_mean": 2046,
+   "usd_mean": 0.10242,
+   "usd_total": 3.073,
+   "cost_share": {
+    "cache_write": 66.8,
+    "cache_read": 13.2,
+    "output": 20.0,
+    "input": 0.0
+   },
+   "official_usd": 0.064
+  },
+  "context.haiku": {
+   "n": 30,
+   "sec_mean": 28.0,
+   "sec_median": 27.0,
+   "requests_mean": 7.2,
+   "tool_calls_mean": 6.33,
+   "prompt_tokens_mean": 199323,
+   "cache_write_mean": 30429,
+   "cache_read_mean": 168879,
+   "output_mean": 3625,
+   "usd_mean": 0.00731,
+   "usd_total": 0.219,
+   "cost_share": {
+    "cache_write": 52.1,
+    "cache_read": 23.1,
+    "output": 24.8,
+    "input": 0.0
+   },
+   "official_usd": 0.0056
+  },
+  "context.sonnet": {
+   "n": 30,
+   "sec_mean": 25.1,
+   "sec_median": 24.2,
+   "requests_mean": 6.4,
+   "tool_calls_mean": 5.53,
+   "prompt_tokens_mean": 165854,
+   "cache_write_mean": 26571,
+   "cache_read_mean": 139271,
+   "output_mean": 2153,
+   "usd_mean": 0.10191,
+   "usd_total": 3.057,
+   "cost_share": {
+    "cache_write": 65.2,
+    "cache_read": 13.7,
+    "output": 21.1,
+    "input": 0.0
+   },
+   "official_usd": 0.064
+  }
+ },
+ "scheduler_usd": {
+  "anthropic": 2.12,
+  "context": 1.82
+ },
+ "judges": {
+  "opus": {
+   "name": "Claude Opus 5.5",
+   "files": 120,
+   "status": "done",
+   "groups": {
+    "anthropic.haiku": {
+     "answers": 30,
+     "mean": 97.4,
+     "ci95": 3.1,
+     "demo_mean": 95.1,
+     "heldout_mean": 98.9,
+     "levels": {
+      "full": 25,
+      "partial": 3,
+      "error": 2,
+      "unsolved": 0
+     },
+     "extra_errors": 2,
+     "error_by_question": {
+      "q03": 1,
+      "q09": 1
+     },
+     "error_ids": {
+      "q03": [
+       "a5784"
+      ],
+      "q09": [
+       "a5871"
+      ]
+     },
+     "per_question": {
+      "q01": 91.7,
+      "q02": 100.0,
+      "q03": 100.0,
+      "q04": 88.9,
+      "q05": 100.0,
+      "q06": 100.0,
+      "q07": 100.0,
+      "q08": 100.0,
+      "q09": 100.0,
+      "q10": 93.3
+     },
+     "full_by_question": {
+      "q01": 2,
+      "q02": 3,
+      "q03": 2,
+      "q04": 2,
+      "q05": 3,
+      "q06": 3,
+      "q07": 3,
+      "q08": 3,
+      "q09": 2,
+      "q10": 2
+     },
+     "q04_criteria": {
+      "cite": 30,
+      "q04-c1": 3,
+      "q04-c2": 2,
+      "q04-c3": 3
+     }
+    },
+    "anthropic.sonnet": {
+     "answers": 30,
+     "mean": 96.9,
+     "ci95": 5.2,
+     "demo_mean": 92.4,
+     "heldout_mean": 100.0,
+     "levels": {
+      "full": 24,
+      "partial": 2,
+      "error": 4,
+      "unsolved": 0
+     },
+     "extra_errors": 4,
+     "error_by_question": {
+      "q03": 3,
+      "q04": 1
+     },
+     "error_ids": {
+      "q03": [
+       "a2645",
+       "a7797",
+       "a3510"
+      ],
+      "q04": [
+       "a9980"
+      ]
+     },
+     "per_question": {
+      "q01": 100.0,
+      "q02": 91.7,
+      "q03": 100.0,
+      "q04": 77.8,
+      "q05": 100.0,
+      "q06": 100.0,
+      "q07": 100.0,
+      "q08": 100.0,
+      "q09": 100.0,
+      "q10": 100.0
+     },
+     "full_by_question": {
+      "q01": 3,
+      "q02": 2,
+      "q03": 0,
+      "q04": 1,
+      "q05": 3,
+      "q06": 3,
+      "q07": 3,
+      "q08": 3,
+      "q09": 3,
+      "q10": 3
+     },
+     "q04_criteria": {
+      "cite": 29,
+      "q04-c1": 3,
+      "q04-c2": 1,
+      "q04-c3": 3
+     }
+    },
+    "context.haiku": {
+     "answers": 30,
+     "mean": 96.0,
+     "ci95": 7.5,
+     "demo_mean": 91.7,
+     "heldout_mean": 98.9,
+     "levels": {
+      "full": 22,
+      "partial": 4,
+      "error": 4,
+      "unsolved": 0
+     },
+     "extra_errors": 1,
+     "error_by_question": {
+      "q03": 1,
+      "q10": 3
+     },
+     "error_ids": {
+      "q03": [
+       "a4392"
+      ],
+      "q10": [
+       "a4507",
+       "a7958",
+       "a9684"
+      ]
+     },
+     "per_question": {
+      "q01": 100.0,
+      "q02": 100.0,
+      "q03": 100.0,
+      "q04": 66.7,
+      "q05": 100.0,
+      "q06": 100.0,
+      "q07": 100.0,
+      "q08": 100.0,
+      "q09": 93.3,
+      "q10": 100.0
+     },
+     "full_by_question": {
+      "q01": 3,
+      "q02": 3,
+      "q03": 2,
+      "q04": 0,
+      "q05": 3,
+      "q06": 3,
+      "q07": 3,
+      "q08": 3,
+      "q09": 2,
+      "q10": 0
+     },
+     "q04_criteria": {
+      "cite": 30,
+      "q04-c1": 3,
+      "q04-c2": 0,
+      "q04-c3": 3
+     }
+    },
+    "context.sonnet": {
+     "answers": 30,
+     "mean": 96.9,
+     "ci95": 6.9,
+     "demo_mean": 92.4,
+     "heldout_mean": 100.0,
+     "levels": {
+      "full": 26,
+      "partial": 2,
+      "error": 2,
+      "unsolved": 0
+     },
+     "extra_errors": 1,
+     "error_by_question": {
+      "q04": 1,
+      "q10": 1
+     },
+     "error_ids": {
+      "q04": [
+       "a1536"
+      ],
+      "q10": [
+       "a2981"
+      ]
+     },
+     "per_question": {
+      "q01": 100.0,
+      "q02": 100.0,
+      "q03": 100.0,
+      "q04": 69.5,
+      "q05": 100.0,
+      "q06": 100.0,
+      "q07": 100.0,
+      "q08": 100.0,
+      "q09": 100.0,
+      "q10": 100.0
+     },
+     "full_by_question": {
+      "q01": 3,
+      "q02": 3,
+      "q03": 3,
+      "q04": 0,
+      "q05": 3,
+      "q06": 3,
+      "q07": 3,
+      "q08": 3,
+      "q09": 3,
+      "q10": 2
+     },
+     "q04_criteria": {
+      "cite": 30,
+      "q04-c1": 3,
+      "q04-c2": 0,
+      "q04-c3": 3
+     }
+    }
+   },
+   "paired": {
+    "haiku": {
+     "context_minus_anthropic": -1.4,
+     "ci95": 6.0,
+     "per_question": {
+      "q01": 8.3,
+      "q02": 0.0,
+      "q03": 0.0,
+      "q04": -22.2,
+      "q05": 0.0,
+      "q06": 0.0,
+      "q07": 0.0,
+      "q08": 0.0,
+      "q09": -6.7,
+      "q10": 6.7
+     }
+    },
+    "sonnet": {
+     "context_minus_anthropic": 0.0,
+     "ci95": 2.8,
+     "per_question": {
+      "q01": 0.0,
+      "q02": 8.3,
+      "q03": 0.0,
+      "q04": -8.3,
+      "q05": 0.0,
+      "q06": 0.0,
+      "q07": 0.0,
+      "q08": 0.0,
+      "q09": 0.0,
+      "q10": 0.0
+     }
+    }
+   },
+   "sides_main": {
+    "anthropic": 97.2,
+    "context": 96.5
+   }
+  }
+ },
+ "toolcalls": {
+  "anthropic": {
+   "haiku": {
+    "answers": 30,
+    "calls_mean": 7.53,
+    "calls_per_class_mean": {
+     "read index map": 1.93,
+     "read red-flag digest": 0.97,
+     "read task prompt": 1.0,
+     "read wiki page": 1.0,
+     "search wiki": 1.57,
+     "write answer": 1.07
+    },
+    "kb_read_per_class_mean": {
+     "read index map": 21.9,
+     "read red-flag digest": 11.6,
+     "read wiki page": 7.3,
+     "search wiki": 15.4
+    },
+    "kb_read_mean": 56.2,
+    "answers_tracing_sources": 0,
+    "top_sequences": [
+     {
+      "sequence": "read task prompt > read index map > search wiki > read wiki page > search wiki > read red-flag digest > write answer",
+      "answers": 2
+     },
+     {
+      "sequence": "read task prompt > read index map > read index map > read red-flag digest > search wiki > read red-flag digest > write answer",
+      "answers": 2
+     },
+     {
+      "sequence": "read task prompt > read index map > read index map > search wiki > read red-flag digest > write answer",
+      "answers": 2
+     },
+     {
+      "sequence": "read task prompt > read index map > read wiki page > read wiki page > search wiki > read red-flag digest > write answer",
+      "answers": 1
+     },
+     {
+      "sequence": "read task prompt > read index map > read index map > read wiki page > read red-flag digest > write answer",
+      "answers": 1
+     }
+    ]
+   },
+   "sonnet": {
+    "answers": 30,
+    "calls_mean": 5.3,
+    "calls_per_class_mean": {
+     "other": 0.03,
+     "read index map": 1.07,
+     "read red-flag digest": 0.53,
+     "read task prompt": 1.0,
+     "read wiki page": 0.47,
+     "search wiki": 1.23,
+     "write answer": 0.97
+    },
+    "kb_read_per_class_mean": {
+     "other": 0.0,
+     "read index map": 10.3,
+     "read red-flag digest": 3.2,
+     "read wiki page": 5.5,
+     "search wiki": 5.6
+    },
+    "kb_read_mean": 24.6,
+    "answers_tracing_sources": 0,
+    "top_sequences": [
+     {
+      "sequence": "read task prompt > read index map > search wiki > search wiki > search wiki > write answer",
+      "answers": 4
+     },
+     {
+      "sequence": "read task prompt > read index map > read wiki page > read wiki page > write answer",
+      "answers": 3
+     },
+     {
+      "sequence": "read task prompt > read index map > search wiki > search wiki > write answer",
+      "answers": 3
+     },
+     {
+      "sequence": "read task prompt > read index map > read red-flag digest > write answer",
+      "answers": 2
+     },
+     {
+      "sequence": "read task prompt > read index map > read wiki page > write answer",
+      "answers": 2
+     }
+    ]
+   }
+  },
+  "context": {
+   "haiku": {
+    "answers": 30,
+    "calls_mean": 6.33,
+    "calls_per_class_mean": {
+     "read knowledge page": 0.97,
+     "read query procedure": 1.0,
+     "read task prompt": 1.0,
+     "read workspace map": 0.53,
+     "search knowledge": 1.83,
+     "write answer": 1.0
+    },
+    "kb_read_per_class_mean": {
+     "read knowledge page": 7.7,
+     "read query procedure": 9.2,
+     "read workspace map": 2.7,
+     "search knowledge": 11.5
+    },
+    "kb_read_mean": 31.1,
+    "answers_tracing_sources": 0,
+    "top_sequences": [
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > search knowledge > write answer",
+      "answers": 4
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > search knowledge > write answer",
+      "answers": 3
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > read knowledge page > read knowledge page > write answer",
+      "answers": 3
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > write answer",
+      "answers": 2
+     },
+     {
+      "sequence": "read task prompt > read query procedure > read workspace map > search knowledge > read knowledge page > read knowledge page > write answer",
+      "answers": 2
+     }
+    ]
+   },
+   "sonnet": {
+    "answers": 30,
+    "calls_mean": 5.53,
+    "calls_per_class_mean": {
+     "read knowledge page": 0.93,
+     "read query procedure": 1.0,
+     "read task prompt": 1.0,
+     "search knowledge": 1.6,
+     "write answer": 1.0
+    },
+    "kb_read_per_class_mean": {
+     "read knowledge page": 9.0,
+     "read query procedure": 9.3,
+     "search knowledge": 8.0
+    },
+    "kb_read_mean": 26.2,
+    "answers_tracing_sources": 0,
+    "top_sequences": [
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > write answer",
+      "answers": 15
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > write answer",
+      "answers": 5
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > read knowledge page > write answer",
+      "answers": 3
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > search knowledge > write answer",
+      "answers": 2
+     },
+     {
+      "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > read knowledge page > read knowledge page > write answer",
+      "answers": 1
+     }
+    ]
+   }
+  }
+ },
+ "build": {
+  "anthropic": {
+   "wall_min": 48.8,
+   "launches": [
+    {
+     "min": 0.17,
+     "model": "haiku",
+     "label": "Extract batch-01"
+    },
+    {
+     "min": 0.18,
+     "model": "haiku",
+     "label": "Extract batch-02"
+    },
+    {
+     "min": 0.2,
+     "model": "haiku",
+     "label": "Extract batch-03"
+    },
+    {
+     "min": 0.22,
+     "model": "haiku",
+     "label": "Extract batch-04"
+    },
+    {
+     "min": 0.23,
+     "model": "haiku",
+     "label": "Extract batch-05"
+    },
+    {
+     "min": 2.05,
+     "model": "haiku",
+     "label": "Extract batch-06"
+    },
+    {
+     "min": 2.67,
+     "model": "haiku",
+     "label": "Extract batch-07"
+    },
+    {
+     "min": 3.02,
+     "model": "haiku",
+     "label": "Extract batch-08"
+    },
+    {
+     "min": 4.37,
+     "model": "haiku",
+     "label": "Extract batch-09"
+    },
+    {
+     "min": 5.29,
+     "model": "haiku",
+     "label": "Extract batch-10"
+    },
+    {
+     "min": 5.75,
+     "model": "haiku",
+     "label": "Extract batch-11"
+    },
+    {
+     "min": 7.62,
+     "model": "haiku",
+     "label": "Extract batch-12"
+    },
+    {
+     "min": 7.9,
+     "model": "haiku",
+     "label": "Extract batch-13"
+    },
+    {
+     "min": 8.0,
+     "model": "haiku",
+     "label": "Extract batch-14"
+    },
+    {
+     "min": 8.26,
+     "model": "haiku",
+     "label": "Extract batch-15"
+    },
+    {
+     "min": 8.58,
+     "model": "haiku",
+     "label": "Extract batch-16"
+    },
+    {
+     "min": 10.6,
+     "model": "haiku",
+     "label": "Extract batch-17"
+    },
+    {
+     "min": 11.56,
+     "model": "haiku",
+     "label": "Extract batch-18"
+    },
+    {
+     "min": 13.61,
+     "model": "haiku",
+     "label": "Extract batch-19"
+    },
+    {
+     "min": 14.37,
+     "model": "haiku",
+     "label": "Extract batch-20"
+    },
+    {
+     "min": 14.79,
+     "model": "haiku",
+     "label": "Extract batch-21"
+    },
+    {
+     "min": 15.57,
+     "model": "haiku",
+     "label": "Extract batch-22"
+    },
+    {
+     "min": 15.92,
+     "model": "haiku",
+     "label": "Extract batch-23"
+    },
+    {
+     "min": 18.43,
+     "model": "haiku",
+     "label": "Extract batch-24"
+    },
+    {
+     "min": 19.23,
+     "model": "haiku",
+     "label": "Extract batch-25"
+    },
+    {
+     "min": 23.9,
+     "model": "haiku",
+     "label": "Resolve open questions"
+    },
+    {
+     "min": 27.01,
+     "model": "haiku",
+     "label": "Analyze batch-01"
+    },
+    {
+     "min": 27.03,
+     "model": "haiku",
+     "label": "Analyze batch-02"
+    },
+    {
+     "min": 27.05,
+     "model": "haiku",
+     "label": "Analyze batch-03"
+    },
+    {
+     "min": 27.06,
+     "model": "haiku",
+     "label": "Analyze batch-04"
+    },
+    {
+     "min": 27.08,
+     "model": "haiku",
+     "label": "Analyze batch-05"
+    },
+    {
+     "min": 29.61,
+     "model": "haiku",
+     "label": "Analyze batch-06"
+    },
+    {
+     "min": 30.15,
+     "model": "haiku",
+     "label": "Analyze batch-07"
+    },
+    {
+     "min": 30.93,
+     "model": "haiku",
+     "label": "Analyze batch-08"
+    },
+    {
+     "min": 32.11,
+     "model": "haiku",
+     "label": "Analyze batch-09"
+    },
+    {
+     "min": 32.23,
+     "model": "haiku",
+     "label": "Analyze batch-10"
+    },
+    {
+     "min": 32.53,
+     "model": "haiku",
+     "label": "Analyze batch-11"
+    },
+    {
+     "min": 32.76,
+     "model": "haiku",
+     "label": "Analyze batch-12"
+    },
+    {
+     "min": 34.62,
+     "model": "haiku",
+     "label": "Analyze batch-13"
+    },
+    {
+     "min": 34.77,
+     "model": "haiku",
+     "label": "Analyze batch-14"
+    },
+    {
+     "min": 34.91,
+     "model": "haiku",
+     "label": "Analyze batch-15"
+    },
+    {
+     "min": 34.93,
+     "model": "haiku",
+     "label": "Analyze batch-16"
+    },
+    {
+     "min": 36.8,
+     "model": "haiku",
+     "label": "Analyze batch-17"
+    },
+    {
+     "min": 37.23,
+     "model": "haiku",
+     "label": "Analyze batch-18"
+    },
+    {
+     "min": 37.85,
+     "model": "haiku",
+     "label": "Analyze batch-19"
+    },
+    {
+     "min": 38.63,
+     "model": "haiku",
+     "label": "Analyze batch-20"
+    },
+    {
+     "min": 38.71,
+     "model": "haiku",
+     "label": "Analyze batch-21"
+    },
+    {
+     "min": 39.17,
+     "model": "haiku",
+     "label": "Analyze batch-22"
+    },
+    {
+     "min": 39.79,
+     "model": "haiku",
+     "label": "Analyze batch-23"
+    },
+    {
+     "min": 40.91,
+     "model": "haiku",
+     "label": "Analyze batch-24"
+    },
+    {
+     "min": 41.87,
+     "model": "haiku",
+     "label": "Analyze batch-25"
+    },
+    {
+     "min": 46.57,
+     "model": "haiku",
+     "label": "Organize wiki"
+    }
+   ],
+   "requests": 1396,
+   "usd": 13.26,
+   "subagents": 52,
+   "by_model": {
+    "haiku": {
+     "requests": 1289,
+     "cache_write_M": 7.26,
+     "cache_read_M": 117.8,
+     "output_k": 2388,
+     "input": 2586,
+     "usd": 10.98
+    },
+    "sonnet": {
+     "requests": 107,
+     "cache_write_M": 0.16,
+     "cache_read_M": 11.9,
+     "output_k": 44,
+     "input": 316,
+     "usd": 2.28
+    }
+   },
+   "roles": [
+    {
+     "role": "lead/main session",
+     "agents": 1,
+     "requests": 113,
+     "usd": 2.46,
+     "tool_calls": 112,
+     "minutes_mean": 65.6,
+     "cache_read_M": 12.18,
+     "cache_write_M": 0.2,
+     "output_k": 45.7,
+     "start_min": 0,
+     "end_min": 48.8
+    },
+    {
+     "role": "extractor",
+     "agents": 25,
+     "requests": 614,
+     "usd": 5.25,
+     "tool_calls": 988,
+     "minutes_mean": 4.3,
+     "cache_read_M": 52.08,
+     "cache_write_M": 3.47,
+     "output_k": 1392.7,
+     "start_min": 0.2,
+     "end_min": 23.9
+    },
+    {
+     "role": "resolver",
+     "agents": 1,
+     "requests": 18,
+     "usd": 0.06,
+     "tool_calls": 17,
+     "minutes_mean": 3.0,
+     "cache_read_M": 0.98,
+     "cache_write_M": 0.1,
+     "output_k": 35.3,
+     "start_min": 23.9,
+     "end_min": 26.9
+    },
+    {
+     "role": "analyzer",
+     "agents": 25,
+     "requests": 639,
+     "usd": 5.65,
+     "tool_calls": 893,
+     "minutes_mean": 3.4,
+     "cache_read_M": 64.08,
+     "cache_write_M": 3.64,
+     "output_k": 941.8,
+     "start_min": 27.0,
+     "end_min": 46.5
+    },
+    {
+     "role": "organizer",
+     "agents": 1,
+     "requests": 18,
+     "usd": 0.02,
+     "tool_calls": 17,
+     "minutes_mean": 1.9,
+     "cache_read_M": 0.7,
+     "cache_write_M": 0.05,
+     "output_k": 18.2,
+     "start_min": 46.6,
+     "end_min": 48.5
+    }
+   ]
+  },
+  "context": {
+   "wall_min": 62.2,
+   "launches": [
+    {
+     "min": 5.36,
+     "model": "haiku",
+     "label": "Notes: 10-K FY2022"
+    },
+    {
+     "min": 5.44,
+     "model": "haiku",
+     "label": "Notes: 10-K FY2023"
+    },
+    {
+     "min": 5.51,
+     "model": "haiku",
+     "label": "Notes: 10-Q Q1 2024"
+    },
+    {
+     "min": 5.59,
+     "model": "haiku",
+     "label": "Notes: three small 8-Ks"
+    },
+    {
+     "min": 5.67,
+     "model": "haiku",
+     "label": "Notes: DEF 14A 2024"
+    },
+    {
+     "min": 5.78,
+     "model": "haiku",
+     "label": "Notes: proxy lines 1-1100"
+    },
+    {
+     "min": 5.89,
+     "model": "haiku",
+     "label": "Notes: proxy lines 1100-3200"
+    },
+    {
+     "min": 5.99,
+     "model": "haiku",
+     "label": "Notes: proxy lines 3198-5500"
+    },
+    {
+     "min": 6.09,
+     "model": "haiku",
+     "label": "Notes: proxy lines 5500-8473"
+    },
+    {
+     "min": 14.55,
+     "model": "haiku",
+     "label": "Draft entity register article"
+    },
+    {
+     "min": 14.64,
+     "model": "haiku",
+     "label": "Draft insiders/rollover article"
+    },
+    {
+     "min": 14.71,
+     "model": "haiku",
+     "label": "Draft advisors/lenders article"
+    },
+    {
+     "min": 14.79,
+     "model": "haiku",
+     "label": "Draft timeline article"
+    },
+    {
+     "min": 27.32,
+     "model": "haiku",
+     "label": "Draft original merger terms"
+    },
+    {
+     "min": 27.4,
+     "model": "haiku",
+     "label": "Draft September amendment article"
+    },
+    {
+     "min": 27.49,
+     "model": "haiku",
+     "label": "Draft financing and closing article"
+    },
+    {
+     "min": 27.57,
+     "model": "haiku",
+     "label": "Draft support/rollover agreements"
+    },
+    {
+     "min": 36.58,
+     "model": "haiku",
+     "label": "Draft reported financials"
+    },
+    {
+     "min": 36.65,
+     "model": "haiku",
+     "label": "Draft fairness opinion article"
+    },
+    {
+     "min": 36.73,
+     "model": "haiku",
+     "label": "Draft governance article"
+    },
+    {
+     "min": 36.81,
+     "model": "haiku",
+     "label": "Draft EBITDA definitions article"
+    },
+    {
+     "min": 46.54,
+     "model": "haiku",
+     "label": "Draft red flags FAQ article"
+    },
+    {
+     "min": 46.64,
+     "model": "haiku",
+     "label": "Draft document register article"
+    }
+   ],
+   "requests": 1025,
+   "usd": 12.72,
+   "subagents": 23,
+   "by_model": {
+    "haiku": {
+     "requests": 900,
+     "cache_write_M": 4.04,
+     "cache_read_M": 91.2,
+     "output_k": 1768,
+     "input": 1800,
+     "usd": 8.72
+    },
+    "sonnet": {
+     "requests": 125,
+     "cache_write_M": 0.27,
+     "cache_read_M": 22.5,
+     "output_k": 66,
+     "input": 298,
+     "usd": 4.0
+    }
+   },
+   "roles": [
+    {
+     "role": "lead/main session",
+     "agents": 1,
+     "requests": 127,
+     "usd": 4.07,
+     "tool_calls": 121,
+     "minutes_mean": 67.5,
+     "cache_read_M": 22.53,
+     "cache_write_M": 0.29,
+     "output_k": 66.5,
+     "start_min": 0,
+     "end_min": 62.2
+    },
+    {
+     "role": "note-taker",
+     "agents": 9,
+     "requests": 296,
+     "usd": 2.35,
+     "tool_calls": 319,
+     "minutes_mean": 5.1,
+     "cache_read_M": 26.89,
+     "cache_write_M": 1.39,
+     "output_k": 483.2,
+     "start_min": 5.4,
+     "end_min": 12.9
+    },
+    {
+     "role": "article drafter",
+     "agents": 14,
+     "requests": 604,
+     "usd": 6.37,
+     "tool_calls": 633,
+     "minutes_mean": 8.1,
+     "cache_read_M": 64.3,
+     "cache_write_M": 2.65,
+     "output_k": 1284.7,
+     "start_min": 14.6,
+     "end_min": 58.8
+    }
+   ]
+  },
+  "official": {
+   "minutes": 23,
+   "usd": 16.02
+  },
+  "context_phases": {
+   "phases": [
+    {
+     "phase": "Workspace check, source registration and capture",
+     "start_min": 0.0,
+     "end_min": 4.8,
+     "minutes": 4.8,
+     "what": "Register the 10 documents as file sources, capture frozen snapshots with content hashes (traceability), confirm the source boundary and read-authority gates",
+     "kind": "governance"
+    },
+    {
+     "phase": "Reading notes (9 Haiku note-takers in parallel)",
+     "start_min": 5.4,
+     "end_min": 13.2,
+     "minutes": 7.8,
+     "what": "One pass over the corpus into structured fact notes with provenance",
+     "kind": "reading"
+    },
+    {
+     "phase": "Requirements and plan",
+     "start_min": 13.2,
+     "end_min": 14.6,
+     "minutes": 1.4,
+     "what": "Indexer requirements, 14-article plan in 4 batches, plan gate (delegated) and work-start report",
+     "kind": "planning"
+    },
+    {
+     "phase": "Drafting batch 1 (4 articles)",
+     "start_min": 14.6,
+     "end_min": 27.1,
+     "minutes": 12.5,
+     "what": "Haiku drafters; Sonnet previews each candidate, the CLI validates every citation locator against the frozen sources, then submits; plan amended where drafts cited sources outside the plan",
+     "kind": "drafting"
+    },
+    {
+     "phase": "Drafting batch 2 (4 articles)",
+     "start_min": 27.3,
+     "end_min": 36.5,
+     "minutes": 9.1,
+     "what": "Same draft, validate, submit cycle",
+     "kind": "drafting"
+    },
+    {
+     "phase": "Drafting batch 3 (4 articles)",
+     "start_min": 36.6,
+     "end_min": 46.4,
+     "minutes": 9.8,
+     "what": "Same draft, validate, submit cycle",
+     "kind": "drafting"
+    },
+    {
+     "phase": "Drafting batch 4 (2 articles)",
+     "start_min": 46.5,
+     "end_min": 58.9,
+     "minutes": 12.4,
+     "what": "Same draft, validate, submit cycle",
+     "kind": "drafting"
+    },
+    {
+     "phase": "Review, close, map, version, package, verify",
+     "start_min": 59.0,
+     "end_min": 62.2,
+     "minutes": 3.2,
+     "what": "HTML review report and approval (delegated), close into approved knowledge, knowledge map for navigation, SemVer version and changelog (0.1.0, 0.1.1), KB package with query skill and build inventory, final verify",
+     "kind": "governance"
+    }
+   ],
+   "summary": {
+    "governance_setup_min": 4.8,
+    "governance_close_min": 3.2,
+    "drafting_min": 43.8,
+    "notes_min": 7.8
+   }
+  }
+ },
+ "outputs": {
+  "anthropic": {
+   "files": 179,
+   "bytes": 1075359,
+   "parts": {
+    "SKILL.md": {
+     "files": 1,
+     "bytes": 2387
+    },
+    "_index.md": {
+     "files": 1,
+     "bytes": 40729
+    },
+    "_schema.md": {
+     "files": 1,
+     "bytes": 6309
+    },
+    "entities/": {
+     "files": 88,
+     "bytes": 608306
+    },
+    "escalations.md": {
+     "files": 1,
+     "bytes": 69569
+    },
+    "metrics/": {
+     "files": 29,
+     "bytes": 169084
+    },
+    "open_questions/": {
+     "files": 29,
+     "bytes": 86177
+    },
+    "relations/": {
+     "files": 29,
+     "bytes": 92798
+    }
+   },
+   "index_entries": 176,
+   "open_questions_left": 349,
+   "batches": 25
+  },
+  "context": {
+   "pages": [
+    {
+     "path": "business/deal-background-and-price-timeline.md",
+     "bytes": 25339
+    },
+    {
+     "path": "business/deal-fairness-opinion-and-valuation.md",
+     "bytes": 22701
+    },
+    {
+     "path": "business/deal-financing-and-closing.md",
+     "bytes": 22506
+    },
+    {
+     "path": "business/deal-original-merger-agreement-terms.md",
+     "bytes": 30306
+    },
+    {
+     "path": "business/deal-september-2024-amendment.md",
+     "bytes": 22327
+    },
+    {
+     "path": "business/deal-support-and-rollover-agreements.md",
+     "bytes": 24289
+    },
+    {
+     "path": "business/financials-ebitda-and-metric-definitions.md",
+     "bytes": 17327
+    },
+    {
+     "path": "business/financials-reported-financials.md",
+     "bytes": 20567
+    },
+    {
+     "path": "business/governance-dual-class-ownership-and-compensation.md",
+     "bytes": 32029
+    },
+    {
+     "path": "business/parties-advisors-lenders-and-counterparties.md",
+     "bytes": 20882
+    },
+    {
+     "path": "business/parties-entity-register.md",
+     "bytes": 22000
+    },
+    {
+     "path": "business/parties-rollover-holders-and-insiders.md",
+     "bytes": 21538
+    },
+    {
+     "path": "business/sources-document-register.md",
+     "bytes": 17819
+    },
+    {
+     "path": "faq/conflicts-red-flags-and-open-questions.md",
+     "bytes": 29814
+    }
+   ],
+   "pages_bytes": 329444,
+   "package_files": 26,
+   "package_bytes": 450368,
+   "package_dir": "builds/context/workspace/dist/squarespace-dd-kb/",
+   "package_kinds": {
+    "indexes and metadata": 10,
+    "knowledge pages": 14,
+    "query skill": 2
+   },
+   "categories": [
+    {
+     "title": "Parties and entities",
+     "pages": [
+      {
+       "title": "Entity register and all names",
+       "file": "parties-entity-register.md"
+      },
+      {
+       "title": "Rollover holders and insiders",
+       "file": "parties-rollover-holders-and-insiders.md"
+      },
+      {
+       "title": "Advisors, lenders and counterparties",
+       "file": "parties-advisors-lenders-and-counterparties.md"
+      }
+     ]
+    },
+    {
+     "title": "Deal terms and timeline",
+     "pages": [
+      {
+       "title": "Background and price timeline",
+       "file": "deal-background-and-price-timeline.md"
+      },
+      {
+       "title": "Original merger agreement terms",
+       "file": "deal-original-merger-agreement-terms.md"
+      },
+      {
+       "title": "September 2024 amendment",
+       "file": "deal-september-2024-amendment.md"
+      },
+      {
+       "title": "Support, tender-and-support and rollover agreements",
+       "file": "deal-support-and-rollover-agreements.md"
+      },
+      {
+       "title": "Financing and closing",
+       "file": "deal-financing-and-closing.md"
+      },
+      {
+       "title": "Fairness opinion and valuation",
+       "file": "deal-fairness-opinion-and-valuation.md"
+      }
+     ]
+    },
+    {
+     "title": "Financials and governance",
+     "pages": [
+      {
+       "title": "Reported financials",
+       "file": "financials-reported-financials.md"
+      },
+      {
+       "title": "EBITDA and metric definitions",
+       "file": "financials-ebitda-and-metric-definitions.md"
+      },
+      {
+       "title": "Dual-class control, ownership and pay",
+       "file": "governance-dual-class-ownership-and-compensation.md"
+      }
+     ]
+    },
+    {
+     "title": "Red flags and provenance",
+     "pages": [
+      {
+       "title": "Conflicts, red flags and open questions",
+       "file": "conflicts-red-flags-and-open-questions.md"
+      },
+      {
+       "title": "Document register",
+       "file": "sources-document-register.md"
+      }
+     ]
+    }
+   ],
+   "version": "0.1.1"
+  }
+ },
+ "official": {
+  "build_minutes": 23,
+  "build_usd": 16.02,
+  "answer_usd": {
+   "haiku": 0.0056,
+   "sonnet": 0.064
+  }
+ },
+ "pricing": {
+  "haiku": {
+   "input": 0.1,
+   "cache_write": 0.125,
+   "cache_read": 0.01,
+   "output": 0.5
+  },
+  "sonnet": {
+   "input": 2.0,
+   "cache_write": 2.5,
+   "cache_read": 0.1,
+   "output": 10.0
+  }
+ }
+}
