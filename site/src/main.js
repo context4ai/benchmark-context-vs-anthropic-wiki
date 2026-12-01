@@ -434,8 +434,80 @@ function page_toolcalls() {
   return `${head(t('Evaluation Details', '测评详情'), t('Answering', '作答'), t(`Every tool call of the 120 answer sub-agents on ${sysLink('anthropic')} and ${sysLink('context')}, classified by what it reads or does. The knowledge read is the size of what each call returned from the knowledge.`, `把 ${sysLink('anthropic')} 和 ${sysLink('context')} 上 120 个作答子 Agent 的每次工具调用，按读了什么、做了什么分类。读取量是每次调用从知识里返回的内容大小。`))}
     <section class="section" style="margin-top:12px">${secTitle(t('Calls and reading per answer', '每题的调用和读取'), ['cost', t('Cost', '成本')])}${panel(`<div class="cmp-grid two">
       ${cmpBlock(t('Tool calls per answer', '每题工具调用'), t('mean', '均值'), t('Including reading the task prompt and writing the answer', '包括读任务提示和写答案'), serBars(s => TC(s).calls_mean, v => num(v, 2)))}
-      ${cmpBlock(t('Knowledge read per answer', '每题读取的知识'), t('KB, mean', 'KB，均值'), t('Text returned by reads and searches inside the knowledge', '在知识里读取和检索返回的文本'), serBars(s => TC(s).kb_read_mean, v => `${num(v)} KB`))}</div>${note(t('The gap is largest with Haiku. Context\'s query procedure leads the model to reviewed, organized pages, so even a small model finds what it needs in fewer calls and reads less; the Anthropic Wiki Haiku answers read the 22 KB index about twice and search more. Sonnet, a stronger model, works through either knowledge base about equally well.', '差距在 Haiku 上最大。Context 的查询流程把模型引到经过审核、组织好的知识页，小模型也能用更少的调用找到需要的内容，读得也更少；Anthropic Wiki 上的 Haiku 平均要读约两遍 22 KB 的索引，还要多搜几次。能力更强的 Sonnet 在两种知识库上的表现差不多。'))}${sources('analysis/answer-toolcalls.json', 'reproduction/answer_toolcalls.py', 'transcripts/answer-anthropic-wiki/', 'transcripts/answer-context/')}`)}</section>
-    ${SIDES.map(side => `<section class="section">${secTitle(`${SIDE[side].name}`, null)}${panel(toolFlow(side) + `<div style="margin-top:12px">${classTable(side)}</div>` + sequences(side) + sources(...(side === 'context' ? ['questions/knowledge-context.md', ['questions/inspect-search/benchmark.md', t('query procedure', '查询流程')]] : ['questions/knowledge-anthropic.md', 'builds/anthropic-wiki/wiki/_index.md']), 'questions/answer-prompt.md', `answers/${side === 'context' ? 'context' : 'anthropic-wiki'}/`, `transcripts/answer-${side === 'context' ? 'context' : 'anthropic-wiki'}/subagents/`) + (side === 'context' ? note(t(`The query procedure allows tracing a registered source document when the knowledge has a gap. ${traced === 0 ? 'None of the 120 answers needed to: the 14 pages answered every question.' : `${traced} answers did.`}`, `知识有缺口时，查询流程允许回查已登记的原文。${traced === 0 ? '这 120 个答案一次都没用到：14 篇知识页答得了所有题。' : `有 ${traced} 个答案用到了。`}`)) : note(t(`Haiku answerers open the 40 KB index map ${num(TC(ser('anthropic', 'haiku')).calls_per_class_mean['read index map'], 1)} times per answer and read ${num(TC(ser('anthropic', 'haiku')).kb_read_per_class_mean['read index map'])} KB of it on average; Sonnet answerers about once.`, `Haiku 作答时，每题平均打开 40 KB 的索引地图 ${num(TC(ser('anthropic', 'haiku')).calls_per_class_mean['read index map'], 1)} 次，读其中 ${num(TC(ser('anthropic', 'haiku')).kb_read_per_class_mean['read index map'])} KB；Sonnet 大约只开一次。`))))}</section>`).join('')}`;
+      ${cmpBlock(t('Knowledge read per answer', '每题读取的知识'), t('KB, mean', 'KB，均值'), t('Text returned by reads and searches inside the knowledge', '在知识里读取和检索返回的文本'), serBars(s => TC(s).kb_read_mean, v => `${num(v)} KB`))}</div>${note(t('The gap is largest with Haiku. Context\'s query procedure leads the model to reviewed, organized pages, so even a small model finds what it needs in fewer calls and reads less; the Anthropic Wiki Haiku answers first work through the 41 KB index (about 22 KB of it per answer, in about two reads) and search more. Sonnet, a stronger model, works through either knowledge base about equally well. A richer, well-organized knowledge base with a good query procedure lets even a low-end model answer efficiently.', '差距在 Haiku 上最大。Context 的查询流程把模型引到经过审核、组织好的知识页，小模型也能用更少的调用找到需要的内容，读得也更少；Anthropic Wiki 上的 Haiku 要先翻 41 KB 的总索引（每题平均分约两次读入约 22 KB），还要多搜几次。能力更强的 Sonnet 在两种知识库上的表现差不多。知识组织得更充分，再配上好的查询流程，低端模型也能高效作答。'))}${sources('analysis/answer-toolcalls.json', 'reproduction/answer_toolcalls.py', 'transcripts/answer-anthropic-wiki/', 'transcripts/answer-context/')}`)}</section>
+    ${SIDES.map(side => `<section class="section">${secTitle(`${SIDE[side].name}`, null)}${panel(toolFlow(side) + `<div style="margin-top:12px">${classTable(side)}</div>` + sequences(side) + sources(...(side === 'context' ? ['questions/knowledge-context.md', ['questions/inspect-search/benchmark.md', t('query procedure', '查询流程')]] : ['questions/knowledge-anthropic.md', 'builds/anthropic-wiki/wiki/_index.md']), 'questions/answer-prompt.md', `answers/${side === 'context' ? 'context' : 'anthropic-wiki'}/`, `transcripts/answer-${side === 'context' ? 'context' : 'anthropic-wiki'}/subagents/`) + (side === 'context' ? note(t(`The query procedure allows tracing a registered source document when the knowledge has a gap. ${traced === 0 ? 'None of the 120 answers needed to: the 14 pages answered every question.' : `${traced} answers did.`}`, `知识有缺口时，查询流程允许回查已登记的原文。${traced === 0 ? '这 120 个答案一次都没用到：14 篇知识页答得了所有题。' : `有 ${traced} 个答案用到了。`}`)) : note(t(`Haiku answerers open the 40 KB index map ${num(TC(ser('anthropic', 'haiku')).calls_per_class_mean['read index map'], 1)} times per answer and read ${num(TC(ser('anthropic', 'haiku')).kb_read_per_class_mean['read index map'])} KB of it on average; Sonnet answerers about once.`, `Haiku 作答时，每题平均打开 40 KB 的索引地图 ${num(TC(ser('anthropic', 'haiku')).calls_per_class_mean['read index map'], 1)} 次，读其中 ${num(TC(ser('anthropic', 'haiku')).kb_read_per_class_mean['read index map'])} KB；Sonnet 大约只开一次。`))))}</section>`).join('')}
+    ${scaleSection()}`;
+}
+
+// ----- as the knowledge grows: today's measured volumes, and a projection of what one answer takes in at 10x and 100x -----
+const SCALES = [1, 10, 100];
+const bytesLabel = b => b >= 1e6 ? `${num(b / 1e6, 2)} MB` : `${num(b / 1e3, b < 1e5 ? 1 : 0)} KB`;
+function scaleSection() {
+  const o = DATA.outputs, ah = TC(ser('anthropic', 'haiku')).kb_read_per_class_mean, ch = TC(ser('context', 'haiku')).kb_read_per_class_mean;
+  const idx = o.anthropic.parts['_index.md'].bytes, entries = o.anthropic.index_entries, perEntry = idx / entries;
+  const longTok = DATA.long_prompt_over.haiku, windowTok = 200000, BPT = 4, AXIS = 1e6;
+  // (a) measured volumes and what one Haiku answer reads (KB = 1,024 bytes, as in the tables above)
+  const card = (cls, title, main, link, sub) => `<div class="vol-card ${cls}"><div class="vol-title">${title}</div><div class="vol-main">${R(link, main)}</div>${sub ? `<div class="vol-sub">${sub}</div>` : ''}</div>`;
+  const vol = `<div class="vol-grid">
+    ${card('shared', t('Shared input', '共同输入'), t(`Corpus · ${o.corpus.files} documents · ${bytesLabel(o.corpus.bytes)}`, `语料 · ${o.corpus.files} 份文件 · ${bytesLabel(o.corpus.bytes)}`), 'corpus/')}
+    ${card('awk', sideTag('anthropic'), t(`${o.anthropic.files} files · ${bytesLabel(o.anthropic.bytes)}`, `${o.anthropic.files} 个文件 · ${bytesLabel(o.anthropic.bytes)}`), 'builds/anthropic-wiki/wiki/', t(`Index ${R('builds/anthropic-wiki/wiki/_index.md', '<code>_index.md</code>')}: ${bytesLabel(idx)} · ${entries} entries, the route to every page`, `总索引 ${R('builds/anthropic-wiki/wiki/_index.md', '<code>_index.md</code>')}：${bytesLabel(idx)} · ${entries} 条，通往每个页面`))}
+    ${card('ctx', sideTag('context'), t(`${o.context.pages.length} reviewed pages · ${bytesLabel(o.context.pages_bytes)}`, `${o.context.pages.length} 篇已审核知识页 · ${bytesLabel(o.context.pages_bytes)}`), 'builds/context/workspace/knowledge/', t(`Query procedure ${R('questions/inspect-search/benchmark.md', '<code>benchmark.md</code>')}: a fixed ${num(ch['read query procedure'])} KB`, `查询流程 ${R('questions/inspect-search/benchmark.md', '<code>benchmark.md</code>')}：固定 ${num(ch['read query procedure'])} KB`))}</div>`;
+  const totA = Object.values(ah).reduce((a, b) => a + b, 0), totC = Object.values(ch).reduce((a, b) => a + b, 0), max = Math.max(totA, totC);
+  const P = (label, short, n, cls) => ({ label, short, n, cls, pct: false, text: `${num(n)} KB` });
+  const reads = composition(sideTag('anthropic'), [P(clsName('read index map'), t('index', '索引'), ah['read index map'], 'sc-map'), P(clsName('read red-flag digest'), t('digest', '风险汇总'), ah['read red-flag digest'], 'sc-digest'), P(clsName('search wiki'), t('search', '检索'), ah['search wiki'], 'sc-search'), P(clsName('read wiki page'), t('page', '页面'), ah['read wiki page'], 'sc-page')], max, `${num(totA)} KB`)
+    + composition(sideTag('context'), [P(clsName('read query procedure'), t('procedure', '查询流程'), ch['read query procedure'], 'sc-proc'), P(clsName('read workspace map'), t('map', '地图'), ch['read workspace map'], 'sc-map'), P(clsName('search knowledge'), t('search', '检索'), ch['search knowledge'], 'sc-search'), P(clsName('read knowledge page'), t('page', '页面'), ch['read knowledge page'], 'sc-page')], max, `${num(totC)} KB`)
+    + compKey([['sc-map', t('index / workspace map', '总索引 / 工作区地图')], ['sc-digest', t('red-flag digest', '风险汇总')], ['sc-proc', t('query procedure', '查询流程')], ['sc-search', t('search results', '检索结果')], ['sc-page', t('pages read', '读取的页面')]]);
+  // (b) projection: the index grows with its entries; Context's fixed part and the question-dependent reads do not
+  // 1x = the measured Haiku means; larger sizes add only the growth of the index (idx per 1x)
+  const idxRead = ah['read index map'] * 1024, restA = (totA - ah['read index map']) * 1024, proc = ch['read query procedure'] * 1024, restC = (totC - ch['read query procedure']) * 1024;
+  const pct = b => `${Math.min(100, b / AXIS * 100).toFixed(2)}%`;
+  const per = (f, cls) => SCALES.map(k => `<span class="sv s${k}${cls ? ' ' + cls : ''}">${f(k)}</span>`).join('');
+  const readLabel = b => b >= 1e6 ? bytesLabel(b) : `${num(b / 1024)} KB`; // read sizes use 1,024-byte KB, as above
+  const idxAt = k => idx * k, readIdxAt = k => idxRead + idx * (k - 1), totAt = k => readIdxAt(k) + restA;
+  const step = (i, label, sub = '', cls = '') => `<div class="qstep ${cls}" style="--i:${i}"><b>${label}</b>${sub ? `<span>${sub}</span>` : ''}${cls.includes('grows') ? '<i class="qfill"></i>' : ''}</div>`;
+  const lane = (side, steps) => `<div class="qpath ${SIDE[side].k}"><div class="qlabel">${sideTag(side)}</div>${steps}</div>`;
+  const wikiSteps = step(0, t('Task', '任务')) + step(1, t('Read the whole index to route', '读完整个总索引来定位'), per(k => k === 100 ? t(`≈${bytesLabel(idxAt(k))} · too big for one read`, `≈${bytesLabel(idxAt(k))} · 一次读不下`) : `${k > 1 ? '≈' : ''}${bytesLabel(idxAt(k))}`), 'grows')
+    + step(2, t('Search', '检索'), '', 'after') + step(3, t('Open page', '打开页面'), '', 'after') + step(4, t('Answer', '作答'), '', 'after');
+  const ctxSteps = step(0, t('Task', '任务')) + step(1, t('Query procedure', '查询流程'), t(`${num(ch['read query procedure'])} KB at every size`, `任何规模都是 ${num(ch['read query procedure'])} KB`))
+    + step(2, t('Search knowledge and sources', '直接检索知识和来源'), t('hits depend on the question', '命中量取决于问题')) + step(3, t('Open page', '打开页面')) + step(4, t('Answer', '作答'));
+  const bar = (row, side, segs, value) => `<div class="sb-label" style="grid-row:${row}">${sideTag(side)}</div><div class="sb-track" style="grid-row:${row}">${segs}</div><b class="sb-val" style="grid-row:${row}">${value}</b>`;
+  const seg = (cls, widths) => `<span class="sb-seg ${cls}" style="${SCALES.map(k => `--w${k}:${widths(k)}`).join(';')}"></span>`;
+  const chart = `<div class="sb-chart" role="img" aria-label="${t('Projected text taken in per answer at 1×, 10× and 100× the knowledge', '知识规模为 1×、10×、100× 时每题读入文本的推算')}">
+    <div class="sb-refs" aria-hidden="true">${[[longTok, t(`≈${longTok / 1000}k tokens · Haiku long-prompt price`, `≈${longTok / 1000}k token · Haiku 长提示价`)], [windowTok, t(`≈${windowTok / 1000}k tokens · context window`, `≈${windowTok / 1000}k token · 上下文窗口`)]].map(([tok, l]) => `<i style="left:${tok * BPT / AXIS * 100}%"><span>${l}</span></i>`).join('')}</div>
+    ${bar(1, 'anthropic', seg('sb-idx', k => pct(readIdxAt(k))) + seg('sb-rest', k => readIdxAt(k) >= AXIS ? '0%' : pct(restA)) + '<span class="sb-over">' + t('beyond the window', '超出窗口') + '</span>', per(k => `${k > 1 ? '≈' : ''}${readLabel(totAt(k))}`))}
+    ${bar(2, 'context', seg('sb-proc', () => pct(proc)) + seg('sb-rest', () => pct(restC)), per(() => readLabel(proc + restC)))}
+    <div class="sb-axis" aria-hidden="true">${[0, 200, 400, 600, 800, 1000].map(v => `<span style="left:${v / 10}%">${v === 1000 ? '1 MB' : v ? `${v} KB` : '0'}</span>`).join('')}</div></div>${compKey([['sc-map', t('index read (today, plus projected growth)', '读入的总索引（当前实测 + 推算增长）')], ['sc-proc', t('query procedure', '查询流程')], ['sc-search', t('other reads (today)', '其他读取（当前实测）')]])}`;
+  const ctl = `<div class="scale-ctl" role="group" aria-label="${t('Knowledge size', '知识规模')}"><span>${t('Knowledge size', '知识规模')}</span>${SCALES.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === 1}">${k}×</button>`).join('')}<small>${t('today’s knowledge = 1×', '本测评的知识 = 1×')}</small></div>`;
+  const demo = `<div class="scale-demo" data-scale="1">${ctl}${lane('anthropic', wikiSteps)}${lane('context', ctxSteps)}
+    <p class="qpath-note">${t('Context has no global index pass; about half of its Haiku answers also glance at the small workspace map.', 'Context 没有通读全局索引这一步；约一半的 Haiku 答案还会看一眼很小的工作区地图。')}</p>${chart}
+    ${note(t(`<b>Projection, not measured:</b> 1× is today's measured Haiku mean (Anthropic Wiki ${num(totA)} KB, Context ${num(totC)} KB). Larger sizes add only the growth of the index: ${bytesLabel(idx)} more per 1×, assuming it grows in proportion to its entries (≈${Math.round(perEntry)} B per entry), and about ${BPT} bytes per token. Everything else stays at today's values, although the red-flag digest and the workspace map would also grow.`, `<b>推算，非实测：</b>1× 是本测评 Haiku 的实测均值（Anthropic Wiki ${num(totA)} KB，Context ${num(totC)} KB）。更大的规模只加上总索引的增长：每多 1× 多 ${bytesLabel(idx)}，假设总索引随条目数等比例增长（每条约 ${Math.round(perEntry)} 字节），约 ${BPT} 字节折合 1 个 token。其余部分按当前实测值计，但风险汇总和工作区地图其实也会变大。`))}</div>`;
+  const text = t(`In a large knowledge base, especially one that also holds code knowledge spread over thousands of files, the index Anthropic Wiki routes every question through grows with it: each answer takes in more text before it starts, which raises the cost, slows the answer and can hurt its quality. Context does not route the agent through a global index. Its query procedure searches the knowledge and its sources directly and opens only the matching pages, so the agent does not have to take in the whole knowledge base before answering, and that lets it scale to larger repositories. This benchmark measured only today's size; the larger sizes above are a projection.`,
+    `在大型知识库里，尤其是还包含代码知识、文件动辄成千上万的知识库里，Anthropic Wiki 每道题都要经过的总索引会跟着变大：每个答案开始之前要先读入更多文本，成本更高、回答更慢，也可能影响质量。Context 不让 Agent 经过全局索引：查询流程直接检索知识和原始来源，只打开匹配的页面，Agent 不必先读入整个知识库，因此能扩展到更大的仓库。本测评只测了当前规模，上面更大规模的数字是推算。`);
+  return `<section class="section" id="scale">${secTitle(t('As the knowledge grows', '知识规模变大以后'), null)}${panel(`
+    <h3 class="ph">${t('Today: volumes and what one Haiku answer reads', '当前：数据量和每个 Haiku 答案读取的内容')}</h3>${vol}
+    <div class="vol-reads"><h3 class="ph">${t('Read per Haiku answer', '每个 Haiku 答案读取的内容')} <small>${t('KB, mean of 30 answers', 'KB，30 个答案的均值')}</small></h3>${reads}</div>
+    <h3 class="ph" style="margin-top:22px">${t('Two query paths as the knowledge grows', '知识变大时的两条查询路径')}</h3>${demo}
+    <p class="scale-text">${text}</p>
+    ${sources('corpus/', 'builds/anthropic-wiki/wiki/_index.md', 'builds/context/workspace/knowledge/', 'questions/inspect-search/benchmark.md', 'analysis/answer-toolcalls.json', 'reproduction/pricing.json')}`)}</section>`;
+}
+// the scale demo plays 1x, 10x, 100x once when it comes into view; a click takes over; reduced motion shows 100x at once
+let scaleTimers = [];
+function setupScaleDemo() {
+  scaleTimers.forEach(clearTimeout); scaleTimers = [];
+  const demo = document.querySelector('.scale-demo');
+  if (!demo) return;
+  const set = (k, replay = true) => {
+    demo.dataset.scale = k;
+    demo.querySelectorAll('.scale-ctl button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === String(k))));
+    if (replay) { demo.classList.remove('run'); void demo.offsetWidth; demo.classList.add('run'); }
+  };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  demo.querySelectorAll('.scale-ctl button').forEach(b => b.addEventListener('click', () => { scaleTimers.forEach(clearTimeout); scaleTimers = []; set(+b.dataset.k, !still); }));
+  if (still) { set(100, false); return; }
+  const play = () => SCALES.forEach((k, i) => scaleTimers.push(setTimeout(() => set(k), i * 4200)));
+  if (!('IntersectionObserver' in window)) return play();
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); play(); } }, { threshold: 0.35 });
+  io.observe(demo);
 }
 
 // ----- why Context is cheaper -----
@@ -533,6 +605,7 @@ function render() {
   window.scrollTo(0, 0);
   const sec = new URLSearchParams(raw.split('?')[1] || '').get('s');
   if (sec) requestAnimationFrame(() => document.getElementById(sec)?.scrollIntoView({ block: 'start' }));
+  setupScaleDemo();
   document.querySelector('.menu-button').addEventListener('click', e => { const o = document.body.classList.toggle('menu-open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
   document.querySelector('[data-close-menu]').addEventListener('click', () => document.body.classList.remove('menu-open'));
   document.getElementById('lang-toggle').addEventListener('click', () => {

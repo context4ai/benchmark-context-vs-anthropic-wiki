@@ -1482,6 +1482,11 @@
   }
  },
  "outputs": {
+  "corpus": {
+   "files": 10,
+   "bytes": 2782453
+  },
+  "query_procedure_bytes": 9377,
   "anthropic": {
    "files": 179,
    "bytes": 1075359,
@@ -1693,5 +1698,8 @@
    "cache_read": 0.1,
    "output": 10.0
   }
+ },
+ "long_prompt_over": {
+  "haiku": 100000
  }
 }

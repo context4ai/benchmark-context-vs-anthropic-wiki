@@ -56,6 +56,7 @@ QIDS = [q['id'] for q in questions]
 # ---------- answers: time, tokens, cost ----------
 pricing = load('reproduction/pricing.json')['prices']
 PRICE = {'haiku': pricing['claude-haiku-5-5'], 'sonnet': pricing['claude-sonnet-5-5']}
+LONG = load('reproduction/pricing.json')['long_prompt_prices']  # prompt size (tokens) above which the long-prompt price applies
 usage, answers, scheduler = {}, {}, {}
 for side, folder in SIDES.items():
     u = load(f'answers/{folder}/usage.json')
@@ -226,7 +227,11 @@ pkg_kinds = Counter()
 for f in art_c['files']:
     p = f['path'].split('/', 2)[2]
     pkg_kinds['knowledge pages' if p.startswith(('wikis/business/', 'guides/faq/')) else 'query skill' if p.startswith('skills/') else 'indexes and metadata'] += 1
+corpus = sorted((ROOT / 'corpus').glob('*.md'))
+proc = ROOT / 'questions/inspect-search/benchmark.md'
 outputs = {
+    'corpus': {'files': len(corpus), 'bytes': sum(f.stat().st_size for f in corpus)},
+    'query_procedure_bytes': proc.stat().st_size if proc.exists() else None,
     'anthropic': {'files': art_a['file_count'], 'bytes': art_a['total_bytes'], 'parts': {k: {'files': v[0], 'bytes': v[1]} for k, v in sorted(parts.items())},
                   'index_entries': report['index_entries'], 'open_questions_left': report['still_open'], 'batches': report['batches_expected']},
     'context': {'pages': pages, 'pages_bytes': sum(p['bytes'] or 0 for p in pages), 'package_files': art_c['file_count'],
@@ -250,7 +255,7 @@ anchors = {'keys': {q: line_of('judge/keys.json', rf'^\s*"{q}": \{{') for q in Q
            'rulings': line_of('judge/answer-keys.json', r'^\s*"rulings"')}
 data = {'anchors': anchors, 'errors': errors, 'generated': datetime.now().strftime('%Y-%m-%d'), 'questions': questions, 'answers': answers, 'scheduler_usd': scheduler,
         'judges': judges, 'toolcalls': toolcalls, 'build': build, 'outputs': outputs, 'official': OFFICIAL,
-        'pricing': {m: PRICE[m] for m in MODELS}}
+        'pricing': {m: PRICE[m] for m in MODELS}, 'long_prompt_over': {'haiku': LONG['claude-haiku-5-5']['over']}}
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n')
 print(f"data.json: {len(questions)} questions; judges " + ', '.join(f"{j} {v['files']}/{N_ANSWERS} ({v['status']})" for j, v in judges.items()))
