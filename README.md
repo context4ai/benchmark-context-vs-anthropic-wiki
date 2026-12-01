@@ -1,16 +1,14 @@
-# Context vs Anthropic Wiki: a knowledge-base benchmark
+# Context vs. Anthropic Wiki on the Same Dataset
 
-**Website: <https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/>**: results, method and evidence, in English and Chinese.
-**Knowledge site built by Context: <https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/kb/>**
+**[Benchmark website](https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/)** · **[Knowledge site built by Context](https://context4ai.github.io/benchmark-context-vs-anthropic-wiki/kb/)** · English / 中文
 
-Two ways of turning the same documents into a knowledge base that agents answer from, compared on the same questions, models and judge:
+Two ways of turning the same documents into a knowledge base for agents, compared on the same questions, the same models and the same judge.
+**Accuracy is level on this question set. With Haiku, Context answers cost 31% less and arrive about 8.5 s sooner.**
 
-- **Anthropic Wiki**: the `managed-agents/knowledge-wiki` quickstart from
-  [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) @ `4a4224b`,
-  replicated locally. Claude Code subagents stand in for Managed Agents threads, and a directory stands in for the memory store.
-  The official prompts and the official 25-batch split are used unchanged.
-- **Context**: the community edition of [Context](https://github.com/context4ai/context)
-  (`@c4a/context` 0.7.109 from npm), which builds reviewed knowledge pages and a knowledge package.
+| | What it is |
+| --- | --- |
+| **Anthropic Wiki** | The [`managed-agents/knowledge-wiki`](https://github.com/anthropics/claude-quickstarts/tree/4a4224bdf0e9cfb3332167b69c90457403813625/managed-agents/knowledge-wiki) quickstart (`4a4224b`), replicated locally. Claude Code subagents stand in for Managed Agents threads, and a directory stands in for the memory store. The official prompts and 25-batch split are unchanged. |
+| **Context** | The community edition of [Context](https://github.com/context4ai/context) (`@c4a/context` 0.7.109 from npm). It builds reviewed knowledge pages and a knowledge package. |
 
 ## Setup
 
