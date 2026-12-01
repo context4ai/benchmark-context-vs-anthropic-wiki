@@ -42,3 +42,5 @@ The 10 public questions from the quickstart notebook, verbatim (`questions/quest
 | Prompt tokens | Input + cache write + cache read, summed over the requests of one answer |
 | Cost | Per request, at list price: input, cache write (5-minute writes at 1.25×, 1-hour writes at 2× input), cache read and output |
 | Build time | Wall time from the launch prompt to the last build message (`reproduction/session_usage.py`) |
+
+**About time.** Times depend on network latency, API load and the test machine. Both sides ran at the same time on the same machine and network: the two builds started 11 s apart, and so did the two answer runs. The comparison between the sides therefore holds, but absolute times are not comparable with the official figures. Those were recorded on Managed Agents, possibly in a faster environment.
