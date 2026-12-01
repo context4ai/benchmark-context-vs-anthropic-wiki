@@ -1,0 +1,23 @@
+---
+name: defm14a-merger-proxy-part8
+description: "defm14a-merger-proxy-part8: relationships from source document defm14a-merger-proxy-part8; read when checking figures, relations or gaps for this document."
+metadata: source-level file; one of metrics, relations and open_questions for the same document
+---
+[[squarespace]] | gives_interim_operating_covenants_to | [[spaceship-purchaser]] (Sections 5.1-5.2; signing to earlier of termination or Effective Time; Parent consent not unreasonably withheld) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | gives_no_shop_covenant_to | [[spaceship-purchaser]] (Section 5.3(a); from No-Shop Period Start Date) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | may_change_recommendation_for_intervening_event_only_after_notice_to | [[spaceship-purchaser]] (Section 5.3(d)(i); four Business Days notice and good-faith negotiation) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | may_terminate_for_superior_proposal_only_after_notice_to | [[spaceship-purchaser]] (Section 5.3(d)(ii); four Business Days notice, two Business Days for material revisions) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | must_notify_acquisition_proposals_within_24_hours_to | [[spaceship-purchaser]] (Section 5.3(e); identity, terms and unredacted materials) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | files_hsr_notification_jointly_with | [[spaceship-purchaser]] (Section 6.2(a); within ten Business Days after signing) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[spaceship-purchaser]] | must_take_steps_to_eliminate_antitrust_impediments_including_divestitures_of_company_assets_for | [[squarespace]] (Section 6.2(b); no divestiture cap stated in this part) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[permira]] | is_equity_investor_committing_cash_to | [[spaceship-purchaser]] (Section 4.11(a) Equity Commitment Letter; amounts set in the letter, not in this part) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | is_express_third_party_beneficiary_of_equity_commitment_letter_from | [[permira]] (Section 4.11(a), exercise of rights under Section 9.8(b)) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | retains_company_financial_advisor | [[jp-morgan-securities]] (Section 3.26; engagement letter made available to Parent) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | retains_special_committee_advisor | [[centerview-partners]] (Section 3.26; engagement letter made available to Parent) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[spaceship-group-mergerco]] | is_wholly_owned_by | [[spaceship-purchaser]] (Section 4.8: 1,000 authorized shares, par $0.01, one share outstanding) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | represents_no_unresolved_sec_comment_letters_and_no_unremediated_material_weakness_to | [[spaceship-purchaser]] (Section 3.10(c); as of signing) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | represents_no_collective_bargaining_agreements_to | [[spaceship-purchaser]] (Section 3.19(b); no organizing activity in three years) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[squarespace]] | gives_no_excess_parachute_or_280g_acceleration_representation_to | [[spaceship-purchaser]] (Section 3.18(e), except as provided in Section 2.8) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[spaceship-purchaser]] | represents_financing_commitments_unamended_and_sufficient_to | [[squarespace]] (Section 4.11(b)-(c); sufficiency assumes Reinvestment Stockholders perform Support Agreements) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[spaceship-purchaser]] | represents_fee_funding_agreement_delivered_to | [[squarespace]] (Section 4.10; FFA Investors deliver concurrently with signing) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]
+[[spaceship-purchaser]] | represents_no_interested_stockholder_status_with_respect_to | [[squarespace]] (Section 4.6; DGCL Section 203, three years before signing) | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part8]

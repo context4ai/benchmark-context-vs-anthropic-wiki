@@ -1,0 +1,84 @@
+{
+  "title": "SQSP Deal Knowledge",
+  "description": "14 reviewed pages built by Context from 8 SEC filings and 2 analyst notes.",
+  "home": {
+    "title": "Squarespace take-private",
+    "slogan": "Every term, figure and party in the deal, traced to its filing",
+    "description": "14 reviewed pages built by Context from 8 SEC filings and 2 analyst notes: the parties, the price and terms over time, the financing, the financials and governance, and the conflicts a diligence team would flag.",
+    "actions": [
+      {
+        "theme": "brand",
+        "text": "Browse the deal map",
+        "link": "{firstSection}"
+      },
+      {
+        "theme": "alt",
+        "text": "LLM Docs",
+        "link": "/llms/index.html"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Source filings",
+        "description": "The 10 documents this knowledge was built from.",
+        "href": "https://github.com/context4ai/benchmark-context-vs-anthropic-wiki/tree/main/corpus"
+      },
+      {
+        "title": "Built with Context",
+        "description": "The community edition of Context.",
+        "href": "https://github.com/context4ai/context"
+      }
+    ]
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "SQSP 交易知识库",
+      "description": "Context 根据 8 份 SEC 文件和 2 份分析师笔记写成的 14 篇已审核知识页。",
+      "home": {
+        "title": "Squarespace 私有化交易",
+        "slogan": "交易里的每个条款、数字和参与方，都能追到原始文件",
+        "description": "Context 根据 8 份 SEC 文件和 2 份分析师笔记写成的 14 篇已审核知识页：交易各方、价格与条款的变化、融资安排、财务与治理，以及尽调团队会关注的冲突。",
+        "actions": [
+          {
+            "theme": "brand",
+            "text": "浏览交易地图",
+            "link": "{firstSection}"
+          },
+          {
+            "theme": "alt",
+            "text": "LLM 文档",
+            "link": "/llms/index.html"
+          }
+        ],
+        "resources": [
+          {
+            "title": "原始文件",
+            "description": "本知识所依据的 10 份文件。",
+            "href": "https://github.com/context4ai/benchmark-context-vs-anthropic-wiki/tree/main/corpus"
+          },
+          {
+            "title": "Built with Context",
+            "description": "Context 社区版。",
+            "href": "https://github.com/context4ai/context"
+          }
+        ]
+      },
+      "_benchmarkResource": {
+        "title": "测评：Context 对比 Anthropic Wiki",
+        "description": "本知识的构建过程，以及与 Anthropic 官方 quickstart 的比较。"
+      }
+    }
+  },
+  "extensions": {
+    "root": "src/site",
+    "slots": {
+      "brand": "components/DealMark.vue",
+      "banner": "components/DealHero.vue",
+      "resources": "components/DealResources.vue"
+    }
+  },
+  "_benchmarkResource": {
+    "title": "Benchmark: Context vs Anthropic Wiki",
+    "description": "How this knowledge was built and how it compares with Anthropic's knowledge-wiki quickstart."
+  }
+}

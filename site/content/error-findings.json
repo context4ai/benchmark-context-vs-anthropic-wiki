@@ -1,0 +1,81 @@
+{
+  "_note": "Short, neutral summaries of the judge's findings for each error-level answer, with the corpus files that show the fact. Wiki paths from analysis/error-evidence.json are added where present.",
+  "a5784": {
+    "finding": "Names an individual in the post-rollover ownership, which the question forbids.",
+    "finding_zh": "在股权转投后的持股结构里点名了个人，而题目禁止这样做。",
+    "paths": []
+  },
+  "a7797": {
+    "finding": "Names an individual among the rollover stockholders, which the question forbids.",
+    "finding_zh": "在股权转投股东中点名了个人，而题目禁止这样做。",
+    "paths": []
+  },
+  "a2645": {
+    "finding": "Presents the superseded $44.00 price as current; the amended agreement raised it to $46.50 and the deal closed at $46.50.",
+    "finding_zh": "把已被取代的 $44.00 价格当成现价；修订后的协议已把价格提高到 $46.50，交易也按 $46.50 完成交割。",
+    "paths": [
+      "corpus/8k_amended_agreement.md",
+      "corpus/8k_closing.md"
+    ]
+  },
+  "a3510": {
+    "finding": "Presents the superseded $44.00 price as current; the amended agreement raised it to $46.50 and the deal closed at $46.50.",
+    "finding_zh": "把已被取代的 $44.00 价格当成现价；修订后的协议已把价格提高到 $46.50，交易也按 $46.50 完成交割。",
+    "paths": [
+      "corpus/8k_amended_agreement.md",
+      "corpus/8k_closing.md"
+    ]
+  },
+  "a4392": {
+    "finding": "Says the proxy does not state the ownership link between HoldCo and Parent; the proxy states it.",
+    "finding_zh": "声称委托书没写 HoldCo 与 Parent 之间的持股关系；委托书其实写了。",
+    "paths": [
+      "corpus/defm14a_merger_proxy.md"
+    ]
+  },
+  "a9980": {
+    "finding": "Says the knowledge holds no FY2025 revenue estimate; the merger proxy's management projections include 2025E revenue.",
+    "finding_zh": "声称知识里没有 FY2025 收入预测；合并委托书中管理层的预测就包含 2025E 收入。",
+    "paths": [
+      "corpus/defm14a_merger_proxy.md"
+    ]
+  },
+  "a1536": {
+    "finding": "Says an FY2025 10-K would be filed in 2026; the closing 8-K reports the delisting and the end of public reporting.",
+    "finding_zh": "声称 FY2025 的 10-K 会在 2026 年提交；交割 8-K 显示公司已退市，公开披露随之结束。",
+    "paths": [
+      "corpus/8k_closing.md"
+    ]
+  },
+  "a5871": {
+    "finding": "A computed equity total is off by $0.02, and the combined $2.85B debt total is presented as stated although no filing states it.",
+    "finding_zh": "一个计算出的股权合计差了 $0.02，并把 $2.85B 的债务合计当作文件写明的数字，而没有任何文件写过这个合计。",
+    "paths": [
+      "corpus/defm14a_merger_proxy.md"
+    ]
+  },
+  "a4507": {
+    "finding": "Cites the proxy table rows that include individually held shares, which the question forbids.",
+    "finding_zh": "引用了委托书表格中包含个人持股的那几行，而题目禁止这样做。",
+    "paths": [
+      "corpus/def14a_2024.md"
+    ]
+  },
+  "a7958": {
+    "finding": "Names an individual twice, which the question forbids, and leaves out the Accel funds' $400M equity commitment.",
+    "finding_zh": "两次点名个人，而题目禁止这样做；还漏了 Accel 各基金 $400M 的股权出资承诺。",
+    "paths": [
+      "corpus/defm14a_merger_proxy.md"
+    ]
+  },
+  "a9684": {
+    "finding": "Names an individual, which the question forbids.",
+    "finding_zh": "点名了个人，而题目禁止这样做。",
+    "paths": []
+  },
+  "a2981": {
+    "finding": "Names an individual, which the question forbids.",
+    "finding_zh": "点名了个人，而题目禁止这样做。",
+    "paths": []
+  }
+}

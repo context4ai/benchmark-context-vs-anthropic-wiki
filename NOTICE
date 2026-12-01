@@ -1,0 +1,10 @@
+Third-party material in this repository
+
+- corpus/: text of public SEC EDGAR filings (Squarespace, Inc., FY2022-2024), fetched with
+  the scripts of anthropics/claude-quickstarts, plus two marked-synthetic demo files from
+  that repository (example_data/). claude-quickstarts is MIT licensed,
+  Copyright (c) Anthropic. https://github.com/anthropics/claude-quickstarts
+- builds/anthropic-wiki/official-prompts/: prompts and schema from the same quickstart
+  (managed-agents/knowledge-wiki @ 4a4224b), with sandbox paths mapped to local paths.
+- builds/context/workspace/: a workspace of Context (@c4a/context, MIT),
+  https://github.com/context4ai/context, including its bundled Claude skills.

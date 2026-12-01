@@ -1,0 +1,321 @@
+{
+  "window": {
+    "since": "2026-12-01T09:28:40Z",
+    "until": "2026-12-01T10:31:30Z"
+  },
+  "transcripts": [
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-020.jsonl",
+      "sidechain": true,
+      "requests": 58
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-008.jsonl",
+      "sidechain": true,
+      "requests": 39
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-017.jsonl",
+      "sidechain": true,
+      "requests": 53
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-005.jsonl",
+      "sidechain": true,
+      "requests": 34
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-003.jsonl",
+      "sidechain": true,
+      "requests": 26
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-012.jsonl",
+      "sidechain": true,
+      "requests": 48
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-011.jsonl",
+      "sidechain": true,
+      "requests": 53
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-002.jsonl",
+      "sidechain": true,
+      "requests": 44
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-010.jsonl",
+      "sidechain": true,
+      "requests": 46
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-014.jsonl",
+      "sidechain": true,
+      "requests": 46
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-013.jsonl",
+      "sidechain": true,
+      "requests": 41
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-021.jsonl",
+      "sidechain": true,
+      "requests": 26
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-015.jsonl",
+      "sidechain": true,
+      "requests": 38
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-023.jsonl",
+      "sidechain": true,
+      "requests": 21
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-006.jsonl",
+      "sidechain": true,
+      "requests": 20
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-007.jsonl",
+      "sidechain": true,
+      "requests": 43
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-018.jsonl",
+      "sidechain": true,
+      "requests": 37
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-004.jsonl",
+      "sidechain": true,
+      "requests": 10
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-016.jsonl",
+      "sidechain": true,
+      "requests": 19
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-001.jsonl",
+      "sidechain": true,
+      "requests": 43
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-019.jsonl",
+      "sidechain": true,
+      "requests": 53
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-009.jsonl",
+      "sidechain": true,
+      "requests": 37
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>/subagents/agent-022.jsonl",
+      "sidechain": true,
+      "requests": 65
+    },
+    {
+      "file": "context-init/20261201-sonnet/transcripts/<session>.jsonl",
+      "sidechain": false,
+      "requests": 125
+    }
+  ],
+  "start": "2026-12-01T09:28:40.616000+00:00",
+  "end": "2026-12-01T10:30:55.269000+00:00",
+  "wall_seconds": 3734.653,
+  "active_seconds": 3618.617000000019,
+  "requests": 1025,
+  "by_model": {
+    "claude-haiku-5-5": {
+      "requests": 900,
+      "subagent_requests": 900,
+      "input": 1800,
+      "cache_write_5m": 4035693,
+      "cache_write_1h": 0,
+      "cache_read": 91192070,
+      "output": 1767891,
+      "list_usd": 8.720039364999995
+    },
+    "claude-sonnet-5-5": {
+      "requests": 125,
+      "subagent_requests": 0,
+      "input": 298,
+      "cache_write_5m": 0,
+      "cache_write_1h": 273459,
+      "cache_read": 22481900,
+      "output": 66228,
+      "list_usd": 4.0049019999999995
+    }
+  },
+  "total_list_usd": 12.724941,
+  "unpriced_models": [],
+  "agents_called": [
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:02.439Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: 10-K FY2022"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:07.119Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: 10-K FY2023"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:11.039Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: 10-Q Q1 2024"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:16.265Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: three small 8-Ks"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:20.748Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: DEF 14A 2024"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:27.355Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: proxy lines 1-1100"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:33.733Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: proxy lines 1100-3200"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:39.804Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: proxy lines 3198-5500"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:46.310Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Notes: proxy lines 5500-8473"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:43:13.880Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft entity register article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:43:18.784Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft insiders/rollover article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:43:23.149Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft advisors/lenders article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:43:27.924Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft timeline article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:55:59.570Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft original merger terms"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:56:04.634Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft September amendment article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:56:09.734Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft financing and closing article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:56:14.561Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft support/rollover agreements"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:05:15.119Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft reported financials"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:05:19.695Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft fairness opinion article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:05:24.457Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft governance article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:05:29.292Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft EBITDA definitions article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:15:12.889Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft red flags FAQ article"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:15:18.735Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Draft document register article"
+    }
+  ],
+  "warnings": []
+}

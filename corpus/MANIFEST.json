@@ -1,0 +1,72 @@
+[
+  {
+    "file": "10k_fy2022.md",
+    "from": "data_room/docs/10k_fy2022.txt",
+    "source_sha256": "1f504da1b127f67cd594461a8a75373ae1b9672de10bb90ca4b02f9c3aa309f3",
+    "sha256": "43b069144e3d066323723f0097c26724284ffb6f4263f752c05ffce9eec8f5b4",
+    "bytes": 453132
+  },
+  {
+    "file": "10k_fy2023.md",
+    "from": "data_room/docs/10k_fy2023.txt",
+    "source_sha256": "4591eb78c77c8ef58aa062fc99be59103fcf84b869063e04834c076d26366f2b",
+    "sha256": "7838853f961f1ba004d3f3571dc0c6804668bc79c8cae9415bbbfbdcd8fe9a08",
+    "bytes": 473685
+  },
+  {
+    "file": "10q_q1_2024.md",
+    "from": "data_room/docs/10q_q1_2024.txt",
+    "source_sha256": "daf94ed6cedea2abc87410eef6f37d36bb56aa2da05068c553257646fc81a58b",
+    "sha256": "bb91cbb224c15bbf87ffbe429de95c4650a1f51ddbeb4522394baed76a4a7894",
+    "bytes": 294607
+  },
+  {
+    "file": "8k_amended_agreement.md",
+    "from": "data_room/docs/8k_amended_agreement.txt",
+    "source_sha256": "5cfcd4ef66a72efc262856e57276b0bc9f738826549b8e74a6a2bd61638f9ac9",
+    "sha256": "71b83ac7f1243778e807c61dcfc8bcce7041abb5f394c5ca3c50c0bc3cea5b7d",
+    "bytes": 35204
+  },
+  {
+    "file": "8k_closing.md",
+    "from": "data_room/docs/8k_closing.txt",
+    "source_sha256": "1aadc4df1e5abf33ad08a90bd9605045ef99d2f3ae43cc9bcd3a9602c3664c1b",
+    "sha256": "1354d7d9b4ad89bf161de38441e14b33ab528c82519400253c47594ed627c775",
+    "bytes": 18184
+  },
+  {
+    "file": "8k_merger_announcement.md",
+    "from": "data_room/docs/8k_merger_announcement.txt",
+    "source_sha256": "ba81870afe882aefd38e9ee38da1f40ff0f4b3766a40d752fc600cf0af874fe6",
+    "sha256": "f6a13ed93a0f5706eeb3c86a6eb1acbcb3b26e5e63bd45e5fa76262a30b63b76",
+    "bytes": 32363
+  },
+  {
+    "file": "def14a_2024.md",
+    "from": "data_room/docs/def14a_2024.txt",
+    "source_sha256": "a6ad1573a0f86af4683584fa8aa8bb97675ffa60a0d1c7b5e437cdace9be587d",
+    "sha256": "cfb78653f70961e3d301f46cab406b6b55f21c6617dd2a8c51fec05c3dee854b",
+    "bytes": 156829
+  },
+  {
+    "file": "defm14a_merger_proxy.md",
+    "from": "data_room/docs/defm14a_merger_proxy.txt",
+    "source_sha256": "651c05e91a77f9662541cb48dccaebe45748ab27ddd2ecfa900e9482481d0b1e",
+    "sha256": "1c17c46be9c9c9a61f6d392f30c16a7c3918407a0ab8429f54c97b60340a2a20",
+    "bytes": 1316090
+  },
+  {
+    "file": "analyst_note.md",
+    "from": "example_data/analyst_note.docx",
+    "source_sha256": "e3a7398635db89ba818436fec3917cd4ee16b03e0e25c12b2b400316745d6a64",
+    "sha256": "c37e8c718f86f7b3bca1d37111a47944d8606108a7a5c8e568253766f018615d",
+    "bytes": 1313
+  },
+  {
+    "file": "data_provider_extract.md",
+    "from": "example_data/data_provider_extract.csv",
+    "source_sha256": "c765b6e59a293452a9e4dafbd07939e9619d9017ddb3f68496c18c941bc27ee7",
+    "sha256": "c295b03f72f99e315a6b052016ce79778826d5445d2809c4b420f8eb634a472a",
+    "bytes": 1046
+  }
+]

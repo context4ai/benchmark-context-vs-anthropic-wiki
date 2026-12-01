@@ -1,0 +1,174 @@
+{
+  "anthropic": {
+    "haiku": {
+      "answers": 30,
+      "calls_mean": 7.53,
+      "calls_per_class_mean": {
+        "read index map": 1.93,
+        "read red-flag digest": 0.97,
+        "read task prompt": 1.0,
+        "read wiki page": 1.0,
+        "search wiki": 1.57,
+        "write answer": 1.07
+      },
+      "kb_read_per_class_mean": {
+        "read index map": 21.9,
+        "read red-flag digest": 11.6,
+        "read wiki page": 7.3,
+        "search wiki": 15.4
+      },
+      "kb_read_mean": 56.2,
+      "answers_tracing_sources": 0,
+      "top_sequences": [
+        {
+          "sequence": "read task prompt > read index map > search wiki > read wiki page > search wiki > read red-flag digest > write answer",
+          "answers": 2
+        },
+        {
+          "sequence": "read task prompt > read index map > read index map > read red-flag digest > search wiki > read red-flag digest > write answer",
+          "answers": 2
+        },
+        {
+          "sequence": "read task prompt > read index map > read index map > search wiki > read red-flag digest > write answer",
+          "answers": 2
+        },
+        {
+          "sequence": "read task prompt > read index map > read wiki page > read wiki page > search wiki > read red-flag digest > write answer",
+          "answers": 1
+        },
+        {
+          "sequence": "read task prompt > read index map > read index map > read wiki page > read red-flag digest > write answer",
+          "answers": 1
+        }
+      ]
+    },
+    "sonnet": {
+      "answers": 30,
+      "calls_mean": 5.3,
+      "calls_per_class_mean": {
+        "other": 0.03,
+        "read index map": 1.07,
+        "read red-flag digest": 0.53,
+        "read task prompt": 1.0,
+        "read wiki page": 0.47,
+        "search wiki": 1.23,
+        "write answer": 0.97
+      },
+      "kb_read_per_class_mean": {
+        "other": 0.0,
+        "read index map": 10.3,
+        "read red-flag digest": 3.2,
+        "read wiki page": 5.5,
+        "search wiki": 5.6
+      },
+      "kb_read_mean": 24.6,
+      "answers_tracing_sources": 0,
+      "top_sequences": [
+        {
+          "sequence": "read task prompt > read index map > search wiki > search wiki > search wiki > write answer",
+          "answers": 4
+        },
+        {
+          "sequence": "read task prompt > read index map > read wiki page > read wiki page > write answer",
+          "answers": 3
+        },
+        {
+          "sequence": "read task prompt > read index map > search wiki > search wiki > write answer",
+          "answers": 3
+        },
+        {
+          "sequence": "read task prompt > read index map > read red-flag digest > write answer",
+          "answers": 2
+        },
+        {
+          "sequence": "read task prompt > read index map > read wiki page > write answer",
+          "answers": 2
+        }
+      ]
+    }
+  },
+  "context": {
+    "haiku": {
+      "answers": 30,
+      "calls_mean": 6.33,
+      "calls_per_class_mean": {
+        "read knowledge page": 0.97,
+        "read query procedure": 1.0,
+        "read task prompt": 1.0,
+        "read workspace map": 0.53,
+        "search knowledge": 1.83,
+        "write answer": 1.0
+      },
+      "kb_read_per_class_mean": {
+        "read knowledge page": 7.7,
+        "read query procedure": 9.2,
+        "read workspace map": 2.7,
+        "search knowledge": 11.5
+      },
+      "kb_read_mean": 31.1,
+      "answers_tracing_sources": 0,
+      "top_sequences": [
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > search knowledge > write answer",
+          "answers": 4
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > search knowledge > write answer",
+          "answers": 3
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > read knowledge page > read knowledge page > write answer",
+          "answers": 3
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > write answer",
+          "answers": 2
+        },
+        {
+          "sequence": "read task prompt > read query procedure > read workspace map > search knowledge > read knowledge page > read knowledge page > write answer",
+          "answers": 2
+        }
+      ]
+    },
+    "sonnet": {
+      "answers": 30,
+      "calls_mean": 5.53,
+      "calls_per_class_mean": {
+        "read knowledge page": 0.93,
+        "read query procedure": 1.0,
+        "read task prompt": 1.0,
+        "search knowledge": 1.6,
+        "write answer": 1.0
+      },
+      "kb_read_per_class_mean": {
+        "read knowledge page": 9.0,
+        "read query procedure": 9.3,
+        "search knowledge": 8.0
+      },
+      "kb_read_mean": 26.2,
+      "answers_tracing_sources": 0,
+      "top_sequences": [
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > write answer",
+          "answers": 15
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > write answer",
+          "answers": 5
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > read knowledge page > write answer",
+          "answers": 3
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > read knowledge page > search knowledge > write answer",
+          "answers": 2
+        },
+        {
+          "sequence": "read task prompt > read query procedure > search knowledge > search knowledge > read knowledge page > read knowledge page > write answer",
+          "answers": 1
+        }
+      ]
+    }
+  }
+}

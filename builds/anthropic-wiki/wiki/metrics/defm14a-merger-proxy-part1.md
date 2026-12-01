@@ -1,0 +1,33 @@
+---
+name: defm14a-merger-proxy-part1
+description: "defm14a-merger-proxy-part1: reported financial figures from source document defm14a-merger-proxy-part1; read when checking figures, relations or gaps for this document."
+metadata: source-level file; one of metrics, relations and open_questions for the same document
+---
+Per Share Price (cash per Squarespace Common Stock) | $44.00 | merger consideration, without interest, less withholding taxes; applies to Class A, B and C | at Effective Time (signed 2024-05-13) | [source: defm14a-merger-proxy-part1]
+Closing price of Squarespace Common Stock | $38.19 | last trading day before public announcement | 2024-05-10 | [source: defm14a-merger-proxy-part1]
+90-day volume weighted average trading price | $34.09 | 90-day VWAP ending on the last trading day before announcement | 2024-05-10 | [source: defm14a-merger-proxy-part1]
+Premium of Per Share Price to closing price | approximately 15% | (44.00 / 38.19 - 1) as stated in the filing | 2024-05-10 | [source: defm14a-merger-proxy-part1]
+Premium of Per Share Price to 90-day VWAP | approximately 29% | (44.00 / 34.09 - 1) as stated in the filing | 2024-05-10 | [source: defm14a-merger-proxy-part1]
+Squarespace Common Stock outstanding and entitled to vote | 138,475,404 shares | all classes, voting shares count as stated | 2024-06-30 | [source: defm14a-merger-proxy-part1]
+Shares beneficially owned by directors and executive officers (aggregate) | 60,441,520 shares, approximately 78.5% of voting power | beneficial ownership, voting power basis | 2024-06-30 | [source: defm14a-merger-proxy-part1]
+Voting power of Casalena (Anthony Casalena and controlled affiliates) | approximately 75.7% | share of voting power of outstanding Squarespace Common Stock | 2024-06-30 | [source: defm14a-merger-proxy-part1]
+Voting power of General Atlantic Rollover Stockholder | approximately 10.6% | share of voting power of outstanding Squarespace Common Stock | 2024-06-30 | [source: defm14a-merger-proxy-part1]
+Voting power of Accel Rollover Stockholders | approximately 2.6% | share of voting power of outstanding Squarespace Common Stock | 2024-06-30 | [source: defm14a-merger-proxy-part1]
+Equity Financing from Permira Investors (original commitment) | up to $2,426,000,000 | cash, in accordance with commitment percentages | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Equity Financing from Accel Investors (original commitment) | up to $400,000,000 | cash, in accordance with commitment percentages | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Equity Financing aggregate (Equity Investors) | up to $2,826,000,000 | sum of original Permira and Accel commitments | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Permira Investors Equity Commitment (amendment in process) | up to $2,327,091,488.93 | amended to match increased Term Facility | as of filing | [source: defm14a-merger-proxy-part1]
+Accel Equity Commitment (amendment in process) | up to $382,643,173.91 | amended to match increased Term Facility | as of filing | [source: defm14a-merger-proxy-part1]
+Term Facility (first lien senior secured term loan) | $2,300,000,000 | Second Amended and Restated Debt Commitment Letter | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+DDTL Facility (first lien senior secured delayed draw term loan) | $300,000,000 | Debt Commitment Letter | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Revolving Facility (first lien senior secured cash flow revolver) | $250,000,000 | Debt Commitment Letter | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Debt Financing total (Term + DDTL + Revolver) | $2,850,000,000 | commitments only; sum of the three stated facilities | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Fee Funding Agreement aggregate cap | $252,816,666.67 | Permira Investors' cap on Parent Termination Fee and related Parent costs | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Company Termination Fee (payable by Squarespace) | $198,700,000 | Merger Agreement; specified circumstances | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Parent Termination Fee (payable by Parent) | $231,816,666.67 | Merger Agreement; specified circumstances | 2024-05-13 | [source: defm14a-merger-proxy-part1]
+Post-rollover ownership of Parent's indirect parent: Casalena Rollover Stockholders | approximately 33.4% | after contribution and exchange, excludes Accel Equity Commitment | immediately after contribution (pre-closing) | [source: defm14a-merger-proxy-part1]
+Post-rollover ownership of Parent's indirect parent: General Atlantic Rollover Stockholder | approximately 8.5% | after contribution and exchange | immediately after contribution (pre-closing) | [source: defm14a-merger-proxy-part1]
+Post-rollover ownership of Parent's indirect parent: Accel Rollover Stockholders | approximately 0.5% | after contribution and exchange; excludes Accel Equity Commitment | immediately after contribution (pre-closing) | [source: defm14a-merger-proxy-part1]
+Combined Rollover Stockholder ownership of parent (as stated) | approximately 50.8% | filing says this includes the Accel Equity Commitment investment; does not equal the sum of the three components above (42.4%) | following contribution and Accel investment | [source: defm14a-merger-proxy-part1]
+Statutory appraisal interest rate | 5 percentage points over Federal Reserve discount rate, compounded quarterly | DGCL Section 262 default, unless court orders otherwise | effective date to judgment | [source: defm14a-merger-proxy-part1]
+Illustrative cash for 100 shares | $4,400 | 100 x Per Share Price, before withholding | at Effective Time | [source: defm14a-merger-proxy-part1]

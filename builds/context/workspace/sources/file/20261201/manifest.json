@@ -1,0 +1,277 @@
+{
+  "schema_version": "context.document-snapshot-batch.v1",
+  "source_type": "file",
+  "batch": "20261201",
+  "sources": {
+    "10k-fy2022": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/10k-fy2022",
+      "captured_at": "2026-12-01T09:32:47.061Z",
+      "snapshot_hash": "sha256:362e90213081bc0ec4ab2c5b60ce9451f5aff5556df2540733000e1d5720715c",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "10k-fy2022.md",
+          "source_path": "10k_fy2022.md",
+          "content_hash": "sha256:43b069144e3d066323723f0097c26724284ffb6f4263f752c05ffce9eec8f5b4",
+          "line_count": 2690,
+          "title": "10k_fy2022"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "10k-fy2023": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/10k-fy2023",
+      "captured_at": "2026-12-01T09:32:53.297Z",
+      "snapshot_hash": "sha256:d2d18624742bb98d2fe91b15915e0df22694d18a53127db44030a17c259bb539",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "10k-fy2023.md",
+          "source_path": "10k_fy2023.md",
+          "content_hash": "sha256:7838853f961f1ba004d3f3571dc0c6804668bc79c8cae9415bbbfbdcd8fe9a08",
+          "line_count": 2794,
+          "title": "10k_fy2023"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "10q-q1-2024": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/10q-q1-2024",
+      "captured_at": "2026-12-01T09:32:55.104Z",
+      "snapshot_hash": "sha256:0cc4b3c3cc49f469ecba5650fd043efd08e17e79699540a3cc5542eaeaae6998",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "10q-q1-2024.md",
+          "source_path": "10q_q1_2024.md",
+          "content_hash": "sha256:1e69509a2e9d2493d0c7e9105a69b771a5de328af8512a3ef3e1ce34dd155443",
+          "line_count": 1629,
+          "title": "The certifications furnished in Exhibit 32.1 hereto are deemed to accompany this Quarterly Report on Form 10-Q and will not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, except to the extent that the Registrant specifically incorporates it by reference. Such certifications will not be deemed to be incorporated by reference into any filings under the Securities Act of 1933, as amended, or the Securities Exchange Act of 1934, as amended, except to the extent that the Registrant specifically incorporates it by reference."
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "8k-amended-agreement": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/8k-amended-agreement",
+      "captured_at": "2026-12-01T09:32:56.841Z",
+      "snapshot_hash": "sha256:e9721d002124e5f47d6eb13a8f7117753e58a5781bb0dc6acdeb83bbc68e21c8",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "8k-amended-agreement.md",
+          "source_path": "8k_amended_agreement.md",
+          "content_hash": "sha256:71b83ac7f1243778e807c61dcfc8bcce7041abb5f394c5ca3c50c0bc3cea5b7d",
+          "line_count": 266,
+          "title": "8k_amended_agreement"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "8k-closing": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/8k-closing",
+      "captured_at": "2026-12-01T09:32:58.507Z",
+      "snapshot_hash": "sha256:f2651a701ccae39f76943a44dc5710bf900029250346f1b54388325e8afc0179",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "8k-closing.md",
+          "source_path": "8k_closing.md",
+          "content_hash": "sha256:1354d7d9b4ad89bf161de38441e14b33ab528c82519400253c47594ed627c775",
+          "line_count": 182,
+          "title": "8k_closing"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "8k-merger-announcement": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/8k-merger-announcement",
+      "captured_at": "2026-12-01T09:33:00.127Z",
+      "snapshot_hash": "sha256:005b0239842c55064a6561d0e86efde59924c68f30bae02f015b50aaf72e5203",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "8k-merger-announcement.md",
+          "source_path": "8k_merger_announcement.md",
+          "content_hash": "sha256:f6a13ed93a0f5706eeb3c86a6eb1acbcb3b26e5e63bd45e5fa76262a30b63b76",
+          "line_count": 126,
+          "title": "8k_merger_announcement"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "analyst-note": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/analyst-note",
+      "captured_at": "2026-12-01T09:33:01.747Z",
+      "snapshot_hash": "sha256:79ae41d697e6253d28560a47147ed45091ed0749eac359c43a108e0415f5e83b",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "analyst-note.md",
+          "source_path": "analyst_note.md",
+          "content_hash": "sha256:c37e8c718f86f7b3bca1d37111a47944d8606108a7a5c8e568253766f018615d",
+          "line_count": 26,
+          "title": "Example Capital Research — Flash Note (demo)"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "data-provider-extract": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/data-provider-extract",
+      "captured_at": "2026-12-01T09:33:03.286Z",
+      "snapshot_hash": "sha256:49fcbf996feee150b3158c732647b351dd908e2ea531f6a7d13d052beb121f34",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "data-provider-extract.md",
+          "source_path": "data_provider_extract.md",
+          "content_hash": "sha256:c295b03f72f99e315a6b052016ce79778826d5445d2809c4b420f8eb634a472a",
+          "line_count": 13,
+          "title": "data_provider_extract"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "def14a-2024": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/def14a-2024",
+      "captured_at": "2026-12-01T09:33:04.840Z",
+      "snapshot_hash": "sha256:39bcbec92011b6f96a1156d9f43116ef67918b29939b9263f238fe833435ed93",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "def14a-2024.md",
+          "source_path": "def14a_2024.md",
+          "content_hash": "sha256:cfb78653f70961e3d301f46cab406b6b55f21c6617dd2a8c51fec05c3dee854b",
+          "line_count": 1088,
+          "title": "def14a_2024"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    },
+    "defm14a-merger-proxy": {
+      "schema_version": "document.snapshot.v2",
+      "source_type": "file",
+      "source_name": "20261201/defm14a-merger-proxy",
+      "captured_at": "2026-12-01T09:33:06.985Z",
+      "snapshot_hash": "sha256:6819dc5872274d72358b317a0d4c59980a656fde1d7e626656baa81be4e1d1ae",
+      "normalizer_version": "document-evidence-normalizer.v2",
+      "files": [
+        {
+          "path": "defm14a-merger-proxy.md",
+          "source_path": "defm14a_merger_proxy.md",
+          "content_hash": "sha256:1c17c46be9c9c9a61f6d392f30c16a7c3918407a0ab8429f54c97b60340a2a20",
+          "line_count": 8473,
+          "title": "defm14a_merger_proxy"
+        }
+      ],
+      "metadata": {
+        "capture": {
+          "include": [
+            "**/*.md"
+          ],
+          "documentExtensions": [
+            ".md"
+          ]
+        }
+      }
+    }
+  }
+}

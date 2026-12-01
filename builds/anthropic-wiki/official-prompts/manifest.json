@@ -1,0 +1,204 @@
+{
+  "documents": [
+    "10k_fy2022.txt",
+    "10k_fy2023.txt",
+    "10q_q1_2024.txt",
+    "8k_amended_agreement.txt",
+    "8k_closing.txt",
+    "8k_merger_announcement.txt",
+    "analyst_note.txt",
+    "data_provider_extract.csv.txt",
+    "def14a_2024.txt",
+    "defm14a_merger_proxy.txt"
+  ],
+  "batches": [
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-01",
+      "files": [
+        "10k_fy2022.part1.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-02",
+      "files": [
+        "10k_fy2022.part2.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-03",
+      "files": [
+        "10k_fy2022.part3.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-04",
+      "files": [
+        "10k_fy2022.part4.txt"
+      ],
+      "chars": 90761
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-05",
+      "files": [
+        "10k_fy2023.part1.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-06",
+      "files": [
+        "10k_fy2023.part2.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-07",
+      "files": [
+        "10k_fy2023.part3.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-08",
+      "files": [
+        "10k_fy2023.part4.txt"
+      ],
+      "chars": 111456
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-09",
+      "files": [
+        "10q_q1_2024.part1.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-10",
+      "files": [
+        "10q_q1_2024.part2.txt"
+      ],
+      "chars": 120194
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-11",
+      "files": [
+        "10q_q1_2024.part3.txt"
+      ],
+      "chars": 53370
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-12",
+      "files": [
+        "def14a_2024.part1.txt"
+      ],
+      "chars": 120197
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-13",
+      "files": [
+        "def14a_2024.part2.txt"
+      ],
+      "chars": 35634
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-14",
+      "files": [
+        "defm14a_merger_proxy.part1.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-15",
+      "files": [
+        "defm14a_merger_proxy.part2.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-16",
+      "files": [
+        "defm14a_merger_proxy.part3.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-17",
+      "files": [
+        "defm14a_merger_proxy.part4.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-18",
+      "files": [
+        "defm14a_merger_proxy.part5.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-19",
+      "files": [
+        "defm14a_merger_proxy.part6.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-20",
+      "files": [
+        "defm14a_merger_proxy.part7.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-21",
+      "files": [
+        "defm14a_merger_proxy.part8.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-22",
+      "files": [
+        "defm14a_merger_proxy.part9.txt"
+      ],
+      "chars": 120205
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-23",
+      "files": [
+        "defm14a_merger_proxy.part10.txt"
+      ],
+      "chars": 120206
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-24",
+      "files": [
+        "defm14a_merger_proxy.part11.txt"
+      ],
+      "chars": 98972
+    },
+    {
+      "dir": "builds/anthropic-wiki/session/uploads/corpus/batch-25",
+      "files": [
+        "8k_amended_agreement.txt",
+        "8k_closing.txt",
+        "8k_merger_announcement.txt",
+        "analyst_note.txt",
+        "data_provider_extract.csv.txt"
+      ],
+      "chars": 86979
+    }
+  ],
+  "prompts": {
+    "wiki-schema.md": "657dba385a836812c0caaf1124dd784699aac3e6c7ed9ab0084f78d3a303262a",
+    "wiki-extractor.md": "10d4bfc1720339d4309c62b5793fed55610ba1db33d6287d0d135038da12c960",
+    "wiki-resolver.md": "e532215c788e76bb5cff7e5de791b4cf68de9e102def8c1103dd2a9e8ddde4f8",
+    "wiki-analyzer.md": "8aef9e358a70130679759c8531216fdc276a6ce47b537698015789453b6b794d",
+    "wiki-organizer.md": "0813b0174666eea43fbeed7b58e4ae1b4992d9e71ff699f169847eac3df3b192",
+    "lead-system.md": "3a2561c070368f4421c92c7212ff971377bd87e58d05edd9ae4b4a5fef02983d",
+    "build-message.md": "d3de32ebb369c16564f620e0f0fc21c9831c59cc646c6a592da16ac43a5555a0"
+  }
+}

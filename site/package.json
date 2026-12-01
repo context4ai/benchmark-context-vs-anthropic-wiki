@@ -1,0 +1,3 @@
+{ "name": "context-vs-anthropic-wiki-benchmark", "private": true, "type": "module",
+  "scripts": { "build": "bun run scripts/build.mjs", "data": "python3 scripts/generate_data.py", "check:secrets": "python3 scripts/check-secrets.py" },
+  "dependencies": { "dompurify": "3.2.7", "marked": "15.0.12" } }

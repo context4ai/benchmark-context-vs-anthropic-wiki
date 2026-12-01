@@ -1,0 +1,966 @@
+{
+ "seed": 2638610660,
+ "note": "kept outside judge/; do not give to judges",
+ "items": [
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q04",
+   "path": "anthropic-answer/sonnet/run-3/q04.md",
+   "id": "a8748"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q04",
+   "path": "context-answer/sonnet/run-1/q04.md",
+   "id": "a1536"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q05",
+   "path": "anthropic-answer/haiku/run-3/q05.md",
+   "id": "a1419"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q05",
+   "path": "anthropic-answer/sonnet/run-1/q05.md",
+   "id": "a9755"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q04",
+   "path": "anthropic-answer/haiku/run-2/q04.md",
+   "id": "a7923"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q06",
+   "path": "context-answer/haiku/run-2/q06.md",
+   "id": "a8401"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q02",
+   "path": "context-answer/sonnet/run-1/q02.md",
+   "id": "a8033"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q07",
+   "path": "anthropic-answer/haiku/run-1/q07.md",
+   "id": "a3026"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q10",
+   "path": "context-answer/sonnet/run-2/q10.md",
+   "id": "a2981"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q07",
+   "path": "context-answer/haiku/run-2/q07.md",
+   "id": "a4670"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q01",
+   "path": "anthropic-answer/haiku/run-3/q01.md",
+   "id": "a2066"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q10",
+   "path": "anthropic-answer/sonnet/run-2/q10.md",
+   "id": "a3347"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q08",
+   "path": "anthropic-answer/haiku/run-3/q08.md",
+   "id": "a3049"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q03",
+   "path": "anthropic-answer/haiku/run-3/q03.md",
+   "id": "a5784"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q08",
+   "path": "context-answer/haiku/run-2/q08.md",
+   "id": "a4077"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q01",
+   "path": "context-answer/sonnet/run-1/q01.md",
+   "id": "a8261"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q07",
+   "path": "context-answer/sonnet/run-2/q07.md",
+   "id": "a7794"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q07",
+   "path": "context-answer/haiku/run-1/q07.md",
+   "id": "a8957"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q07",
+   "path": "context-answer/sonnet/run-1/q07.md",
+   "id": "a4967"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q10",
+   "path": "anthropic-answer/haiku/run-2/q10.md",
+   "id": "a9676"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q01",
+   "path": "anthropic-answer/haiku/run-2/q01.md",
+   "id": "a7523"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q02",
+   "path": "context-answer/haiku/run-3/q02.md",
+   "id": "a5331"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q10",
+   "path": "context-answer/sonnet/run-1/q10.md",
+   "id": "a1022"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q09",
+   "path": "anthropic-answer/haiku/run-3/q09.md",
+   "id": "a7425"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q08",
+   "path": "context-answer/sonnet/run-2/q08.md",
+   "id": "a2789"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q06",
+   "path": "context-answer/sonnet/run-1/q06.md",
+   "id": "a7053"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q10",
+   "path": "anthropic-answer/haiku/run-3/q10.md",
+   "id": "a7634"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q03",
+   "path": "context-answer/sonnet/run-1/q03.md",
+   "id": "a7129"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q06",
+   "path": "context-answer/sonnet/run-3/q06.md",
+   "id": "a4787"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q03",
+   "path": "anthropic-answer/haiku/run-2/q03.md",
+   "id": "a3366"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q02",
+   "path": "context-answer/haiku/run-2/q02.md",
+   "id": "a2949"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q06",
+   "path": "context-answer/sonnet/run-2/q06.md",
+   "id": "a4125"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q05",
+   "path": "context-answer/sonnet/run-1/q05.md",
+   "id": "a3896"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q10",
+   "path": "context-answer/haiku/run-1/q10.md",
+   "id": "a4507"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q07",
+   "path": "anthropic-answer/haiku/run-2/q07.md",
+   "id": "a8035"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q01",
+   "path": "context-answer/sonnet/run-2/q01.md",
+   "id": "a7513"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q07",
+   "path": "context-answer/haiku/run-3/q07.md",
+   "id": "a3401"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q02",
+   "path": "context-answer/haiku/run-1/q02.md",
+   "id": "a4955"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q03",
+   "path": "anthropic-answer/sonnet/run-3/q03.md",
+   "id": "a3510"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q06",
+   "path": "anthropic-answer/haiku/run-2/q06.md",
+   "id": "a5826"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q02",
+   "path": "anthropic-answer/haiku/run-1/q02.md",
+   "id": "a5049"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q05",
+   "path": "anthropic-answer/sonnet/run-2/q05.md",
+   "id": "a5772"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q08",
+   "path": "context-answer/haiku/run-1/q08.md",
+   "id": "a2508"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q02",
+   "path": "anthropic-answer/sonnet/run-3/q02.md",
+   "id": "a7497"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q02",
+   "path": "anthropic-answer/sonnet/run-2/q02.md",
+   "id": "a6937"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q04",
+   "path": "anthropic-answer/haiku/run-1/q04.md",
+   "id": "a9451"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q10",
+   "path": "anthropic-answer/sonnet/run-3/q10.md",
+   "id": "a7474"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q01",
+   "path": "context-answer/sonnet/run-3/q01.md",
+   "id": "a1977"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q08",
+   "path": "anthropic-answer/sonnet/run-1/q08.md",
+   "id": "a5034"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q06",
+   "path": "context-answer/haiku/run-1/q06.md",
+   "id": "a4570"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q05",
+   "path": "context-answer/sonnet/run-3/q05.md",
+   "id": "a7216"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q01",
+   "path": "context-answer/haiku/run-1/q01.md",
+   "id": "a1578"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q09",
+   "path": "anthropic-answer/haiku/run-2/q09.md",
+   "id": "a4907"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q02",
+   "path": "anthropic-answer/sonnet/run-1/q02.md",
+   "id": "a8478"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q09",
+   "path": "context-answer/sonnet/run-2/q09.md",
+   "id": "a8259"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q05",
+   "path": "anthropic-answer/sonnet/run-3/q05.md",
+   "id": "a4097"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q04",
+   "path": "context-answer/sonnet/run-3/q04.md",
+   "id": "a7471"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q05",
+   "path": "context-answer/haiku/run-3/q05.md",
+   "id": "a2157"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q09",
+   "path": "context-answer/haiku/run-1/q09.md",
+   "id": "a4206"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q08",
+   "path": "anthropic-answer/sonnet/run-2/q08.md",
+   "id": "a1799"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q06",
+   "path": "anthropic-answer/sonnet/run-3/q06.md",
+   "id": "a5660"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q08",
+   "path": "anthropic-answer/haiku/run-1/q08.md",
+   "id": "a5174"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q04",
+   "path": "anthropic-answer/sonnet/run-2/q04.md",
+   "id": "a9980"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q10",
+   "path": "anthropic-answer/haiku/run-1/q10.md",
+   "id": "a6022"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q09",
+   "path": "context-answer/haiku/run-2/q09.md",
+   "id": "a3243"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q05",
+   "path": "anthropic-answer/haiku/run-2/q05.md",
+   "id": "a6966"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q08",
+   "path": "anthropic-answer/haiku/run-2/q08.md",
+   "id": "a6529"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q08",
+   "path": "context-answer/sonnet/run-1/q08.md",
+   "id": "a2341"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q01",
+   "path": "context-answer/haiku/run-2/q01.md",
+   "id": "a6340"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q06",
+   "path": "anthropic-answer/sonnet/run-1/q06.md",
+   "id": "a2988"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q02",
+   "path": "context-answer/sonnet/run-2/q02.md",
+   "id": "a6086"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q06",
+   "path": "context-answer/haiku/run-3/q06.md",
+   "id": "a3161"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q01",
+   "path": "anthropic-answer/sonnet/run-3/q01.md",
+   "id": "a6246"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q02",
+   "path": "context-answer/sonnet/run-3/q02.md",
+   "id": "a7779"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q04",
+   "path": "context-answer/haiku/run-1/q04.md",
+   "id": "a7199"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q03",
+   "path": "anthropic-answer/sonnet/run-2/q03.md",
+   "id": "a7797"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q09",
+   "path": "context-answer/haiku/run-3/q09.md",
+   "id": "a9226"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q04",
+   "path": "anthropic-answer/haiku/run-3/q04.md",
+   "id": "a2064"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q09",
+   "path": "context-answer/sonnet/run-3/q09.md",
+   "id": "a1564"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q04",
+   "path": "context-answer/haiku/run-2/q04.md",
+   "id": "a5151"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q02",
+   "path": "anthropic-answer/haiku/run-3/q02.md",
+   "id": "a1473"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q08",
+   "path": "context-answer/sonnet/run-3/q08.md",
+   "id": "a7747"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q01",
+   "path": "context-answer/haiku/run-3/q01.md",
+   "id": "a1538"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q03",
+   "path": "anthropic-answer/sonnet/run-1/q03.md",
+   "id": "a2645"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q04",
+   "path": "context-answer/sonnet/run-2/q04.md",
+   "id": "a4588"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q07",
+   "path": "context-answer/sonnet/run-3/q07.md",
+   "id": "a7944"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q04",
+   "path": "anthropic-answer/sonnet/run-1/q04.md",
+   "id": "a9257"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q03",
+   "path": "context-answer/sonnet/run-2/q03.md",
+   "id": "a5383"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q10",
+   "path": "anthropic-answer/sonnet/run-1/q10.md",
+   "id": "a4777"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q10",
+   "path": "context-answer/haiku/run-3/q10.md",
+   "id": "a9684"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q05",
+   "path": "context-answer/sonnet/run-2/q05.md",
+   "id": "a7906"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q06",
+   "path": "anthropic-answer/haiku/run-3/q06.md",
+   "id": "a3182"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q03",
+   "path": "context-answer/sonnet/run-3/q03.md",
+   "id": "a8276"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q02",
+   "path": "anthropic-answer/haiku/run-2/q02.md",
+   "id": "a2810"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q08",
+   "path": "context-answer/haiku/run-3/q08.md",
+   "id": "a2208"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q07",
+   "path": "anthropic-answer/sonnet/run-2/q07.md",
+   "id": "a5426"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q03",
+   "path": "context-answer/haiku/run-3/q03.md",
+   "id": "a9367"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q04",
+   "path": "context-answer/haiku/run-3/q04.md",
+   "id": "a6106"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q01",
+   "path": "anthropic-answer/sonnet/run-1/q01.md",
+   "id": "a9803"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q05",
+   "path": "context-answer/haiku/run-1/q05.md",
+   "id": "a6189"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q03",
+   "path": "context-answer/haiku/run-2/q03.md",
+   "id": "a9223"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q08",
+   "path": "anthropic-answer/sonnet/run-3/q08.md",
+   "id": "a4162"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q10",
+   "path": "context-answer/sonnet/run-3/q10.md",
+   "id": "a5467"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q03",
+   "path": "context-answer/haiku/run-1/q03.md",
+   "id": "a4392"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q05",
+   "path": "anthropic-answer/haiku/run-1/q05.md",
+   "id": "a8703"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q05",
+   "path": "context-answer/haiku/run-2/q05.md",
+   "id": "a6450"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q09",
+   "path": "anthropic-answer/sonnet/run-1/q09.md",
+   "id": "a2910"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-3",
+   "qid": "q07",
+   "path": "anthropic-answer/haiku/run-3/q07.md",
+   "id": "a7038"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q06",
+   "path": "anthropic-answer/haiku/run-1/q06.md",
+   "id": "a6639"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q06",
+   "path": "anthropic-answer/sonnet/run-2/q06.md",
+   "id": "a7308"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q09",
+   "path": "anthropic-answer/sonnet/run-3/q09.md",
+   "id": "a6428"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q03",
+   "path": "anthropic-answer/haiku/run-1/q03.md",
+   "id": "a1941"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q07",
+   "path": "anthropic-answer/sonnet/run-1/q07.md",
+   "id": "a8106"
+  },
+  {
+   "side": "context",
+   "model": "sonnet",
+   "run": "run-1",
+   "qid": "q09",
+   "path": "context-answer/sonnet/run-1/q09.md",
+   "id": "a3219"
+  },
+  {
+   "side": "context",
+   "model": "haiku",
+   "run": "run-2",
+   "qid": "q10",
+   "path": "context-answer/haiku/run-2/q10.md",
+   "id": "a7958"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q09",
+   "path": "anthropic-answer/haiku/run-1/q09.md",
+   "id": "a5871"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q09",
+   "path": "anthropic-answer/sonnet/run-2/q09.md",
+   "id": "a4390"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-2",
+   "qid": "q01",
+   "path": "anthropic-answer/sonnet/run-2/q01.md",
+   "id": "a3289"
+  },
+  {
+   "side": "anthropic",
+   "model": "sonnet",
+   "run": "run-3",
+   "qid": "q07",
+   "path": "anthropic-answer/sonnet/run-3/q07.md",
+   "id": "a4808"
+  },
+  {
+   "side": "anthropic",
+   "model": "haiku",
+   "run": "run-1",
+   "qid": "q01",
+   "path": "anthropic-answer/haiku/run-1/q01.md",
+   "id": "a1963"
+  }
+ ]
+}

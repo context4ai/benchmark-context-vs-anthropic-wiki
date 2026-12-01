@@ -1,0 +1,367 @@
+{
+  "protocol": "context.site-output/v1",
+  "knowledge_map_revision": "sha256:0ba2a3b18991f525befcde595e72e70d89ec19f1c4cd956fe062d7a90039a41b",
+  "base": "/benchmark-context-vs-anthropic-wiki/kb/",
+  "llms": {
+    "index": "llms.txt",
+    "full": "llms-full.txt",
+    "home": "llms/index.html",
+    "articles": 14
+  },
+  "pages": [
+    {
+      "artifact_ref": "4cf3fb74-92f4-4b48-b210-40756092b508",
+      "approved_path": "knowledge/business/deal-background-and-price-timeline.md",
+      "package_path": "wikis/business/deal-background-and-price-timeline.md",
+      "site_path": "pages/9b57ebaf2e3145a73b191294af6338b6.html",
+      "title": "Permira take-private of Squarespace: background and price timeline"
+    },
+    {
+      "artifact_ref": "3562eda7-feef-4d6e-95d3-fc432035cbe0",
+      "approved_path": "knowledge/business/deal-fairness-opinion-and-valuation.md",
+      "package_path": "wikis/business/deal-fairness-opinion-and-valuation.md",
+      "site_path": "pages/4e2647e9c769d717e802e36ffb613e18.html",
+      "title": "Squarespace take-private: Centerview fairness opinion, valuation ranges and management projections"
+    },
+    {
+      "artifact_ref": "7f3a7e79-bb66-4199-b4f3-1caea51fe322",
+      "approved_path": "knowledge/business/deal-financing-and-closing.md",
+      "package_path": "wikis/business/deal-financing-and-closing.md",
+      "site_path": "pages/53dfe1715de72c36b3a014e725849fbf.html",
+      "title": "Squarespace take-private: financing, commitments and closing"
+    },
+    {
+      "artifact_ref": "c335986a-792a-4c4d-9d20-5da538bacfc7",
+      "approved_path": "knowledge/business/deal-original-merger-agreement-terms.md",
+      "package_path": "wikis/business/deal-original-merger-agreement-terms.md",
+      "site_path": "pages/a151dada4bd2d45b419372ffc14b336e.html",
+      "title": "Original Squarespace Merger Agreement Terms (May 13, 2024)"
+    },
+    {
+      "artifact_ref": "df829713-9c9c-47d6-ae03-6f9532cc57ad",
+      "approved_path": "knowledge/business/deal-september-2024-amendment.md",
+      "package_path": "wikis/business/deal-september-2024-amendment.md",
+      "site_path": "pages/eaa90306a87985a3a0303b22b90a45d1.html",
+      "title": "Squarespace take-private: the September 9, 2024 amendment, section by section"
+    },
+    {
+      "artifact_ref": "3949406f-3766-46d1-b026-d5ebeae7b39e",
+      "approved_path": "knowledge/business/deal-support-and-rollover-agreements.md",
+      "package_path": "wikis/business/deal-support-and-rollover-agreements.md",
+      "site_path": "pages/cd8318fb261f2cae791fa1b80ec55701.html",
+      "title": "Squarespace Take-Private: Support, Tender-and-Support and Rollover Agreements"
+    },
+    {
+      "artifact_ref": "75a4ce93-b2b4-4dae-8463-ec36e8bee310",
+      "approved_path": "knowledge/business/financials-ebitda-and-metric-definitions.md",
+      "package_path": "wikis/business/financials-ebitda-and-metric-definitions.md",
+      "site_path": "pages/e1e989769fd88b189ef4d3bdfe04720a.html",
+      "title": "Squarespace EBITDA, Free Cash Flow and Operating Metric Definitions (Bases Kept Apart)"
+    },
+    {
+      "artifact_ref": "4ddd66d6-777c-4d1b-9309-f3181047f192",
+      "approved_path": "knowledge/business/financials-reported-financials.md",
+      "package_path": "wikis/business/financials-reported-financials.md",
+      "site_path": "pages/744edebb4625b4744d1708816a0911e0.html",
+      "title": "Squarespace reported financials for FY2022, FY2023 and Q1 2024"
+    },
+    {
+      "artifact_ref": "43388cdc-98ee-4ff0-8138-62bc0ae68e02",
+      "approved_path": "knowledge/business/governance-dual-class-ownership-and-compensation.md",
+      "package_path": "wikis/business/governance-dual-class-ownership-and-compensation.md",
+      "site_path": "pages/ae2befb4ec55a156923aa0d0aaeb218b.html",
+      "title": "Squarespace dual-class control, insider positions, pay and change-in-control terms"
+    },
+    {
+      "artifact_ref": "8bc57bc5-ccde-4764-8d95-d08e3269917e",
+      "approved_path": "knowledge/business/parties-advisors-lenders-and-counterparties.md",
+      "package_path": "wikis/business/parties-advisors-lenders-and-counterparties.md",
+      "site_path": "pages/d92f7c78e40b6085c55b6e258ad91064.html",
+      "title": "Advisors, Lenders and Counterparties in the Squarespace Take-Private"
+    },
+    {
+      "artifact_ref": "0aa0ae50-4194-41d1-b5d0-1a737ce1430c",
+      "approved_path": "knowledge/business/parties-entity-register.md",
+      "package_path": "wikis/business/parties-entity-register.md",
+      "site_path": "pages/ca818df491f87a8c60e81a18b5556b73.html",
+      "title": "Squarespace take-private - parties, names and entity relationships"
+    },
+    {
+      "artifact_ref": "86cbd86f-0dca-45c8-b234-09a01a047ab6",
+      "approved_path": "knowledge/business/parties-rollover-holders-and-insiders.md",
+      "package_path": "wikis/business/parties-rollover-holders-and-insiders.md",
+      "site_path": "pages/72c4bfd6abffe1f532f2d3ae027d8199.html",
+      "title": "Rollover Holders and Insiders in the Squarespace Take-Private (Casalena, General Atlantic, Accel)"
+    },
+    {
+      "artifact_ref": "43dc2f7c-43e8-4cb4-92b5-9fb9242b8046",
+      "approved_path": "knowledge/business/sources-document-register.md",
+      "package_path": "wikis/business/sources-document-register.md",
+      "site_path": "pages/fbae14523b4d4646fc7a86b389b1307e.html",
+      "title": "Squarespace take-private: document register and provenance guide"
+    },
+    {
+      "artifact_ref": "8609b8d7-9552-4dec-808c-182b25a5e2bd",
+      "approved_path": "knowledge/faq/conflicts-red-flags-and-open-questions.md",
+      "package_path": "guides/faq/conflicts-red-flags-and-open-questions.md",
+      "site_path": "pages/d320c4cdeb39cda0c24306d084ae4df9.html",
+      "title": "Conflicts, Red Flags and Open Questions in the Permira Take-Private of Squarespace"
+    },
+    {
+      "package_path": "guides/index.md",
+      "site_path": "pages/be759b8cb5abd221069b466cb469d68d.html",
+      "title": "Guides"
+    },
+    {
+      "package_path": "skills/context-knowledge-query/SKILL.md",
+      "site_path": "pages/1123ab8e95f4e700bc1b2ab9927e5663.html",
+      "title": "context-knowledge-query"
+    },
+    {
+      "package_path": "wikis/index.md",
+      "site_path": "pages/b9c32bc2ad66948e9edd3a188b82ed66.html",
+      "title": "Squarespace take-private: due-diligence knowledge base"
+    }
+  ],
+  "entries": [
+    {
+      "key": "parties",
+      "title": "Parties and entities",
+      "children": [
+        {
+          "key": "parties-1",
+          "title": "Entity register and all names",
+          "href": "/pages/ca818df491f87a8c60e81a18b5556b73.html",
+          "children": []
+        },
+        {
+          "key": "parties-2",
+          "title": "Rollover holders and insiders",
+          "href": "/pages/72c4bfd6abffe1f532f2d3ae027d8199.html",
+          "children": []
+        },
+        {
+          "key": "parties-3",
+          "title": "Advisors, lenders and counterparties",
+          "href": "/pages/d92f7c78e40b6085c55b6e258ad91064.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "deal",
+      "title": "Deal terms and timeline",
+      "children": [
+        {
+          "key": "deal-1",
+          "title": "Background and price timeline",
+          "href": "/pages/9b57ebaf2e3145a73b191294af6338b6.html",
+          "children": []
+        },
+        {
+          "key": "deal-2",
+          "title": "Original merger agreement terms",
+          "href": "/pages/a151dada4bd2d45b419372ffc14b336e.html",
+          "children": []
+        },
+        {
+          "key": "deal-3",
+          "title": "September 2024 amendment",
+          "href": "/pages/eaa90306a87985a3a0303b22b90a45d1.html",
+          "children": []
+        },
+        {
+          "key": "deal-4",
+          "title": "Support, tender-and-support and rollover agreements",
+          "href": "/pages/cd8318fb261f2cae791fa1b80ec55701.html",
+          "children": []
+        },
+        {
+          "key": "deal-5",
+          "title": "Financing and closing",
+          "href": "/pages/53dfe1715de72c36b3a014e725849fbf.html",
+          "children": []
+        },
+        {
+          "key": "deal-6",
+          "title": "Fairness opinion and valuation",
+          "href": "/pages/4e2647e9c769d717e802e36ffb613e18.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "financials",
+      "title": "Financials and governance",
+      "children": [
+        {
+          "key": "financials-1",
+          "title": "Reported financials",
+          "href": "/pages/744edebb4625b4744d1708816a0911e0.html",
+          "children": []
+        },
+        {
+          "key": "financials-2",
+          "title": "EBITDA and metric definitions",
+          "href": "/pages/e1e989769fd88b189ef4d3bdfe04720a.html",
+          "children": []
+        },
+        {
+          "key": "financials-3",
+          "title": "Dual-class control, ownership and pay",
+          "href": "/pages/ae2befb4ec55a156923aa0d0aaeb218b.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Red flags and provenance",
+      "children": [
+        {
+          "key": "risks-1",
+          "title": "Conflicts, red flags and open questions",
+          "href": "/pages/d320c4cdeb39cda0c24306d084ae4df9.html",
+          "children": []
+        },
+        {
+          "key": "risks-2",
+          "title": "Document register",
+          "href": "/pages/fbae14523b4d4646fc7a86b389b1307e.html",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "parties",
+      "title": "Parties and entities",
+      "href": "/sections/e7dadf11dca8ea1b55ee.html",
+      "pages": [
+        "/pages/ca818df491f87a8c60e81a18b5556b73.html",
+        "/pages/72c4bfd6abffe1f532f2d3ae027d8199.html",
+        "/pages/d92f7c78e40b6085c55b6e258ad91064.html"
+      ],
+      "items": [
+        {
+          "text": "Entity register and all names",
+          "link": "/pages/ca818df491f87a8c60e81a18b5556b73.html",
+          "items": []
+        },
+        {
+          "text": "Rollover holders and insiders",
+          "link": "/pages/72c4bfd6abffe1f532f2d3ae027d8199.html",
+          "items": []
+        },
+        {
+          "text": "Advisors, lenders and counterparties",
+          "link": "/pages/d92f7c78e40b6085c55b6e258ad91064.html",
+          "items": []
+        }
+      ]
+    },
+    {
+      "key": "deal",
+      "title": "Deal terms and timeline",
+      "href": "/sections/f96c94f287038f69433b.html",
+      "pages": [
+        "/pages/9b57ebaf2e3145a73b191294af6338b6.html",
+        "/pages/a151dada4bd2d45b419372ffc14b336e.html",
+        "/pages/eaa90306a87985a3a0303b22b90a45d1.html",
+        "/pages/cd8318fb261f2cae791fa1b80ec55701.html",
+        "/pages/53dfe1715de72c36b3a014e725849fbf.html",
+        "/pages/4e2647e9c769d717e802e36ffb613e18.html"
+      ],
+      "items": [
+        {
+          "text": "Background and price timeline",
+          "link": "/pages/9b57ebaf2e3145a73b191294af6338b6.html",
+          "items": []
+        },
+        {
+          "text": "Original merger agreement terms",
+          "link": "/pages/a151dada4bd2d45b419372ffc14b336e.html",
+          "items": []
+        },
+        {
+          "text": "September 2024 amendment",
+          "link": "/pages/eaa90306a87985a3a0303b22b90a45d1.html",
+          "items": []
+        },
+        {
+          "text": "Support, tender-and-support and rollover agreements",
+          "link": "/pages/cd8318fb261f2cae791fa1b80ec55701.html",
+          "items": []
+        },
+        {
+          "text": "Financing and closing",
+          "link": "/pages/53dfe1715de72c36b3a014e725849fbf.html",
+          "items": []
+        },
+        {
+          "text": "Fairness opinion and valuation",
+          "link": "/pages/4e2647e9c769d717e802e36ffb613e18.html",
+          "items": []
+        }
+      ]
+    },
+    {
+      "key": "financials",
+      "title": "Financials and governance",
+      "href": "/sections/1576cdf8b20de21196f0.html",
+      "pages": [
+        "/pages/744edebb4625b4744d1708816a0911e0.html",
+        "/pages/e1e989769fd88b189ef4d3bdfe04720a.html",
+        "/pages/ae2befb4ec55a156923aa0d0aaeb218b.html"
+      ],
+      "items": [
+        {
+          "text": "Reported financials",
+          "link": "/pages/744edebb4625b4744d1708816a0911e0.html",
+          "items": []
+        },
+        {
+          "text": "EBITDA and metric definitions",
+          "link": "/pages/e1e989769fd88b189ef4d3bdfe04720a.html",
+          "items": []
+        },
+        {
+          "text": "Dual-class control, ownership and pay",
+          "link": "/pages/ae2befb4ec55a156923aa0d0aaeb218b.html",
+          "items": []
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Red flags and provenance",
+      "href": "/sections/37c48e35b50ae9c90981.html",
+      "pages": [
+        "/pages/d320c4cdeb39cda0c24306d084ae4df9.html",
+        "/pages/fbae14523b4d4646fc7a86b389b1307e.html"
+      ],
+      "items": [
+        {
+          "text": "Conflicts, red flags and open questions",
+          "link": "/pages/d320c4cdeb39cda0c24306d084ae4df9.html",
+          "items": []
+        },
+        {
+          "text": "Document register",
+          "link": "/pages/fbae14523b4d4646fc7a86b389b1307e.html",
+          "items": []
+        }
+      ]
+    }
+  ],
+  "locales": [
+    {
+      "tag": "zh-CN",
+      "translated": 14,
+      "stale": 0,
+      "missing": 0
+    }
+  ],
+  "warnings": []
+}

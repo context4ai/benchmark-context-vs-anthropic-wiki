@@ -1,0 +1,62 @@
+{
+  "analyzer": {
+    "agents": 25,
+    "requests": 639,
+    "list_usd": 5.652,
+    "minutes_mean": 3.4,
+    "first_start": "2026-12-01T09:55:52.648000+00:00",
+    "last_end": "2026-12-01T10:15:21.716000+00:00",
+    "cache_read_M": 64.08,
+    "cache_write_M": 3.64,
+    "output_k": 941.8,
+    "tool_calls": 893
+  },
+  "extractor": {
+    "agents": 25,
+    "requests": 614,
+    "list_usd": 5.247,
+    "minutes_mean": 4.3,
+    "first_start": "2026-12-01T09:29:01.678000+00:00",
+    "last_end": "2026-12-01T09:52:43.018000+00:00",
+    "cache_read_M": 52.08,
+    "cache_write_M": 3.47,
+    "output_k": 1392.7,
+    "tool_calls": 988
+  },
+  "organizer": {
+    "agents": 1,
+    "requests": 18,
+    "list_usd": 0.023,
+    "minutes_mean": 1.9,
+    "first_start": "2026-12-01T10:15:25.985000+00:00",
+    "last_end": "2026-12-01T10:17:20.016000+00:00",
+    "cache_read_M": 0.7,
+    "cache_write_M": 0.05,
+    "output_k": 18.2,
+    "tool_calls": 17
+  },
+  "resolver": {
+    "agents": 1,
+    "requests": 18,
+    "list_usd": 0.056,
+    "minutes_mean": 3.0,
+    "first_start": "2026-12-01T09:52:45.692000+00:00",
+    "last_end": "2026-12-01T09:55:48.093000+00:00",
+    "cache_read_M": 0.98,
+    "cache_write_M": 0.1,
+    "output_k": 35.3,
+    "tool_calls": 17
+  },
+  "lead/main session": {
+    "agents": 1,
+    "requests": 113,
+    "list_usd": 2.463,
+    "minutes_mean": 65.6,
+    "first_start": "2026-12-01T09:23:11.191000+00:00",
+    "last_end": "2026-12-01T10:28:46.638000+00:00",
+    "cache_read_M": 12.18,
+    "cache_write_M": 0.2,
+    "output_k": 45.7,
+    "tool_calls": 112
+  }
+}

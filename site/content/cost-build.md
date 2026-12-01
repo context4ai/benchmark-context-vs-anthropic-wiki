@@ -1,0 +1,9 @@
+**Anthropic Wiki reads the whole corpus twice.** The 25 extractors read the 25 batches and write entity, relation, metric and open-question files; the 25 analyzers then read the same 25 batches again to check facts, add metrics and rank red flags. Both waves write into shared files (entity nodes, `_index.md`, `escalations.md`) at the same time, so edits often hit hash mismatches and are retried, and some agents rewrote whole files and had to rebuild them. Each Haiku sub-agent also re-reads its growing conversation on every request: together the 52 sub-agents read 117.8 M cached tokens.
+
+**Context reads the corpus once.** Nine note-takers turn the documents into structured fact notes with line references. The Sonnet main session plans 14 articles from the notes, and 14 drafters write them from the notes, checking the sources they cite. The main session reviews each batch and builds the package. The Haiku sub-agents read 91.2 M cached tokens, 23% fewer than on the Anthropic Wiki side.
+
+**The Sonnet session costs more on the Context side.** It plans, amends the plan, reviews four batches and builds the package: $4.00 vs $2.28 for the Anthropic Wiki lead, which only dispatches batches. That narrows the gap: $12.72 vs $13.26 in total.
+
+**Context is not faster to build.** Its steps run in sequence: notes, plan, four drafting batches each followed by a review, then the knowledge review, the package map and the build. The Anthropic Wiki side keeps five sub-agents busy almost all the time. Context took 62.2 minutes, Anthropic Wiki 48.8. The official recorded build, with 25 Managed Agents threads in parallel, took 23 minutes and cost $16.02.
+
+Where those extra minutes go, and what they buy (source snapshots, validated citations, gated batches, versions and a package), is broken down in [Why the Context build takes longer](#/build?s=slower).

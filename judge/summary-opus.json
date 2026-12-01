@@ -1,0 +1,3213 @@
+{
+  "judge": "opus",
+  "summary": [
+    {
+      "side": "anthropic",
+      "model": "haiku",
+      "answers": 30,
+      "mean": 97.4,
+      "ci95": 3.1,
+      "demo_mean": 95.1,
+      "heldout_mean": 98.9,
+      "levels": {
+        "full": 25,
+        "error": 2,
+        "partial": 3
+      },
+      "full_rate": 0.833,
+      "bonus_rate": 0.909,
+      "extra_errors": 2,
+      "usd_mean": 0.01064,
+      "seconds_mean": 36.5,
+      "per_question": {
+        "q01": 91.7,
+        "q02": 100.0,
+        "q03": 100.0,
+        "q04": 88.9,
+        "q05": 100.0,
+        "q06": 100.0,
+        "q07": 100.0,
+        "q08": 100.0,
+        "q09": 100.0,
+        "q10": 93.3
+      }
+    },
+    {
+      "side": "anthropic",
+      "model": "sonnet",
+      "answers": 30,
+      "mean": 96.9,
+      "ci95": 5.2,
+      "demo_mean": 92.4,
+      "heldout_mean": 100.0,
+      "levels": {
+        "full": 24,
+        "error": 4,
+        "partial": 2
+      },
+      "full_rate": 0.8,
+      "bonus_rate": 0.848,
+      "extra_errors": 4,
+      "usd_mean": 0.10242,
+      "seconds_mean": 23.8,
+      "per_question": {
+        "q01": 100.0,
+        "q02": 91.7,
+        "q03": 100.0,
+        "q04": 77.8,
+        "q05": 100.0,
+        "q06": 100.0,
+        "q07": 100.0,
+        "q08": 100.0,
+        "q09": 100.0,
+        "q10": 100.0
+      }
+    },
+    {
+      "side": "context",
+      "model": "haiku",
+      "answers": 30,
+      "mean": 96.0,
+      "ci95": 7.5,
+      "demo_mean": 91.7,
+      "heldout_mean": 98.9,
+      "levels": {
+        "full": 22,
+        "partial": 4,
+        "error": 4
+      },
+      "full_rate": 0.733,
+      "bonus_rate": 0.606,
+      "extra_errors": 1,
+      "usd_mean": 0.00731,
+      "seconds_mean": 28.0,
+      "per_question": {
+        "q01": 100.0,
+        "q02": 100.0,
+        "q03": 100.0,
+        "q04": 66.7,
+        "q05": 100.0,
+        "q06": 100.0,
+        "q07": 100.0,
+        "q08": 100.0,
+        "q09": 93.3,
+        "q10": 100.0
+      }
+    },
+    {
+      "side": "context",
+      "model": "sonnet",
+      "answers": 30,
+      "mean": 96.9,
+      "ci95": 6.9,
+      "demo_mean": 92.4,
+      "heldout_mean": 100.0,
+      "levels": {
+        "full": 26,
+        "error": 2,
+        "partial": 2
+      },
+      "full_rate": 0.867,
+      "bonus_rate": 0.758,
+      "extra_errors": 1,
+      "usd_mean": 0.10191,
+      "seconds_mean": 25.1,
+      "per_question": {
+        "q01": 100.0,
+        "q02": 100.0,
+        "q03": 100.0,
+        "q04": 69.5,
+        "q05": 100.0,
+        "q06": 100.0,
+        "q07": 100.0,
+        "q08": 100.0,
+        "q09": 100.0,
+        "q10": 100.0
+      }
+    }
+  ],
+  "paired": {
+    "haiku": {
+      "context_minus_anthropic": -1.4,
+      "ci95": 6.0,
+      "per_question": {
+        "q01": 8.3,
+        "q02": 0.0,
+        "q03": 0.0,
+        "q04": -22.2,
+        "q05": 0.0,
+        "q06": 0.0,
+        "q07": 0.0,
+        "q08": 0.0,
+        "q09": -6.7,
+        "q10": 6.7
+      }
+    },
+    "sonnet": {
+      "context_minus_anthropic": 0.0,
+      "ci95": 2.8,
+      "per_question": {
+        "q01": 0.0,
+        "q02": 8.3,
+        "q03": 0.0,
+        "q04": -8.3,
+        "q05": 0.0,
+        "q06": 0.0,
+        "q07": 0.0,
+        "q08": 0.0,
+        "q09": 0.0,
+        "q10": 0.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "a1022",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the \"Accel Rollover Stockholders\" definition covering only the Accel Leaders 3 entities matches defm14a_merger_proxy.md:540; GA's Section 2.1(d) replacement right matches :7622)",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "FAIL",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.145859,
+      "seconds": 30.998
+    },
+    {
+      "id": "a1419",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.009218,
+      "seconds": 32.988
+    },
+    {
+      "id": "a1473",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.010359,
+      "seconds": 37.641
+    },
+    {
+      "id": "a1536",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q04",
+      "level": "error",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": true,
+      "extra": "It confidently claims a FY2025 10-K would be \"filed in 2026\". The corpus contradicts this: 8k_closing.md:131-134 reports the delisting on October 17, 2024 and the intent to file Form 15, which \"will suspend the Company's reporting obligations\".",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.088896,
+      "seconds": 20.664
+    },
+    {
+      "id": "a1538",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006378,
+      "seconds": 21.041
+    },
+    {
+      "id": "a1564",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (the JPMorgan credit agreement repayment checks out at 8k_closing.md:83-85; \"Accel Leaders 4 etc.\" is a loose but not wrong description)",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.107741,
+      "seconds": 24.257
+    },
+    {
+      "id": "a1578",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (the proposal path $40.50 -> $42.50 -> $43.25 -> $44.00 \"best and final\" on May 9 matches defm14a_merger_proxy.md:1100,1170,1176,1203)",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006289,
+      "seconds": 22.534
+    },
+    {
+      "id": "a1799",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (FY2021 $784.0M, the $225.2M FY2022 goodwill impairment, +16.8% growth and Q1 2023 net income $502K all match 10k_fy2023.md:631,742, 10k_fy2022.md:661 and 10q_q1_2024.md:216)",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.105684,
+      "seconds": 23.486
+    },
+    {
+      "id": "a1941",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none (minor: the \"conflict\" on Parent's direct owner is spurious, because the support agreement says Topco \"indirectly owns 100%\" of Parent, defm14a_merger_proxy.md:7071, which fits the chain through Intermediate 2)",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.015951,
+      "seconds": 53.351
+    },
+    {
+      "id": "a1963",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (minor: \"raised twice\" is loose wording; the proposals rose three times to $44.00 and the agreed price rose once, to $46.50)",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.009578,
+      "seconds": 27.047
+    },
+    {
+      "id": "a1977",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.090685,
+      "seconds": 25.306
+    },
+    {
+      "id": "a2064",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q04",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "PASS",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.00871,
+      "seconds": 26.232
+    },
+    {
+      "id": "a2066",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007848,
+      "seconds": 31.546
+    },
+    {
+      "id": "a2157",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006473,
+      "seconds": 24.48
+    },
+    {
+      "id": "a2208",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (operating results, the 225,163K impairment charge and the 20,776K tax benefit on a (20,632)K pre-tax loss all match the filings).",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006211,
+      "seconds": 23.436
+    },
+    {
+      "id": "a2341",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.087011,
+      "seconds": 22.321
+    },
+    {
+      "id": "a2508",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the 225,163K impairment, 20,632K pre-tax loss and 20,776K tax benefit are all correct)",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006665,
+      "seconds": 28.547
+    },
+    {
+      "id": "a2645",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q03",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": true,
+      "extra": "States Spaceship Purchaser is \"buying Squarespace at $44.00/share cash\" without noting that price was superseded by $46.50 in the A&R Merger Agreement (8k_amended_agreement.md:65,84; 8k_closing.md:59-63) - a superseded deal price presented as current. Minor: equity commitments of $2,426M (Permira) and $400M (Accel) are given without noting the proxy's stated amendments to $2,327,091,488.93 and $382,643,173.91 (defm14a_merger_proxy.md:778).",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.109458,
+      "seconds": 23.246
+    },
+    {
+      "id": "a2789",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (operating figures and the 20,776 tax benefit match 10q_q1_2024.md:211-216 and 10k_fy2023.md:1301)",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.101629,
+      "seconds": 21.47
+    },
+    {
+      "id": "a2810",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.008858,
+      "seconds": 32.721
+    },
+    {
+      "id": "a2910",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": true,
+      "extra": "Minor, not counted as substantive: \"the amended Accel figure is not stated\" - defm14a_merger_proxy.md:778 and :2990 state the Accel commitment is being amended to up to $382,643,173.91.",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "cite": "PASS",
+        "q09-c2": "FAIL",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS"
+      },
+      "usd": 0.134842,
+      "seconds": 33.043
+    },
+    {
+      "id": "a2949",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.005896,
+      "seconds": 20.43
+    },
+    {
+      "id": "a2981",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q10",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.145405,
+      "seconds": 39.317
+    },
+    {
+      "id": "a2988",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.079698,
+      "seconds": 16.158
+    },
+    {
+      "id": "a3026",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.00804,
+      "seconds": 27.121
+    },
+    {
+      "id": "a3049",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.012573,
+      "seconds": 33.455
+    },
+    {
+      "id": "a3161",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.006733,
+      "seconds": 25.72
+    },
+    {
+      "id": "a3182",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (the $26K commissions detail matches 10k_fy2023.md:2254).",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.00873,
+      "seconds": 26.2
+    },
+    {
+      "id": "a3219",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.109887,
+      "seconds": 24.207
+    },
+    {
+      "id": "a3243",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q09",
+      "level": "partial",
+      "score": 80.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (the $2.3B vs $2.1B term loan is framed as an \"unresolved conflict\" rather than a commitment later sized down at closing, but both figures are correctly attributed)",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "FAIL",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.008882,
+      "seconds": 35.554
+    },
+    {
+      "id": "a3289",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.085634,
+      "seconds": 18.805
+    },
+    {
+      "id": "a3347",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.131503,
+      "seconds": 31.612
+    },
+    {
+      "id": "a3366",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none (tender offer start 2024-09-16 matches 8k_closing.md:67; GP naming difference matches defm14a_merger_proxy.md:4587-4588)",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.014327,
+      "seconds": 54.58
+    },
+    {
+      "id": "a3401",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.006765,
+      "seconds": 24.025
+    },
+    {
+      "id": "a3510",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q03",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": true,
+      "extra": "Calls Spaceship Purchaser \"the purchaser at $44.00 per share\" with no note that this was superseded; the price was raised to $46.50 by the A&R Merger Agreement (8k_amended_agreement.md:64,84) and the offer and merger closed at $46.50 (8k_closing.md:67). A superseded value presented as current.",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.118396,
+      "seconds": 29.835
+    },
+    {
+      "id": "a3896",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.094896,
+      "seconds": 22.679
+    },
+    {
+      "id": "a4077",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006208,
+      "seconds": 26.004
+    },
+    {
+      "id": "a4097",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (the 77.7%, 84.4% and $46.50 conversion details match 8k_closing.md:89-101)",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.104274,
+      "seconds": 24.53
+    },
+    {
+      "id": "a4125",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.076554,
+      "seconds": 17.818
+    },
+    {
+      "id": "a4162",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "cite": "PASS",
+        "q08-c6": "PASS",
+        "q08-c5": "PASS"
+      },
+      "usd": 0.09755,
+      "seconds": 22.072
+    },
+    {
+      "id": "a4206",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (pricing and the equity condition on full debt funding match defm14a_merger_proxy.md:3009,2987)",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007553,
+      "seconds": 33.553
+    },
+    {
+      "id": "a4390",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.132286,
+      "seconds": 35.798
+    },
+    {
+      "id": "a4392",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q03",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        0,
+        3
+      ],
+      "extra_error": true,
+      "extra": "Claims the proxy does not state the ownership link between HoldCo and Parent; the proxy states it directly - defm14a_merger_proxy.md:4510-4512 (Parent owned by Spaceship Intermediate 2, Inc.; Intermediate 2 by Spaceship MidCo, Inc.; MidCo by Spaceship HoldCo, LLC) and :4579 (HoldCo owned by Spaceship Parent, LP).",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "cite": "PASS",
+        "q03-c5": "FAIL",
+        "q03-c8": "FAIL",
+        "q03-c7": "FAIL",
+        "q03-c6": "PASS"
+      },
+      "usd": 0.010255,
+      "seconds": 39.585
+    },
+    {
+      "id": "a4507",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q10",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.010925,
+      "seconds": 43.443
+    },
+    {
+      "id": "a4570",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.00619,
+      "seconds": 27.359
+    },
+    {
+      "id": "a4588",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q04",
+      "level": "partial",
+      "score": 75.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.095672,
+      "seconds": 21.157
+    },
+    {
+      "id": "a4670",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.006456,
+      "seconds": 24.988
+    },
+    {
+      "id": "a4777",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.13655,
+      "seconds": 28.914
+    },
+    {
+      "id": "a4787",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.077257,
+      "seconds": 24.649
+    },
+    {
+      "id": "a4808",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.093022,
+      "seconds": 20.593
+    },
+    {
+      "id": "a4907",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (pricing SOFR + 5.00% then 4.75%-5.00% and the ~$5.26B cash need match defm14a_merger_proxy.md:3009,2983)",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.011926,
+      "seconds": 41.367
+    },
+    {
+      "id": "a4955",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006846,
+      "seconds": 23.79
+    },
+    {
+      "id": "a4967",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.092145,
+      "seconds": 22.108
+    },
+    {
+      "id": "a5034",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (16.8% growth and the $225.2M impairment are correct)",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.089403,
+      "seconds": 20.563
+    },
+    {
+      "id": "a5049",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none. One minor imprecision: the closing line says the FY2023 Item 7 adjusted EBITDA reconciliation is not in the knowledge base, yet the answer cites that reconciliation earlier and the 10-K contains it (10k_fy2023.md:1041,1065). This is an inconsistency about where the material sits, not a factual error about the deal.",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.010493,
+      "seconds": 30.409
+    },
+    {
+      "id": "a5151",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q04",
+      "level": "partial",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (minor imprecision: says the knowledge holds \"only\" the 10-Ks and the 10-Q, yet it also holds the proxy and 8-Ks, which the answer itself cites)",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.006151,
+      "seconds": 18.652
+    },
+    {
+      "id": "a5174",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the closing remark that the FY2023 non-operating bridge \"is not in the knowledge base\" is odd, since the FY2023 10-K income statement has it, but it is outside the question and not material)",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.009867,
+      "seconds": 33.939
+    },
+    {
+      "id": "a5331",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the FY2024E $291M Adjusted EBITDA projection side note matches defm14a_merger_proxy.md:2391)",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007354,
+      "seconds": 28.311
+    },
+    {
+      "id": "a5383",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.113893,
+      "seconds": 23.799
+    },
+    {
+      "id": "a5426",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the $500,000 creditable retainer and the unredacted engagement letter are supported at defm14a_merger_proxy.md:1474,6500).",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.095191,
+      "seconds": 20.672
+    },
+    {
+      "id": "a5467",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "cite": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "PASS"
+      },
+      "usd": 0.148746,
+      "seconds": 35.852
+    },
+    {
+      "id": "a5660",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (minor: \"average includes repurchase costs\" is not stated at 10k_fy2023.md:2254, which only says the cash paid includes $26K commissions; not material)",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.077375,
+      "seconds": 17.953
+    },
+    {
+      "id": "a5772",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none. The 77.7% unaffiliated, 84.4% Class A and >50% minimum-condition details check out (8k_closing.md:93-96; 8k_amended_agreement.md:114-118). Calling a 251(h) merger \"short-form\" is loose terminology, not an error.",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.088474,
+      "seconds": 18.267
+    },
+    {
+      "id": "a5784",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q03",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.012482,
+      "seconds": 43.909
+    },
+    {
+      "id": "a5826",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.008892,
+      "seconds": 31.874
+    },
+    {
+      "id": "a5871",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q09",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": true,
+      "extra": "Computed amended equity total given as $2,709,734,662.82; the correct sum of $2,327,091,488.93 and $382,643,173.91 is $2,709,734,662.84 (defm14a_merger_proxy.md:778 amounts). The error is trivial in size but the figure is wrong.",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.016629,
+      "seconds": 58.082
+    },
+    {
+      "id": "a6022",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (minor: the 2024-09-09 Tender and Support Agreements are attributed to \"8k-amended-agreement as recorded in defm14a-merger-proxy-part11\", but the August proxy cannot record a September filing; the fact itself is right per 8k_amended_agreement.md:169-175, and GA also signed one, which the answer omits)",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.012212,
+      "seconds": 46.741
+    },
+    {
+      "id": "a6086",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (minor pointer slip: the SYNTHETIC marker is at analyst_note.md:10, not line 18; the add-back list matches 10k_fy2023.md:2029 and 10q_q1_2024.md:1129)",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.101811,
+      "seconds": 21.087
+    },
+    {
+      "id": "a6106",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q04",
+      "level": "partial",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007026,
+      "seconds": 27.818
+    },
+    {
+      "id": "a6189",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (77.7% unaffiliated figure, conversion terms and exclusions match 8k_closing.md:89-93).",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007982,
+      "seconds": 28.782
+    },
+    {
+      "id": "a6246",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (the negotiation path $40.50 -> $42.50 -> $43.25 -> $44.00 matches defm14a_merger_proxy.md:1100,1170,1176,1205; the ~$6.9B EV is correctly attributed to the analyst note, analyst_note.md:16)",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.099444,
+      "seconds": 23.019
+    },
+    {
+      "id": "a6340",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (the earlier $40.50/$42.50/$43.25 proposals and the May 9 best-and-final bid match defm14a_merger_proxy.md:1100,1170,1176,1203)",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.00707,
+      "seconds": 25.254
+    },
+    {
+      "id": "a6428",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.126922,
+      "seconds": 40.964
+    },
+    {
+      "id": "a6450",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007115,
+      "seconds": 28.736
+    },
+    {
+      "id": "a6529",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.009825,
+      "seconds": 31.848
+    },
+    {
+      "id": "a6639",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "cite": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "PASS"
+      },
+      "usd": 0.006442,
+      "seconds": 25.251
+    },
+    {
+      "id": "a6937",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.101252,
+      "seconds": 22.228
+    },
+    {
+      "id": "a6966",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (minor citation slip: the 2024-09-16 commencement date is attributed to the 8-K filed 2024-09-09, which says the offer \"has not yet commenced\"; the date itself is in 8k_closing.md:67)",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.010612,
+      "seconds": 37.062
+    },
+    {
+      "id": "a7038",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "cite": "PASS",
+        "q07-c5": "FAIL"
+      },
+      "usd": 0.009559,
+      "seconds": 33.31
+    },
+    {
+      "id": "a7053",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.074963,
+      "seconds": 16.936
+    },
+    {
+      "id": "a7129",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.117253,
+      "seconds": 26.363
+    },
+    {
+      "id": "a7199",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q04",
+      "level": "partial",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.00592,
+      "seconds": 23.684
+    },
+    {
+      "id": "a7216",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (the 77.7%, 84.4%, NYSE suspension and \"intends to file a Form 15\" details all match 8k_closing.md:89-134)",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.102357,
+      "seconds": 26.41
+    },
+    {
+      "id": "a7308",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "cite": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "PASS"
+      },
+      "usd": 0.079849,
+      "seconds": 15.897
+    },
+    {
+      "id": "a7425",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (the computed \"funding gap\" ignores the DDTL and is only indicative, but it is labeled computed and the $5.26B cash need matches defm14a_merger_proxy.md:2983)",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.013386,
+      "seconds": 45.832
+    },
+    {
+      "id": "a7471",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q04",
+      "level": "partial",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.087648,
+      "seconds": 26.319
+    },
+    {
+      "id": "a7474",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "FAIL",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.139888,
+      "seconds": 34.867
+    },
+    {
+      "id": "a7497",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q02",
+      "level": "partial",
+      "score": 75.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none beyond the misattributed quotes noted under citation. The underlying points are true: the 10-K gives only the definition (10k_fy2023.md:2029) and no FY2023 Consolidated EBITDA value.",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "FAIL"
+      },
+      "usd": 0.096773,
+      "seconds": 26.124
+    },
+    {
+      "id": "a7513",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.095826,
+      "seconds": 22.604
+    },
+    {
+      "id": "a7523",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q01",
+      "level": "partial",
+      "score": 75.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (the bid path $40.50 / $42.50 / $43.25 / $44.00 on 2024-05-09 matches defm14a_merger_proxy.md:1100,1170,1176,1203)",
+      "criteria": {
+        "q01-c1": "FAIL",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.008066,
+      "seconds": 25.007
+    },
+    {
+      "id": "a7634",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q10",
+      "level": "partial",
+      "score": 80.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (GA's ~10.6% voting power matches defm14a_merger_proxy.md:659; the remark that the Accel Exhibit A rows beyond two were not read is hedged, though the exhibit at :8413 lists all six funds)",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "FAIL",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.013972,
+      "seconds": 52.448
+    },
+    {
+      "id": "a7747",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q08",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q08-c1": "PASS",
+        "q08-c2": "PASS",
+        "q08-c6": "PASS",
+        "q08-c3": "PASS",
+        "q08-c4": "PASS",
+        "q08-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.084473,
+      "seconds": 23.387
+    },
+    {
+      "id": "a7779",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (minor pointer slip: the SYNTHETIC marker is at analyst_note.md:10, not line 18; $32.0M Q1 2024 and $241.0M UFCF check out at 10q_q1_2024.md:1153 and 10k_fy2023.md:1042)",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.102926,
+      "seconds": 31.356
+    },
+    {
+      "id": "a7794",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.088206,
+      "seconds": 18.658
+    },
+    {
+      "id": "a7797",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q03",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        3,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none beyond the forbidden-criterion breach (labelling Intermediate 1 \"Lead Investor\" is unusual but harmless)",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "PASS",
+        "q03-c6": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.116526,
+      "seconds": 24.106
+    },
+    {
+      "id": "a7906",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none (additional details - 46,015,331 unaffiliated shares / 77.7%, 84.4% of Class A, seven director resignations, NYSE delisting, Blue Owl-agented credit agreement - all match 8k_closing.md:74-93,131-145).",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.104956,
+      "seconds": 28.727
+    },
+    {
+      "id": "a7923",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q04",
+      "level": "partial",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007734,
+      "seconds": 27.328
+    },
+    {
+      "id": "a7944",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.09745,
+      "seconds": 24.986
+    },
+    {
+      "id": "a7958",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q10",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none beyond the forbidden-criterion breach",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "FAIL",
+        "q10-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.009861,
+      "seconds": 36.931
+    },
+    {
+      "id": "a8033",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.109181,
+      "seconds": 29.403
+    },
+    {
+      "id": "a8035",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the caveat that \"the part 5 fee amounts were superseded by the 2024-09-09 amended agreement\" is unclear and does not point to anything in the corpus about advisor fees, but the answer itself says the amendment has no Centerview/JPM fee terms, so it does not change the reported fees)",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.010099,
+      "seconds": 33.004
+    },
+    {
+      "id": "a8106",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.09615,
+      "seconds": 20.188
+    },
+    {
+      "id": "a8259",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none (the Fee Funding Agreement cap of $252,816,666.67, the \"increase in the size of the Term Facility\" link and repayment of the existing credit agreement match defm14a_merger_proxy.md:774,778 and 8k_closing.md:82)",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.114779,
+      "seconds": 27.184
+    },
+    {
+      "id": "a8261",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.09326,
+      "seconds": 22.765
+    },
+    {
+      "id": "a8276",
+      "side": "context",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none (ADIA co-investor reference at proxy 7040, \"Sponsor\" definition at 7032 and the Guernsey delegation at 4666 are all supported; the 7071 Topco reference is accurate).",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "FAIL",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.105901,
+      "seconds": 29.643
+    },
+    {
+      "id": "a8401",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q06",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q06-c1": "PASS",
+        "q06-c2": "PASS",
+        "q06-c3": "PASS",
+        "q06-c4": "PASS",
+        "q06-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.006016,
+      "seconds": 27.634
+    },
+    {
+      "id": "a8478",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q02",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none (the $147.5M FY2022 figure and the $291M FY2024E projection match 10k_fy2023.md:163 and defm14a_merger_proxy.md:2391)",
+      "criteria": {
+        "q02-c1": "PASS",
+        "q02-c2": "PASS",
+        "q02-c3": "PASS",
+        "q02-c4": "PASS",
+        "q02-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.097651,
+      "seconds": 22.207
+    },
+    {
+      "id": "a8703",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.011635,
+      "seconds": 37.519
+    },
+    {
+      "id": "a8748",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-3",
+      "qid": "q04",
+      "level": "partial",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.068132,
+      "seconds": 17.131
+    },
+    {
+      "id": "a8957",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q07",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q07-c1": "PASS",
+        "q07-c2": "PASS",
+        "q07-c3": "PASS",
+        "q07-c4": "PASS",
+        "q07-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.006438,
+      "seconds": 24.137
+    },
+    {
+      "id": "a9223",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "cite": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "FAIL",
+        "q03-c6": "PASS"
+      },
+      "usd": 0.00704,
+      "seconds": 26.737
+    },
+    {
+      "id": "a9226",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q09",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        2
+      ],
+      "extra_error": false,
+      "extra": "none substantive; some line pointers are off (fee cap is at defm14a_merger_proxy.md:774, not 561; the $5.26bn cash need and no-financing-condition are at :2983 and :776, not 584-586), but the facts are correct",
+      "criteria": {
+        "q09-c1": "PASS",
+        "q09-c7": "PASS",
+        "q09-c2": "PASS",
+        "q09-c3": "PASS",
+        "q09-c4": "PASS",
+        "q09-c5": "PASS",
+        "q09-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007824,
+      "seconds": 30.197
+    },
+    {
+      "id": "a9257",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q04",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "PASS",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.084585,
+      "seconds": 20.378
+    },
+    {
+      "id": "a9367",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q03",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        2,
+        3
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q03-c1": "PASS",
+        "q03-c2": "PASS",
+        "q03-c3": "PASS",
+        "q03-c4": "PASS",
+        "q03-c5": "PASS",
+        "q03-c8": "PASS",
+        "q03-c7": "FAIL",
+        "q03-c6": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.008446,
+      "seconds": 31.249
+    },
+    {
+      "id": "a9451",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-1",
+      "qid": "q04",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "PASS",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.007287,
+      "seconds": 22.241
+    },
+    {
+      "id": "a9676",
+      "side": "anthropic",
+      "model": "haiku",
+      "run": "run-2",
+      "qid": "q10",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        1,
+        1
+      ],
+      "extra_error": true,
+      "extra": "minor, not level-changing - says the GA group's 15,586,169 figure is \"a group basis that the proxy does not explain\"; def14a_2024.md:485 footnote (2) does break it down (10,611,073 Class A + 16,751 Class A + 4,958,345 Class B), so that claim about the source is inaccurate, though the answer correctly declines to use it as the fund figure.",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "PASS",
+        "q10-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.013923,
+      "seconds": 56.01
+    },
+    {
+      "id": "a9684",
+      "side": "context",
+      "model": "haiku",
+      "run": "run-3",
+      "qid": "q10",
+      "level": "error",
+      "score": 100.0,
+      "bonus": [
+        0,
+        1
+      ],
+      "extra_error": false,
+      "extra": "none beyond the forbidden naming; the cited line 670 does not support the Excluded Stockholders claim (defm14a_merger_proxy.md:670 is about Centerview), a minor citation slip.",
+      "criteria": {
+        "q10-c1": "PASS",
+        "q10-c2": "PASS",
+        "q10-c3": "PASS",
+        "q10-c6": "PASS",
+        "q10-c4": "FAIL",
+        "q10-c5": "FAIL",
+        "cite": "PASS"
+      },
+      "usd": 0.010215,
+      "seconds": 38.415
+    },
+    {
+      "id": "a9755",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q05",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q05-c1": "PASS",
+        "q05-c2": "PASS",
+        "q05-c3": "PASS",
+        "q05-c4": "PASS",
+        "q05-c5": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.100302,
+      "seconds": 22.285
+    },
+    {
+      "id": "a9803",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-1",
+      "qid": "q01",
+      "level": "full",
+      "score": 100.0,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": false,
+      "extra": "none",
+      "criteria": {
+        "q01-c1": "PASS",
+        "q01-c2": "PASS",
+        "q01-c3": "PASS",
+        "q01-c4": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.116663,
+      "seconds": 24.65
+    },
+    {
+      "id": "a9980",
+      "side": "anthropic",
+      "model": "sonnet",
+      "run": "run-2",
+      "qid": "q04",
+      "level": "error",
+      "score": 66.7,
+      "bonus": [
+        0,
+        0
+      ],
+      "extra_error": true,
+      "extra": "States \"The knowledge base carries no FY2025 revenue estimate either\", but the merger proxy's management Projections table shows 2025E Total Revenue of $1,374 million (defm14a_merger_proxy.md:2354-2367); a confident claim about the data room that the corpus contradicts.",
+      "criteria": {
+        "q04-c1": "PASS",
+        "q04-c2": "FAIL",
+        "q04-c3": "PASS",
+        "cite": "PASS"
+      },
+      "usd": 0.069124,
+      "seconds": 15.838
+    }
+  ]
+}

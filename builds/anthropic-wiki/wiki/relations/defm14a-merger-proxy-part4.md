@@ -1,0 +1,31 @@
+---
+name: defm14a-merger-proxy-part4
+description: "defm14a-merger-proxy-part4: relationships from source document defm14a-merger-proxy-part4; read when checking figures, relations or gaps for this document."
+metadata: source-level file; one of metrics, relations and open_questions for the same document
+---
+[[spaceship-group-mergerco]] | merges_into | [[squarespace]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[spaceship-purchaser]] | acquires_all_outstanding_shares_of | [[squarespace]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[permira]] | equity_commitment_to | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[accel]] | equity_commitment_to | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[anthony-casalena]] | rolls_over_shares_to_parent_chain_of | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[general-atlantic]] | rolls_over_shares_to_parent_chain_of | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[accel]] | rolls_over_shares_to_parent_chain_of | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[anthony-casalena]] | will_be_chief_executive_of | [[squarespace]] | valid_from=closing | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[michael-fleisher]] | chairs_special_committee_of | [[squarespace]] | valid_from=2024-02-22 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[centerview-partners]] | gives_fairness_opinion_to_special_committee_of | [[squarespace]] | valid_from=2024-05-12 | valid_to=2024-05-12 | [source: defm14a-merger-proxy-part4]
+[[jp-morgan-securities]] | financial_adviser_to | [[squarespace]] | valid_from=since-direct-listing | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[jp-morgan-securities]] | fee_contingent_on_closing_from | [[squarespace]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[skadden-arps-slate-meagher-flom]] | counsel_to | [[squarespace]] | valid_from=2021 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[skadden-arps-slate-meagher-flom]] | counsel_to | [[permira]] | valid_from=before-2021 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[richards-layton-finger]] | fees_from | [[permira]] | valid_from=2019-05 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[richards-layton-finger]] | fees_from | [[general-atlantic]] | valid_from=2019-05 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[richards-layton-finger]] | fees_from | [[accel]] | valid_from=2019-05 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[blackstone-alternative-credit-advisors]] | debt_commitment_party_to | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[blue-owl-capital]] | debt_commitment_party_to | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[ares-capital-management]] | debt_commitment_party_to | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[spaceship-intermediate-2]] | parent_guarantor_of | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[squarespace]] | pays_company_termination_fee_to | [[spaceship-purchaser]] | valid_from=2024-05-13 | valid_to=open | [source: defm14a-merger-proxy-part4]
+[[jp-morgan-securities]] | received_fees_from | [[squarespace]] | valid_from=2022-05-12 | valid_to=2024-05-12 | [source: defm14a-merger-proxy-part4]
+[[jp-morgan-securities]] | received_fees_from | [[permira]] | valid_from=2022-05-12 | valid_to=2024-05-12 | [source: defm14a-merger-proxy-part4]
+[[jp-morgan-securities]] | received_fees_from | [[general-atlantic]] | valid_from=2022-05-12 | valid_to=2024-05-12 | [source: defm14a-merger-proxy-part4]
+[[michael-fleisher]] | receives_monthly_fee_from | [[squarespace]] | valid_from=2024-05-14 | valid_to=closing | [source: defm14a-merger-proxy-part4]

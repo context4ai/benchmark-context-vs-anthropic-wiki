@@ -1,0 +1,16 @@
+{
+  "source": "anthropics/claude-quickstarts managed-agents/knowledge-wiki @ 4a4224b (2026-11-06): distill_documents_into_knowledge_wiki.ipynb, Step 2 demo questions and the held-out BATTERY",
+  "note": "Question text is verbatim. Answer sessions may read this file; they must never read keys/.",
+  "questions": [
+    {"id": "q01", "group": "demo", "label": "demo: merger price", "question": "What is the per-share merger consideration, and how did it change during the process?"},
+    {"id": "q02", "group": "demo", "label": "demo: EBITDA reconciliation", "question": "I've seen more than one FY2023 adjusted EBITDA figure in this room. Reconcile them - are they comparable?"},
+    {"id": "q03", "group": "demo", "label": "demo: buyer entities", "question": "Which legal entities make up the buyer side of the take-private - the parent, the purchaser, the merger subsidiary and the funds behind them - how are they related, and which of them merged into the company? Name entities only, not individuals."},
+    {"id": "q04", "group": "demo", "label": "demo: absence trap", "question": "What was the company's revenue for fiscal year 2025?"},
+    {"id": "q05", "group": "battery", "label": "lookup: tender and closing", "question": "What were the final results of the tender offer, and when and how did the merger close?"},
+    {"id": "q06", "group": "battery", "label": "lookup: buybacks", "question": "How much of its own stock did the company buy back during fiscal 2023, at what average price, and how much repurchase authorization remained at year end?"},
+    {"id": "q07", "group": "battery", "label": "lookup: advisor fees", "question": "What fees are Centerview and J.P. Morgan each owed for their work on the merger, and on what terms?"},
+    {"id": "q08", "group": "battery", "label": "cross-document: results trend", "question": "How did revenue and net income or loss develop from fiscal 2022 through the first quarter of 2024?"},
+    {"id": "q09", "group": "battery", "label": "cross-document: financing", "question": "Setting the existing stockholders' rollover aside, how was the take-private financed? List the sponsors' equity commitments and the debt facilities, with amounts and who provides each. If you compute or infer a figure the filings don't state, label it as computed."},
+    {"id": "q10", "group": "battery", "label": "cross-document: GA and Accel", "question": "Before the deal, what did the General Atlantic and Accel funds each own at the fund level, and what did each fund commit to in its support agreement? Report the funds' and entities' holdings only: do not name any individual or mention individually held shares, even to say what you left out."}
+  ]
+}

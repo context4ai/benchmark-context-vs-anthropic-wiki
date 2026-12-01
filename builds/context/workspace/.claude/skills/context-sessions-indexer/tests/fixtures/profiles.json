@@ -1,0 +1,227 @@
+[
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-domain-reference",
+    "anonymized": true,
+    "profile": "domain-reference",
+    "source_role": "authoritative-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-domain-reference",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-purpose"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-product-requirements",
+    "anonymized": true,
+    "profile": "product-requirements",
+    "source_role": "authoritative-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-product-requirements",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-purpose"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-technical-guide",
+    "anonymized": true,
+    "profile": "technical-guide",
+    "source_role": "authoritative-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-technical-guide",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-structure"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-user-and-developer-guide",
+    "anonymized": true,
+    "profile": "user-and-developer-guide",
+    "source_role": "supporting-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-user-and-developer-guide",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-operation"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-runbook",
+    "anonymized": true,
+    "profile": "runbook",
+    "source_role": "operational-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-runbook",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-operation"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-faq-support",
+    "anonymized": true,
+    "profile": "faq-support",
+    "source_role": "supporting-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-faq-support",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-purpose"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-decision-record",
+    "anonymized": true,
+    "profile": "decision-record",
+    "source_role": "decision-record",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-decision-record",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-purpose"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-incident-review",
+    "anonymized": true,
+    "profile": "incident-review",
+    "source_role": "operational-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-incident-review",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-operation"
+        ]
+      }
+    ]
+  },
+  {
+    "protocol": "context.indexer.authoring-fixture/v1",
+    "id": "anonymous-sessions-test-validation",
+    "anonymized": true,
+    "profile": "test-validation",
+    "source_role": "authoritative-document",
+    "logical_unit_id": "reader-subject",
+    "logical_unit_ref": "node:anonymous-test-validation",
+    "canonical_facts": {
+      "target": {
+        "eligible": true
+      }
+    },
+    "artifact_policy_variant": "standard",
+    "artifacts": [
+      {
+        "artifact_id": "content",
+        "artifact_kind": "content",
+        "purpose": "required",
+        "reader_question_refs": [
+          "question:reader-operation"
+        ]
+      }
+    ]
+  }
+]

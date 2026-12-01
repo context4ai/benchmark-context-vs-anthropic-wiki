@@ -1,0 +1,669 @@
+{
+  "window": {
+    "since": "2026-12-01T09:28:51Z",
+    "until": "2026-12-01T10:17:38Z"
+  },
+  "transcripts": [
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-031.jsonl",
+      "sidechain": true,
+      "requests": 39
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-007.jsonl",
+      "sidechain": true,
+      "requests": 38
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-001.jsonl",
+      "sidechain": true,
+      "requests": 21
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-025.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-023.jsonl",
+      "sidechain": true,
+      "requests": 25
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-016.jsonl",
+      "sidechain": true,
+      "requests": 14
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-027.jsonl",
+      "sidechain": true,
+      "requests": 40
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-051.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-048.jsonl",
+      "sidechain": true,
+      "requests": 22
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-013.jsonl",
+      "sidechain": true,
+      "requests": 17
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-004.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-010.jsonl",
+      "sidechain": true,
+      "requests": 20
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-040.jsonl",
+      "sidechain": true,
+      "requests": 23
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-033.jsonl",
+      "sidechain": true,
+      "requests": 16
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-041.jsonl",
+      "sidechain": true,
+      "requests": 25
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-052.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-020.jsonl",
+      "sidechain": true,
+      "requests": 21
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-009.jsonl",
+      "sidechain": true,
+      "requests": 28
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-044.jsonl",
+      "sidechain": true,
+      "requests": 22
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-014.jsonl",
+      "sidechain": true,
+      "requests": 23
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-036.jsonl",
+      "sidechain": true,
+      "requests": 26
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-008.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-050.jsonl",
+      "sidechain": true,
+      "requests": 25
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-032.jsonl",
+      "sidechain": true,
+      "requests": 29
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-037.jsonl",
+      "sidechain": true,
+      "requests": 16
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-021.jsonl",
+      "sidechain": true,
+      "requests": 29
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-019.jsonl",
+      "sidechain": true,
+      "requests": 27
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-003.jsonl",
+      "sidechain": true,
+      "requests": 19
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-002.jsonl",
+      "sidechain": true,
+      "requests": 12
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-017.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-006.jsonl",
+      "sidechain": true,
+      "requests": 26
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-022.jsonl",
+      "sidechain": true,
+      "requests": 32
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-029.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-049.jsonl",
+      "sidechain": true,
+      "requests": 48
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-042.jsonl",
+      "sidechain": true,
+      "requests": 21
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-015.jsonl",
+      "sidechain": true,
+      "requests": 34
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-045.jsonl",
+      "sidechain": true,
+      "requests": 17
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-005.jsonl",
+      "sidechain": true,
+      "requests": 45
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-039.jsonl",
+      "sidechain": true,
+      "requests": 28
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-046.jsonl",
+      "sidechain": true,
+      "requests": 24
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-030.jsonl",
+      "sidechain": true,
+      "requests": 51
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-034.jsonl",
+      "sidechain": true,
+      "requests": 31
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-047.jsonl",
+      "sidechain": true,
+      "requests": 26
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-028.jsonl",
+      "sidechain": true,
+      "requests": 21
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-035.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-024.jsonl",
+      "sidechain": true,
+      "requests": 37
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-012.jsonl",
+      "sidechain": true,
+      "requests": 23
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-026.jsonl",
+      "sidechain": true,
+      "requests": 18
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-038.jsonl",
+      "sidechain": true,
+      "requests": 21
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-043.jsonl",
+      "sidechain": true,
+      "requests": 14
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-011.jsonl",
+      "sidechain": true,
+      "requests": 26
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>/subagents/agent-018.jsonl",
+      "sidechain": true,
+      "requests": 25
+    },
+    {
+      "file": "anthropic-init/20261201-sonnet/transcripts/<session>.jsonl",
+      "sidechain": false,
+      "requests": 107
+    }
+  ],
+  "start": "2026-12-01T09:28:51.523000+00:00",
+  "end": "2026-12-01T10:17:37.089000+00:00",
+  "wall_seconds": 2925.566,
+  "active_seconds": 2925.566000000011,
+  "requests": 1396,
+  "by_model": {
+    "claude-haiku-5-5": {
+      "requests": 1289,
+      "subagent_requests": 1289,
+      "input": 2586,
+      "cache_write_5m": 7258510,
+      "cache_write_1h": 0,
+      "cache_read": 117834420,
+      "output": 2387959,
+      "list_usd": 10.976938689999992
+    },
+    "claude-sonnet-5-5": {
+      "requests": 107,
+      "subagent_requests": 0,
+      "input": 316,
+      "cache_write_5m": 0,
+      "cache_write_1h": 162780,
+      "cache_read": 11857106,
+      "output": 44371,
+      "list_usd": 2.2811725999999988
+    }
+  },
+  "total_list_usd": 13.258111,
+  "unpriced_models": [],
+  "agents_called": [
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:29:01.644Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-01"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:29:02.608Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-02"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:29:03.614Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-03"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:29:04.610Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-04"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:29:05.575Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-05"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:30:54.745Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-06"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:31:31.846Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-07"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:31:52.642Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-08"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:33:13.951Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-09"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:08.648Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-10"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:34:36.676Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-11"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:36:28.464Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-12"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:36:45.498Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-13"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:36:51.805Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-14"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:37:06.825Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-15"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:37:26.128Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-16"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:39:27.432Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-17"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:40:25.128Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-18"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:42:28.382Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-19"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:43:13.500Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-20"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:43:38.672Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-21"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:44:25.969Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-22"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:44:46.495Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-23"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:47:17.358Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-24"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:48:05.079Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Extract batch-25"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:52:45.678Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Resolve open questions"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:55:52.195Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-01"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:55:53.229Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-02"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:55:54.225Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-03"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:55:55.222Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-04"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:55:56.192Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-05"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:58:28.295Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-06"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:59:00.344Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-07"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T09:59:47.206Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-08"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:00:58.059Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-09"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:01:05.287Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-10"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:01:23.432Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-11"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:01:36.972Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-12"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:03:28.782Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-13"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:03:37.594Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-14"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:03:45.938Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-15"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:03:47.039Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-16"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:05:39.487Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-17"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:06:05.300Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-18"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:06:42.350Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-19"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:07:29.071Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-20"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:07:34.189Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-21"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:08:01.662Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-22"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:08:39.121Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-23"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:09:46.149Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-24"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:10:43.503Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Analyze batch-25"
+    },
+    {
+      "file": "<session>.jsonl",
+      "at": "2026-12-01T10:15:25.972Z",
+      "subagent_type": null,
+      "model": "haiku",
+      "description": "Organize wiki"
+    }
+  ],
+  "warnings": []
+}

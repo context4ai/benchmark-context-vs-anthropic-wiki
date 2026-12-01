@@ -1,0 +1,27 @@
+﻿# SQSP Deal Knowledge
+
+> Approved knowledge organized by knowledge-map.
+
+- [Full text](/benchmark-context-vs-anthropic-wiki/kb/llms-full.txt)
+- [Changelog](/benchmark-context-vs-anthropic-wiki/kb/changelog.html)
+
+## Knowledge map
+
+- Parties and entities
+  - [Entity register and all names](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/ca818df491f87a8c60e81a18b5556b73.txt>)
+  - [Rollover holders and insiders](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/72c4bfd6abffe1f532f2d3ae027d8199.txt>)
+  - [Advisors, lenders and counterparties](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/d92f7c78e40b6085c55b6e258ad91064.txt>)
+- Deal terms and timeline
+  - [Background and price timeline](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/9b57ebaf2e3145a73b191294af6338b6.txt>)
+  - [Original merger agreement terms](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/a151dada4bd2d45b419372ffc14b336e.txt>)
+  - [September 2024 amendment](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/eaa90306a87985a3a0303b22b90a45d1.txt>)
+  - [Support, tender-and-support and rollover agreements](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/cd8318fb261f2cae791fa1b80ec55701.txt>)
+  - [Financing and closing](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/53dfe1715de72c36b3a014e725849fbf.txt>)
+  - [Fairness opinion and valuation](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/4e2647e9c769d717e802e36ffb613e18.txt>)
+- Financials and governance
+  - [Reported financials](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/744edebb4625b4744d1708816a0911e0.txt>)
+  - [EBITDA and metric definitions](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/e1e989769fd88b189ef4d3bdfe04720a.txt>)
+  - [Dual-class control, ownership and pay](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/ae2befb4ec55a156923aa0d0aaeb218b.txt>)
+- Red flags and provenance
+  - [Conflicts, red flags and open questions](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/d320c4cdeb39cda0c24306d084ae4df9.txt>)
+  - [Document register](</benchmark-context-vs-anthropic-wiki/kb/llms/pages/fbae14523b4d4646fc7a86b389b1307e.txt>)

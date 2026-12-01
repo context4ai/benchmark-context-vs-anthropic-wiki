@@ -1,0 +1,19 @@
+---
+name: defm14a-merger-proxy-part5
+description: "defm14a-merger-proxy-part5: reported financial figures from source document defm14a-merger-proxy-part5; read when checking figures, relations or gaps for this document."
+metadata: source-level file; one of metrics, relations and open_questions for the same document
+---
+Per Share Price (cash merger consideration per share) | $44.00 without interest | contractual Merger Agreement price; Owned Company Shares and Dissenting Shares excluded; Rollover Shares not entitled | effective at Effective Time | [source: defm14a-merger-proxy-part5]
+Company Termination Fee (payable by Squarespace) | $198,700,000 | contractual amount in Merger Agreement (percentage basis not stated in this part) | payable on specified terminations | [source: defm14a-merger-proxy-part5]
+Parent Termination Fee (payable by Parent) | $231,816,666.67 | contractual amount in Merger Agreement (percentage basis not stated in this part) | payable on specified terminations | [source: defm14a-merger-proxy-part5]
+Fee Funding Agreement aggregate cap (Permira Investors funding of Parent obligations) | $252,816,666.67 | contractual cap; covers Parent Termination Fee and certain Parent or Merger Sub fees and expenses, if applicable | as of 2024-05-13 | [source: defm14a-merger-proxy-part5]
+Maximum aggregate liability of Buyer Parties (incl. Equity Commitment Letters and Fee Funding Agreement, taking account of Parent Termination Fee if paid) | $251,816,666.67 | Merger Agreement limitation of liability; excludes equitable relief | as of 2024-05-13 | [source: defm14a-merger-proxy-part5]
+Maximum aggregate liability of Squarespace for breaches (incl. Company Termination Fee if paid) | $218,700,000 | Merger Agreement limitation of liability; excludes equitable relief | as of 2024-05-13 | [source: defm14a-merger-proxy-part5]
+Shares of Squarespace Common Stock outstanding and entitled to vote | 138,475,404 | share count as stated in filing for the Special Meeting (classes not split in this part) | as of 2024-06-30 | [source: defm14a-merger-proxy-part5]
+Shares held by directors and executive officers (aggregate) | 60,441,520 shares; about 78.5% of voting power | beneficial ownership of Squarespace Common Stock as stated in the filing | as of 2024-06-30 | [source: defm14a-merger-proxy-part5]
+Innisfree M&A proxy solicitation fee | up to $60,000 fixed, plus $90,000 success fee, plus expenses | engagement terms as stated in filing | as of 2024-08-22 | [source: defm14a-merger-proxy-part5]
+D&O insurance annual premium cap for six-year run-off | 300% of aggregate annual premium paid by Squarespace for its last full fiscal year | Merger Agreement covenant (tail policy or equivalent D&O coverage) | six years from Effective Time | [source: defm14a-merger-proxy-part5]
+Litigation settlement carve-out (interim operating covenant) | up to $1,000,000 aggregate, net of insurance recovery, without admission of wrongdoing | Merger Agreement interim-operating covenant threshold | pending Merger | [source: defm14a-merger-proxy-part5]
+Debt incurrence covenant threshold (interim operations) | $5,000,000 | Merger Agreement interim-operating covenant threshold; excludes trade payables and ordinary credit facility borrowings up to $5,000,000 | pending Merger | [source: defm14a-merger-proxy-part5]
+Employee salary threshold for hiring, promotion or termination consent | $500,000 annual base salary | Merger Agreement interim-operating covenant threshold | pending Merger | [source: defm14a-merger-proxy-part5]
+Superior Proposal and Acquisition Transaction ownership threshold | 15% fully-diluted equity (50% when used in Superior Proposal definition and Company Termination Fee tail) | Merger Agreement defined-term thresholds | pending Merger | [source: defm14a-merger-proxy-part5]

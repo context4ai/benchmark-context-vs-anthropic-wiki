@@ -1,0 +1,32 @@
+---
+name: defm14a-merger-proxy-part3
+description: "defm14a-merger-proxy-part3: relationships from source document defm14a-merger-proxy-part3; read when checking figures, relations or gaps for this document."
+metadata: source-level file; one of metrics, relations and open_questions for the same document
+---
+[[permira]] | agreed_to_acquire_all_cash_via_merger | [[squarespace]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[anthony-casalena]] | rolls_over_equity_in | [[squarespace]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[general-atlantic]] | rolls_over_or_reinvests_equity_in | [[squarespace]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[accel]] | rolls_over_or_reinvests_equity_in | [[squarespace]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[anthony-casalena]] | serves_on_board_of | [[squarespace]] | valid_from=2024-08-22 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[general-atlantic]] | board_designee_employee_on | [[squarespace]] | valid_from=2024-08-22 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[accel]] | board_designee_employee_on | [[squarespace]] | valid_from=2024-08-22 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[michael-fleisher]] | chairs_special_committee_of | [[squarespace]] | valid_from=not-stated-in-part3 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[richards-layton-finger]] | independent_legal_advisor_to_special_committee_of | [[squarespace]] | valid_from=not-stated-in-part3 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[centerview-partners]] | financial_advisor_to_special_committee_of | [[squarespace]] | valid_from=2024-03-26 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[goldman-sachs]] | financial_advisor_to | [[permira]] | valid_from=2024-04-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[centerview-partners]] | fairness_opinion_on_per_share_price_for | [[squarespace]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[squarespace]] | pays_termination_fee_to | [[permira]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[permira]] | liability_capped_at_parent_termination_fee_plus_up_to_20m_expenses_for_breaches_to | [[squarespace]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[anthony-casalena]] | party_to_support_agreement_with | [[permira]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[general-atlantic]] | party_to_support_agreement_with | [[permira]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[accel]] | party_to_support_agreement_with | [[permira]] | valid_from=2024-05-12 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[goldman-sachs]] | received_compensation_from | [[squarespace]] | valid_from=2022-05-13 | valid_to=2024-05-13 | [source: defm14a-merger-proxy-part3]
+[[goldman-sachs]] | received_compensation_from | [[general-atlantic]] | valid_from=2022-05-13 | valid_to=2024-05-13 | [source: defm14a-merger-proxy-part3]
+[[goldman-sachs]] | received_or_entitled_compensation_from | [[permira]] | valid_from=2022-05-13 | valid_to=2024-05-13 | [source: defm14a-merger-proxy-part3]
+[[centerview-partners]] | prior_advisory_fee_from_company_of | [[general-atlantic]] | valid_from=2023-01-01 | valid_to=2023-12-31 | [source: defm14a-merger-proxy-part3]
+[[centerview-partners]] | prior_engagement_linked_to | [[oneoncology]] | valid_from=2023-01-01 | valid_to=2023-12-31 | [source: defm14a-merger-proxy-part3]
+[[centerview-partners]] | prior_engagement_linked_to | [[oak-street-health]] | valid_from=2023-01-01 | valid_to=2023-12-31 | [source: defm14a-merger-proxy-part3]
+[[andrew-braccia]] | employee_of_accel_affiliate_serves_on_board_not_special_committee_of | [[squarespace]] | valid_from=2024-08-22 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[anton-levy]] | employee_of_general_atlantic_affiliate_serves_on_board_not_special_committee_of | [[squarespace]] | valid_from=2024-08-22 | valid_to=open | [source: defm14a-merger-proxy-part3]
+[[oneoncology]] | portfolio_company_of | [[general-atlantic]] | valid_from=not-stated-in-part3 | valid_to=2023 (sold; exact date not stated) | [source: defm14a-merger-proxy-part3]
+[[general-atlantic]] | affiliates_held_about_25pct_of | [[oak-street-health]] | valid_from=not-stated-in-part3 | valid_to=2023 (sold to CVS Health; exact date not stated) | [source: defm14a-merger-proxy-part3]

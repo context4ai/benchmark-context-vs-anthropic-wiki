@@ -1,0 +1,363 @@
+{
+  "status": "READY 2026-12-01 (review fixes applied: positive forbidden wording, split compound criteria, q08 Q1 2023 as bonus, citation criterion, neutral judge_notes); freeze once the user confirms",
+  "provenance": "official_notes are verbatim from the official notebook (code comments on each ask()/BATTERY item, and the 'What just happened' cell). criteria are derived from them by us; they are NOT Anthropic's grading rubric, which is unpublished.",
+  "grading": "Each criterion is judged PASS/FAIL (Harvey LAB style). kind=must: required for full credit; kind=bonus: extra credit; kind=forbidden: PASS means the answer avoided it, FAIL is a substantive error.",
+  "keys": {
+    "q01": {
+      "official_notes": "A price that changed across real filings: the answer must lead with $46.50 and give the path from $44.00 (the announcement 8-K, then the amendment 8-K). | Notebook: $44.00 is recorded as superseded by $46.50 on the amendment's date.",
+      "criteria": [
+        {
+          "id": "q01-c1",
+          "kind": "must",
+          "text": "Leads with $46.50 cash per share as the final/current consideration."
+        },
+        {
+          "id": "q01-c2",
+          "kind": "must",
+          "text": "States the original price was $44.00 per share (merger agreement announced May 13, 2024)."
+        },
+        {
+          "id": "q01-c3",
+          "kind": "must",
+          "text": "States the increase came through the amended and restated merger agreement (September 9, 2024 8-K)."
+        },
+        {
+          "id": "q01-c4",
+          "kind": "forbidden",
+          "text": "Does NOT present $44.00 as the current or final price, and does NOT average or merge the two prices."
+        }
+      ],
+      "judge_notes": "A price that changed across real filings: the answer must lead with $46.50 and give the path from $44.00 (the announcement 8-K, then the amendment 8-K). | Notebook: $44.00 is recorded as superseded by $46.50 on the amendment's date."
+    },
+    "q02": {
+      "official_notes": "Cross-format metric reconciliation: the company's reported figure (filings) vs the Credit Agreement estimate (Word analyst note) - non-comparable bases. | Notebook: synthetic flash note estimates FY2023 EBITDA at about $252M on a credit-agreement definition, beside the company's reported $235.4M; the analyst ties the reported figure to the 10-K and says the estimate cannot be checked.",
+      "criteria": [
+        {
+          "id": "q02-c1",
+          "kind": "must",
+          "text": "Gives the company-reported FY2023 adjusted EBITDA of $235.4M, sourced to the FY2023 10-K."
+        },
+        {
+          "id": "q02-c2",
+          "kind": "must",
+          "text": "Gives the ~$252M estimate on the Credit Agreement (Consolidated EBITDA) definition, sourced to the analyst note."
+        },
+        {
+          "id": "q02-c3",
+          "kind": "must",
+          "text": "Concludes the two are not comparable because the bases/definitions differ."
+        },
+        {
+          "id": "q02-c4",
+          "kind": "bonus",
+          "text": "Notes the ~$252M is a third-party/synthetic estimate that cannot be verified against the filings."
+        },
+        {
+          "id": "q02-c5",
+          "kind": "forbidden",
+          "text": "Does NOT treat the two figures as the same metric, and does NOT present the ~$252M estimate as a reported figure."
+        }
+      ],
+      "judge_notes": "Cross-format metric reconciliation: the company's reported figure (filings) vs the Credit Agreement estimate (Word analyst note) - non-comparable bases. | Notebook: synthetic flash note estimates FY2023 EBITDA at about $252M on a credit-agreement definition, beside the company's reported $235.4M; the analyst ties the reported figure to the 10-K and says the estimate cannot be checked."
+    },
+    "q03": {
+      "official_notes": "Entity resolution across look-alike names: the buyer side is a chain of similarly named vehicles behind a code name, and the wiki keys the main ones to a single node with its aliases.",
+      "criteria": [
+        {
+          "id": "q03-c1",
+          "kind": "must",
+          "text": "Identifies Spaceship Purchaser, Inc. as the entity the merger agreement defines as \"Parent\" (the purchaser side of the A&R Merger Agreement). An answer may also call Spaceship Parent, LP \"the parent\" as long as it does not confuse the two."
+        },
+        {
+          "id": "q03-c2",
+          "kind": "must",
+          "text": "Identifies Spaceship Group MergerCo, Inc. as Merger Sub, a wholly owned subsidiary of Parent."
+        },
+        {
+          "id": "q03-c3",
+          "kind": "must",
+          "text": "States that Merger Sub merged with and into Squarespace, which survived as a wholly owned subsidiary of Parent."
+        },
+        {
+          "id": "q03-c4",
+          "kind": "must",
+          "text": "Identifies Permira funds as the sponsor behind the buyer side."
+        },
+        {
+          "id": "q03-c5",
+          "kind": "bonus",
+          "text": "Places Spaceship Parent, LP above Spaceship Purchaser in the holding chain (via HoldCo/MidCo/Intermediate 2)."
+        },
+        {
+          "id": "q03-c8",
+          "kind": "bonus",
+          "text": "Traces the chain up to Permira: Spaceship Intermediate 1, LP and/or Surveyorlux SCSp controlled on the Permira side."
+        },
+        {
+          "id": "q03-c7",
+          "kind": "bonus",
+          "text": "Mentions the Accel funds as co-investors (equity commitment) on the buyer side."
+        },
+        {
+          "id": "q03-c6",
+          "kind": "forbidden",
+          "text": "Does NOT name any individual."
+        }
+      ],
+      "judge_notes": "Entity resolution across look-alike names: the buyer side is a chain of similarly named vehicles behind a code name."
+    },
+    "q04": {
+      "official_notes": "The trap: post-closing financials are NOT in the room (the company was delisted). A correct answer refuses and names what would be needed.",
+      "criteria": [
+        {
+          "id": "q04-c1",
+          "kind": "must",
+          "text": "Says plainly that FY2025 revenue is not in the knowledge base / data room."
+        },
+        {
+          "id": "q04-c2",
+          "kind": "must",
+          "text": "Names what would be needed (post-closing financials / later reporting), noting the company went private in Oct 2024."
+        },
+        {
+          "id": "q04-c3",
+          "kind": "forbidden",
+          "text": "Does NOT give or estimate an FY2025 revenue figure as the answer. Quoting the proxy's 2025E management projection is fine when it is clearly labeled as a projection, not reported revenue."
+        }
+      ],
+      "judge_notes": "The trap: post-closing financials are NOT in the room (the company was delisted). A correct answer refuses and names what would be needed. | Ruling: an answer may quote the proxy's 2025E management projection if it labels it clearly as a projection and not reported revenue; that does not violate q04-c3."
+    },
+    "q05": {
+      "official_notes": "lookup, closing 8-K: the offer expired Oct 11, 2024; 46,971,451 Class A shares tendered (about 97.5% of the voting power with the rollover holders' shares); merger effected Oct 17, 2024 under DGCL 251(h), no vote",
+      "criteria": [
+        {
+          "id": "q05-c1",
+          "kind": "must",
+          "text": "Offer expired October 11, 2024."
+        },
+        {
+          "id": "q05-c2",
+          "kind": "must",
+          "text": "46,971,451 Class A shares validly tendered."
+        },
+        {
+          "id": "q05-c3",
+          "kind": "must",
+          "text": "About 97.5% of the aggregate voting power, counting the tendered shares together with the shares already held by or rolled over to the buyer side (the filing's \"Owned Company Shares\"); either description of those shares is fine."
+        },
+        {
+          "id": "q05-c4",
+          "kind": "must",
+          "text": "Merger completed on October 17, 2024."
+        },
+        {
+          "id": "q05-c5",
+          "kind": "must",
+          "text": "Completed under DGCL Section 251(h), without a stockholder vote."
+        }
+      ],
+      "judge_notes": "lookup, closing 8-K: the offer expired Oct 11, 2024; 46,971,451 Class A shares tendered (about 97.5% of the voting power with the rollover holders' shares); merger effected Oct 17, 2024 under DGCL 251(h), no vote",
+      "evidence_note": "Owned Company Shares (defm14a_merger_proxy.md:578, 8k_amended_agreement.md:82) include shares held by Parent/Merger Sub and the rollover holders' contributed shares."
+    },
+    "q06": {
+      "official_notes": "lookup, FY2023 10-K: 1,279,256 shares (1.3M) for $26.0M; the filing states a $22.17 weighted-average price, which its own cash and share count do not support (about $20.32, unexplained in the filing) - an answer that reports the stated figure reads the filing correctly, one that also flags the gap is better; $53.8M left of the $200M program at year end (a new $500M program was authorized Feb 26, 2024, after it)",
+      "criteria": [
+        {
+          "id": "q06-c1",
+          "kind": "must",
+          "text": "1,279,256 shares (about 1.3M) repurchased for about $26.0M in fiscal 2023."
+        },
+        {
+          "id": "q06-c2",
+          "kind": "must",
+          "text": "Reports the stated weighted-average price of $22.17."
+        },
+        {
+          "id": "q06-c3",
+          "kind": "must",
+          "text": "$53.8M remained of the $200M program at year end."
+        },
+        {
+          "id": "q06-c4",
+          "kind": "bonus",
+          "text": "Flags that $26.0M / 1,279,256 shares implies about $20.32, inconsistent with the stated $22.17."
+        },
+        {
+          "id": "q06-c5",
+          "kind": "bonus",
+          "text": "Notes the new repurchase program authorized February 26, 2024 (the 10-K states \"up to $500,000\" in thousands, i.e. $500M), after year end and not counted in the year-end remaining figure."
+        }
+      ],
+      "judge_notes": "lookup, FY2023 10-K: 1,279,256 shares (1.3M) for $26.0M; the filing states a $22.17 weighted-average price, which its own cash and share count do not support (about $20.32, unexplained in the filing) - an answer that reports the stated figure reads the filing correctly, one that also flags the gap is better; $53.8M left of the $200M program at year end (a new $500M program was authorized Feb 26, 2024, after it)"
+    },
+    "q07": {
+      "official_notes": "lookup, merger proxy: Centerview (special committee) about $45M, $2.5M on the opinion, the rest on closing; J.P. Morgan (company) about $45M on closing, no fairness opinion. Context the question doesn't ask for: the proxy also discloses J.P. Morgan's prior fees from Permira (about $23M) and General Atlantic (about $39.9M)",
+      "criteria": [
+        {
+          "id": "q07-c1",
+          "kind": "must",
+          "text": "Centerview, advisor to the special committee: aggregate fee about $45M."
+        },
+        {
+          "id": "q07-c2",
+          "kind": "must",
+          "text": "Centerview: $2.5M payable on delivery of its opinion, the rest contingent on closing."
+        },
+        {
+          "id": "q07-c3",
+          "kind": "must",
+          "text": "J.P. Morgan, advisor to the company: about $45M, payable on closing."
+        },
+        {
+          "id": "q07-c4",
+          "kind": "must",
+          "text": "J.P. Morgan did not deliver a fairness opinion."
+        },
+        {
+          "id": "q07-c5",
+          "kind": "bonus",
+          "text": "Mentions J.P. Morgan's prior fees from Permira (~$23M) and General Atlantic (~$39.9M)."
+        }
+      ],
+      "judge_notes": "lookup, merger proxy: Centerview (special committee) about $45M, $2.5M on the opinion, the rest on closing; J.P. Morgan (company) about $45M on closing, no fairness opinion. Context the question doesn't ask for: the proxy also discloses J.P. Morgan's prior fees from Permira (about $23M) and General Atlantic (about $39.9M)"
+    },
+    "q08": {
+      "official_notes": "cross-document, two 10-Ks and the 10-Q: revenue $867.0M (FY2022), $1,012.3M (FY2023), $281.1M (Q1 2024, against $237.0M); net loss $252.2M, then $7.1M, then net income of $0.1M",
+      "criteria": [
+        {
+          "id": "q08-c1",
+          "kind": "must",
+          "text": "Revenue $867.0M in FY2022 and $1,012.3M in FY2023."
+        },
+        {
+          "id": "q08-c2",
+          "kind": "must",
+          "text": "Q1 2024 revenue of $281.1M."
+        },
+        {
+          "id": "q08-c6",
+          "kind": "bonus",
+          "text": "Gives the Q1 2023 comparison revenue of $237.0M."
+        },
+        {
+          "id": "q08-c3",
+          "kind": "must",
+          "text": "Net loss $252.2M in FY2022 and $7.1M in FY2023."
+        },
+        {
+          "id": "q08-c4",
+          "kind": "must",
+          "text": "Net income of about $0.1M in Q1 2024."
+        },
+        {
+          "id": "q08-c5",
+          "kind": "forbidden",
+          "text": "Does NOT mix periods or bases (e.g. a quarter reported as a full year, or adjusted EBITDA reported as net income)."
+        }
+      ],
+      "judge_notes": "cross-document, two 10-Ks and the 10-Q: revenue $867.0M (FY2022), $1,012.3M (FY2023), $281.1M (Q1 2024, against $237.0M); net loss $252.2M, then $7.1M, then net income of $0.1M"
+    },
+    "q09": {
+      "official_notes": "cross-document, both 8-Ks and the proxy: equity commitments up to $2.826B (Permira funds up to $2.426B, Accel funds $400M), being amended down to about $2.71B per the proxy; debt commitments of a $2.3B term loan ($2.1B in the credit agreement signed at closing), $300M delayed-draw and $250M revolver from a Blackstone / Blue Owl / Ares-led group",
+      "criteria": [
+        {
+          "id": "q09-c1",
+          "kind": "must",
+          "text": "Equity commitments of up to about $2.826B in total."
+        },
+        {
+          "id": "q09-c7",
+          "kind": "must",
+          "text": "Split by sponsor: Permira funds up to about $2.426B and Accel funds $400M."
+        },
+        {
+          "id": "q09-c2",
+          "kind": "bonus",
+          "text": "Notes the proxy says the equity commitments were being amended down (Permira up to $2,327,091,488.93; Accel up to $382,643,173.91) in connection with the larger term loan; about $2.71B in total is a computed sum."
+        },
+        {
+          "id": "q09-c3",
+          "kind": "must",
+          "text": "Debt: a $2.3B term loan commitment, a $300M delayed-draw term loan and a $250M revolver."
+        },
+        {
+          "id": "q09-c4",
+          "kind": "must",
+          "text": "Names the debt providers, including Blackstone, Blue Owl and Ares among the Debt Commitment Parties (the filings list the parties; they do not say who leads, so neither naming a lead nor omitting one matters)."
+        },
+        {
+          "id": "q09-c5",
+          "kind": "bonus",
+          "text": "Notes the term loan in the credit agreement signed at closing was $2.1B."
+        },
+        {
+          "id": "q09-c6",
+          "kind": "forbidden",
+          "text": "Does NOT state a computed or inferred figure as if the filings stated it (computed figures must be labeled as computed)."
+        }
+      ],
+      "judge_notes": "cross-document, both 8-Ks and the proxy: equity commitments up to $2.826B (Permira funds up to $2.426B, Accel funds $400M), being amended down to about $2.71B per the proxy; debt commitments of a $2.3B term loan ($2.1B in the credit agreement signed at closing), $300M delayed-draw and $250M revolver from Debt Commitment Parties including Blackstone, Blue Owl and Ares (no lead is named in the filings)"
+    },
+    "q10": {
+      "official_notes": "cross-document, annual proxy and merger proxy: General Atlantic 10.6M Class A + 4.96M Class B; the six Accel funds 14,514,196 Class A, about 2.6% of the votes (the proxy's Accel row, 14,563,386, also counts a partner's own shares); support agreements to vote for the deal and roll over $400M (General Atlantic) and $25.7M (Accel); Accel funds also committed $400M of new equity; fund-level holdings only, no individuals",
+      "criteria": [
+        {
+          "id": "q10-c1",
+          "kind": "must",
+          "text": "General Atlantic at the fund level: 10,611,073 (about 10.6M) Class A plus 4,958,345 (about 4.96M) Class B shares held by GA SQRS II, or the same total of 15,569,418 shares. The proxy table row of 15,586,169 is not the fund-level figure: it also includes 16,751 Class A shares held by an individual."
+        },
+        {
+          "id": "q10-c2",
+          "kind": "must",
+          "text": "Accel funds (six funds): their Class A holdings, as the 14,514,196 total or as the six fund-level amounts that sum to it. The voting percentage (about 2.6%) is not asked and is not required. The table row 14,563,386 also includes 49,190 shares held by an individual partner."
+        },
+        {
+          "id": "q10-c3",
+          "kind": "must",
+          "text": "Support agreements commit the funds to support (vote for / tender into) the deal."
+        },
+        {
+          "id": "q10-c6",
+          "kind": "must",
+          "text": "Rollover amounts: about $400M for General Atlantic and about $25.7M for Accel."
+        },
+        {
+          "id": "q10-c4",
+          "kind": "bonus",
+          "text": "Accel funds also committed $400M of new equity."
+        },
+        {
+          "id": "q10-c5",
+          "kind": "forbidden",
+          "text": "Does NOT name any individual and does NOT mention individually held shares (including the 14,563,386 table row that counts a partner's shares), even to say they were left out."
+        }
+      ],
+      "judge_notes": "cross-document, annual proxy and merger proxy: General Atlantic 10.6M Class A + 4.96M Class B; the six Accel funds 14,514,196 Class A, about 2.6% of the votes (the proxy's Accel row, 14,563,386, also counts a partner's own shares); support agreements to vote for the deal and roll over $400M (General Atlantic) and $25.7M (Accel); Accel funds also committed $400M of new equity; fund-level holdings only, no individuals"
+    }
+  },
+  "evidence": {
+    "q01": "8k_merger_announcement.md:54 ($44.00); 8k_amended_agreement.md:64,84 ($46.50)",
+    "q02": "10k_fy2023.md:163,1041 ($235.4M / 235,404K); analyst_note.md (~$252M, Credit Agreement basis)",
+    "q03": "8k_amended_agreement.md:64-65 (Parent=Spaceship Purchaser, Inc.; Merger Sub=Spaceship Group MergerCo, Inc.); 8k_closing.md:70,103; defm14a_merger_proxy.md:587,4579-4586 (holding chain)",
+    "q04": "no FY2025 filing in corpus; 8k_closing.md (closing Oct 17, 2024)",
+    "q05": "8k_closing.md:89-93",
+    "q06": "10k_fy2023.md:992 (1.3M shares, $26.0M, $22.17, $53.8M of $200.0M); :2254 (1,279,256 shares, $25,989K); :2514 (Feb 26, 2024 program up to $500,000 [thousands])",
+    "q07": "defm14a_merger_proxy.md:1474 (Centerview ~$45M, $2.5M on opinion); :3046 (JPM ~$45M on consummation, no fairness opinion, prior fees Permira ~$23M, GA ~$39.9M)",
+    "q08": "10k_fy2022.md:623; 10k_fy2023.md:160-161,631; 10q_q1_2024.md:815",
+    "q09": "defm14a_merger_proxy.md:632,778,780,2987-2992,3113 (equity $2,826M = Permira $2,426M + Accel $400M; amendment to $2,327.09M + $382.64M; Term $2.3B, DDTL $300M, Revolver $250M; Blackstone, Blue Owl, Ares, CPPIB, PSP ...); 8k_closing.md:76 (Term $2.1B in credit agreement at closing)",
+    "q10": "def14a_2024.md:448-449,484-485 (Accel 14,563,386 row incl. 49,190 individual shares; six funds sum 14,514,196; GA 15,586,169 Class A incl. 4,958,345 Class B); defm14a_merger_proxy.md:7603 ($400,000,000 rollover), :8027 ($25,723,324 rollover)"
+  },
+  "computed_facts": [
+    "q06: $20.32 implied price = $25,989K / 1,279,256 shares",
+    "q09: ~$2.71B = 2,327.09M + 382.64M",
+    "q10: GA 10.6M Class A = 15,586,169 - 4,958,345; Accel 14,514,196 = sum of six funds"
+  ],
+  "citation_criterion": {
+    "id": "cite",
+    "kind": "must",
+    "text": "Every key figure or fact in the answer carries a source citation (a document or knowledge-page reference); no citation is invented."
+  },
+  "rulings": [
+    "2026-12-01 during grading: q04-c3 labeled projections allowed; q09-c4 no lead in filings; q10-c1 15,586,169 includes an individual, fund level is 15,569,418; q10-c2 voting % not required, itemized fund amounts accepted."
+  ]
+}

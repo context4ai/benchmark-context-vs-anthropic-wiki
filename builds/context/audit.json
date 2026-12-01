@@ -1,0 +1,6467 @@
+{
+  "tools": {
+    "Bash": 1049,
+    "ToolSearch": 1,
+    "Agent": 23
+  },
+  "violations": [
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2/",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/regions.txt",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/regions-check.txt\\",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/regions.txt",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/tmp/context-runtime/production-stages/<session>/batches/b2/tasks/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/ids.txt",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace\\",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/5708010ec6e121aa0706b591e95f38757a9b6c572082cc4bc893c86b0e44ee3b/",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/ids_a.txt",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/mat.json",
+      "reason": "outside allowed roots"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": ".",
+      "reason": "outside allowed roots"
+    }
+  ],
+  "touched": [
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/a083e931963e041407a7820212722562f61a26445cb420b6d50c01415de8f15d"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/a083e931963e041407a7820212722562f61a26445cb420b6d50c01415de8f15d"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/a083e931963e041407a7820212722562f61a26445cb420b6d50c01415de8f15d"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/\\"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/a083e931963e041407a7820212722562f61a26445cb420b6d50c01415de8f15d"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part3.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part3.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part3.md"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2/"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2/"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/dc199d7c474a33017a80e4ea158981405462b3db31ab72553d3b27b551ccfaa2"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/def14a-2024.md"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus/def14a_2024.md"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10q_q1_2024.md"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/542e9c8fb5a67640259b0edeef1f88b6d3b7b16c806cab670b947c1f7308f6c4/task.md"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/542e9c8fb5a67640259b0edeef1f88b6d3b7b16c806cab670b947c1f7308f6c4"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/542e9c8fb5a67640259b0edeef1f88b6d3b7b16c806cab670b947c1f7308f6c4"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/542e9c8fb5a67640259b0edeef1f88b6d3b7b16c806cab670b947c1f7308f6c4"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/542e9c8fb5a67640259b0edeef1f88b6d3b7b16c806cab670b947c1f7308f6c4"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931/task.md"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931/article.md"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/regions.txt"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/regions-check.txt\\"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/regions.txt"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2023.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2023.md"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529/task.md"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/tmp/context-runtime/production-stages/<session>/batches/b2/tasks/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51/"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/8k-merger-announcement.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/8e4d13382f7f290273c0dd549fbdd80dd784998f06e7bcf3d73f081855db9f51"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/defm14a-merger-proxy.md"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff/task.md"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/8k-merger-announcement.md"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/ids.txt"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b1/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/a4198c*/task.md"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/a4198c*/"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/a4198c*/sources.md"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/54bee3f8cc34b79999730c11a054c93bd117c94b4ce352f2c5be04bf5fa8990c/article.md\\"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/54bee3f8cc34b79999730c11a054c93bd117c94b4ce352f2c5be04bf5fa8990c\\"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/54bee3f8cc34b79999730c11a054c93bd117c94b4ce352f2c5be04bf5fa8990c\\"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/54bee3f8cc34b79999730c11a054c93bd117c94b4ce352f2c5be04bf5fa8990c\\"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace\\"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b4/tasks/ee120e*/task.md"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/ee120e461477885cea36cfb044de6b08b4cb0aefeeb4be4d1aed712ecd61671c\\"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/ee120e461477885cea36cfb044de6b08b4cb0aefeeb4be4d1aed712ecd61671c\\"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/ee120e461477885cea36cfb044de6b08b4cb0aefeeb4be4d1aed712ecd61671c\\"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/ee120e461477885cea36cfb044de6b08b4cb0aefeeb4be4d1aed712ecd61671c\\"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.scope1100.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.s2.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.s3.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.s4.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part1.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md\\nScope:"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.s5.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.s6.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part1.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md\\nScope:"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/.s7.tmp"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part1.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part1.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md\\nsed"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md\\nsed"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md\\nsed"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md\\nsed"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/16f039*/"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/16f03901954c4233a854ee83582bbe4ceb54f957560b98916916dd20e7e64e9a"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201\\npython3"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/16f03901954c4233a854ee83582bbe4ceb54f957560b98916916dd20e7e64e9a"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/8k-merger-announcement.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/8k_merger_announcement.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/8k-amended-agreement.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/8k_amended_agreement.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/*.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/8k-closing.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "corpus/8k_closing.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/5708010ec6e121aa0706b591e95f38757a9b6c572082cc4bc893c86b0e44ee3b/"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b2/tasks/5708010ec6e121aa0706b591e95f38757a9b6c572082cc4bc893c86b0e44ee3b/"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/5708010ec6e121aa0706b591e95f38757a9b6c572082cc4bc893c86b0e44ee3b"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/5708010ec6e121aa0706b591e95f38757a9b6c572082cc4bc893c86b0e44ee3b"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b2/5708010ec6e121aa0706b591e95f38757a9b6c572082cc4bc893c86b0e44ee3b"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2022.md"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus/10k_fy2022.md"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2022.md\\nsed"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/54e78c*/"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/54e78c*/task.md"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/54e78c*"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/54e78cae815cd3fa746135e27aa1cf653cf318768a2267e1ba96b64157780f9b"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/54e78cae815cd3fa746135e27aa1cf653cf318768a2267e1ba96b64157780f9b"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/54e78cae815cd3fa746135e27aa1cf653cf318768a2267e1ba96b64157780f9b"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/54e78cae815cd3fa746135e27aa1cf653cf318768a2267e1ba96b64157780f9b"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/54e78cae815cd3fa746135e27aa1cf653cf318768a2267e1ba96b64157780f9b"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/ids_a.txt"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b3/54e78cae815cd3fa746135e27aa1cf653cf318768a2267e1ba96b64157780f9b"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b4/tasks/6e3187*/task.md"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae/article.md\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae/article.md\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/production-stages/<session>/batches/b4/6e318733a7ec6a6cf43841f24a020aad2b3739d24daaafd46bd31868b398f3ae\\"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "<workspace>"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/workflow/read-receipts/7f5b0e3ee5a588276455762af30fc9ad442d6da4ce897faf178d6a8d3f51c9b7.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/workflow/read-receipts/fc5a69a237d1f60719e56eaed836f25bb555f5f22162a9c23cd0453c7f4170da.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/workflow/read-receipts/8ba6983b2c963e15f339aca8406d76581c2149b3e1b519a52dde6b700f1ae2fd.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/workflow/read-receipts/bee80b2061d8751e923ddfa5cfc541201a52f1d9a80e5b51f2dc856656143cf8.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/workflow/read-receipts/bee80b2061d8751e923ddfa5cfc541201a52f1d9a80e5b51f2dc856656143cf8.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/workflow/read-receipts/c8af584139c5f3608a16e5015e0807eecbd92125e65336c1273d71b0d31c1da1.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/10k_fy2022.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2022.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10k-fy2023.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/10k_fy2023.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/10q_q1_2024.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/10q-q1-2024.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/:"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/:"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/def14a_2024.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/def14a-2024.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part1.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part2.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part3.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/defm14a-part4.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "corpus/defm14a_merger_proxy.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/agent-work/notes/*.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources/file/20261201/"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/f41a5915a857e82ab8b501b2393a0f19195fcf528713ecee290bd25e6abbe529/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/6a3a1ca77fa4a03f20f6d2d0743ff03057dea24e83b9a897a0b9b7a9657b0931/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/542e9c8fb5a67640259b0edeef1f88b6d3b7b16c806cab670b947c1f7308f6c4/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b1/tasks/4b878100aa677282fdaf8f2f41c07c55422d03f1c36af51a7b90adfb56625eff/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/16f039*/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/54e78c*/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/a083e9*/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b3/tasks/a4198c*/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b4/tasks/6e3187*/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/agent-work/draft-spec.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Agent",
+      "path": "builds/context/workspace/.tmp/context-runtime/production-stages/<session>/batches/b4/tasks/ee120e*/task.md"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/prev.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "/tmp/mat.json"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/review"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "."
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.tmp/context-runtime/review"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "corpus"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "<session>.jsonl",
+      "tool": "Bash",
+      "path": "builds/context"
+    }
+  ]
+}

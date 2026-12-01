@@ -1,0 +1,38 @@
+{
+  "article drafter": {
+    "agents": 14,
+    "requests": 604,
+    "list_usd": 6.369,
+    "minutes_mean": 8.1,
+    "first_start": "2026-12-01T09:43:13.905000+00:00",
+    "last_end": "2026-12-01T10:27:26.463000+00:00",
+    "cache_read_M": 64.3,
+    "cache_write_M": 2.65,
+    "output_k": 1284.7,
+    "tool_calls": 633
+  },
+  "note-taker": {
+    "agents": 9,
+    "requests": 296,
+    "list_usd": 2.351,
+    "minutes_mean": 5.1,
+    "first_start": "2026-12-01T09:34:02.563000+00:00",
+    "last_end": "2026-12-01T09:41:32.380000+00:00",
+    "cache_read_M": 26.89,
+    "cache_write_M": 1.39,
+    "output_k": 483.2,
+    "tool_calls": 319
+  },
+  "lead/main session": {
+    "agents": 1,
+    "requests": 127,
+    "list_usd": 4.067,
+    "minutes_mean": 67.5,
+    "first_start": "2026-12-01T09:23:26.723000+00:00",
+    "last_end": "2026-12-01T10:30:55.269000+00:00",
+    "cache_read_M": 22.53,
+    "cache_write_M": 0.29,
+    "output_k": 66.5,
+    "tool_calls": 121
+  }
+}

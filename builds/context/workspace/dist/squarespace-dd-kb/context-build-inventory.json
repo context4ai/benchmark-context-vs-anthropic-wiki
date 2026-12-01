@@ -1,0 +1,417 @@
+{
+  "schema_version": "context.package-build-inventory.v1",
+  "package": {
+    "name": "squarespace-dd-kb",
+    "kind": "kb",
+    "out_dir": "dist/squarespace-dd-kb",
+    "distribution": {
+      "layout": "flat",
+      "knowledge_namespace": null,
+      "roots": {
+        "wikis": "wikis",
+        "guides": "guides",
+        "rules": "rules",
+        "feats": "feats"
+      }
+    },
+    "select": null,
+    "navigation": {
+      "foldDirectoryIndexes": true,
+      "maxInlineEntries": 50
+    }
+  },
+  "approved_knowledge": {
+    "count": 14,
+    "files": [
+      {
+        "path": "wikis/business/deal-background-and-price-timeline.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/deal-background-and-price-timeline.md",
+        "dist_path": "wikis/business/deal-background-and-price-timeline.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/deal-background-and-price-timeline.md",
+        "title": "Permira take-private of Squarespace: background and price timeline",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/deal-fairness-opinion-and-valuation.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/deal-fairness-opinion-and-valuation.md",
+        "dist_path": "wikis/business/deal-fairness-opinion-and-valuation.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/deal-fairness-opinion-and-valuation.md",
+        "title": "Squarespace take-private: Centerview fairness opinion, valuation ranges and management projections",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/deal-financing-and-closing.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/deal-financing-and-closing.md",
+        "dist_path": "wikis/business/deal-financing-and-closing.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/deal-financing-and-closing.md",
+        "title": "Squarespace take-private: financing, commitments and closing",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/deal-original-merger-agreement-terms.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/deal-original-merger-agreement-terms.md",
+        "dist_path": "wikis/business/deal-original-merger-agreement-terms.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/deal-original-merger-agreement-terms.md",
+        "title": "Original Squarespace Merger Agreement Terms (May 13, 2024)",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/deal-september-2024-amendment.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/deal-september-2024-amendment.md",
+        "dist_path": "wikis/business/deal-september-2024-amendment.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/deal-september-2024-amendment.md",
+        "title": "Squarespace take-private: the September 9, 2024 amendment, section by section",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/8k-merger-announcement",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/deal-support-and-rollover-agreements.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/deal-support-and-rollover-agreements.md",
+        "dist_path": "wikis/business/deal-support-and-rollover-agreements.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/deal-support-and-rollover-agreements.md",
+        "title": "Squarespace Take-Private: Support, Tender-and-Support and Rollover Agreements",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/8k-merger-announcement",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/financials-ebitda-and-metric-definitions.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/financials-ebitda-and-metric-definitions.md",
+        "dist_path": "wikis/business/financials-ebitda-and-metric-definitions.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/financials-ebitda-and-metric-definitions.md",
+        "title": "Squarespace EBITDA, Free Cash Flow and Operating Metric Definitions (Bases Kept Apart)",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/10k-fy2023",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/financials-reported-financials.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/financials-reported-financials.md",
+        "dist_path": "wikis/business/financials-reported-financials.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/financials-reported-financials.md",
+        "title": "Squarespace reported financials for FY2022, FY2023 and Q1 2024",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/10k-fy2022",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/governance-dual-class-ownership-and-compensation.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/governance-dual-class-ownership-and-compensation.md",
+        "dist_path": "wikis/business/governance-dual-class-ownership-and-compensation.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/governance-dual-class-ownership-and-compensation.md",
+        "title": "Squarespace dual-class control, insider positions, pay and change-in-control terms",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/def14a-2024",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/parties-advisors-lenders-and-counterparties.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/parties-advisors-lenders-and-counterparties.md",
+        "dist_path": "wikis/business/parties-advisors-lenders-and-counterparties.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/parties-advisors-lenders-and-counterparties.md",
+        "title": "Advisors, Lenders and Counterparties in the Squarespace Take-Private",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/parties-entity-register.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/parties-entity-register.md",
+        "dist_path": "wikis/business/parties-entity-register.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/parties-entity-register.md",
+        "title": "Squarespace take-private - parties, names and entity relationships",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/parties-rollover-holders-and-insiders.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/parties-rollover-holders-and-insiders.md",
+        "dist_path": "wikis/business/parties-rollover-holders-and-insiders.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/parties-rollover-holders-and-insiders.md",
+        "title": "Rollover Holders and Insiders in the Squarespace Take-Private (Casalena, General Atlantic, Accel)",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/defm14a-merger-proxy",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "wikis/business/sources-document-register.md",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "approved_path": "business/sources-document-register.md",
+        "dist_path": "wikis/business/sources-document-register.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "business/sources-document-register.md",
+        "title": "Squarespace take-private: document register and provenance guide",
+        "type": "Wiki",
+        "group": "business",
+        "source": "file:20261201/10k-fy2022",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      },
+      {
+        "path": "guides/faq/conflicts-red-flags-and-open-questions.md",
+        "collection": "faq",
+        "internal_collection": "faq",
+        "okf_root": "guides",
+        "okf_root_path": "guides",
+        "approved_path": "faq/conflicts-red-flags-and-open-questions.md",
+        "dist_path": "guides/faq/conflicts-red-flags-and-open-questions.md",
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ],
+        "path_within_collection": "faq/conflicts-red-flags-and-open-questions.md",
+        "title": "Conflicts, Red Flags and Open Questions in the Permira Take-Private of Squarespace",
+        "type": "Guide",
+        "group": "faq",
+        "source": "file:20261201/10k-fy2023",
+        "production_metadata": {
+          "visibility": "public"
+        }
+      }
+    ],
+    "groups": [
+      {
+        "name": "faq",
+        "collection": "faq",
+        "internal_collection": "faq",
+        "okf_root": "guides",
+        "okf_root_path": "guides",
+        "count": 1,
+        "has_index": false,
+        "index_path": null,
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "name": "business",
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "okf_root_path": "wikis",
+        "count": 13,
+        "has_index": false,
+        "index_path": null,
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ]
+      }
+    ],
+    "collections": [
+      {
+        "collection": "business",
+        "internal_collection": "business",
+        "okf_root": "wikis",
+        "count": 13,
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "collection": "faq",
+        "internal_collection": "faq",
+        "okf_root": "guides",
+        "count": 1,
+        "selected_by": [
+          {
+            "kind": "default",
+            "value": "all"
+          }
+        ]
+      }
+    ]
+  },
+  "structure": {
+    "path": "knowledge/structure.yaml",
+    "scope": "selected-package",
+    "present": true,
+    "sha256": "240bce4004dae524b83bf0daaab51d716dff4278cea9a167dd098f1439aff8ef",
+    "articles": 14
+  }
+}

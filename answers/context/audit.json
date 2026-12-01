@@ -1,0 +1,2205 @@
+{
+  "tools": {
+    "Bash": 356
+  },
+  "violations": [
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": ".",
+      "reason": "outside allowed roots"
+    }
+  ],
+  "touched": [
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q07.txt"
+    },
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-053.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q07.md"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q03.txt"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/sources"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q03.md"
+    },
+    {
+      "file": "agent-005.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q08.txt"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-016.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q08.md"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q10.txt"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-039.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q10.md"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q06.txt"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/dist"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-011.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q06.md"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q07.txt"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-033.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q07.md"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q02.txt"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-003.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q02.md"
+    },
+    {
+      "file": "agent-042.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q01.txt"
+    },
+    {
+      "file": "agent-042.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-042.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-042.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-042.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-042.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q01.md"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q01.txt"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q01.md"
+    },
+    {
+      "file": "agent-021.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q10.txt"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2\\ncat"
+    },
+    {
+      "file": "agent-040.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q10.md"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q05.txt"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-009.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q05.md"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q09.txt"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q09.md"
+    },
+    {
+      "file": "agent-037.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q04.txt"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-047.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q04.md"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q10.txt"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q10.md"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-019.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-034.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q07.txt"
+    },
+    {
+      "file": "agent-034.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-034.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-034.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-034.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-034.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q07.md"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q02.txt"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q02.md"
+    },
+    {
+      "file": "agent-044.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-038.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q09.txt"
+    },
+    {
+      "file": "agent-038.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-038.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-038.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-038.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q09.md"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q03.txt"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-045.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q03.md"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q04.txt"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q04.md"
+    },
+    {
+      "file": "agent-048.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q07.txt"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-054.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q09.txt"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q09.md"
+    },
+    {
+      "file": "agent-018.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1\\ncat"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q10.txt"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q10.md"
+    },
+    {
+      "file": "agent-059.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q02.txt"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q02.md"
+    },
+    {
+      "file": "agent-043.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q06.txt"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q06.md"
+    },
+    {
+      "file": "agent-052.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q04.txt"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2\\ncat"
+    },
+    {
+      "file": "agent-028.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q04.md"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q08.txt"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-055.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q08.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q02.txt"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q02.md"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-004.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1\\ncat"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q03.txt"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2\\ncat"
+    },
+    {
+      "file": "agent-026.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q03.md"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q01.txt"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/dist"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-041.jsonl",
+      "tool": "Bash",
+      "path": "answers/context"
+    },
+    {
+      "file": "agent-058.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q09.txt"
+    },
+    {
+      "file": "agent-058.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-058.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-058.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-058.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-058.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q08.txt"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q08.md"
+    },
+    {
+      "file": "agent-015.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q06.txt"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q06.md"
+    },
+    {
+      "file": "agent-031.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q09.txt"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q09.md"
+    },
+    {
+      "file": "agent-017.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q04.txt"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q04.md"
+    },
+    {
+      "file": "agent-007.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q01.txt"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-022.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q01.md"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q05.txt"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q05.md"
+    },
+    {
+      "file": "agent-029.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q05.txt"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q05.md"
+    },
+    {
+      "file": "agent-050.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q10.txt"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-060.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q10.md"
+    },
+    {
+      "file": "agent-032.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q06.txt"
+    },
+    {
+      "file": "agent-032.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-032.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-032.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-032.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-032.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q06.md"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q01.txt"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-001.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q01.md"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q08.txt"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2\\ncat"
+    },
+    {
+      "file": "agent-036.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q08.md"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q09.txt"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-057.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q09.md"
+    },
+    {
+      "file": "agent-025.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q03.txt"
+    },
+    {
+      "file": "agent-025.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-025.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-025.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-025.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-025.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q03.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q03.txt"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q03.md"
+    },
+    {
+      "file": "agent-006.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q07.txt"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-014.jsonl",
+      "tool": "Bash",
+      "path": "."
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q03.txt"
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q03.md"
+    },
+    {
+      "file": "agent-046.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3\\ncat"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q05.txt"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q05.md"
+    },
+    {
+      "file": "agent-030.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q10.txt"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q10.md"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-020.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1\\ncat"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q08.txt"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q08.md"
+    },
+    {
+      "file": "agent-035.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q05.txt"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-049.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q05.md"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-3/q06.txt"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3"
+    },
+    {
+      "file": "agent-051.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-3/q06.md"
+    },
+    {
+      "file": "agent-024.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-2/q02.txt"
+    },
+    {
+      "file": "agent-024.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-024.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-024.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-024.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2"
+    },
+    {
+      "file": "agent-024.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-2/q02.md"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q04.txt"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-008.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q04.md"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q05.txt"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1\\ncat"
+    },
+    {
+      "file": "agent-010.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q05.md"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-1/q07.txt"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1"
+    },
+    {
+      "file": "agent-013.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-1/q07.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q01.txt"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-002.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q01.md"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-1/q06.txt"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1"
+    },
+    {
+      "file": "agent-012.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-1/q06.md"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q02.txt"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q02.md"
+    },
+    {
+      "file": "agent-023.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    },
+    {
+      "file": "agent-056.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/sonnet/run-3/q08.txt"
+    },
+    {
+      "file": "agent-056.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-056.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge"
+    },
+    {
+      "file": "agent-056.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/knowledge/business"
+    },
+    {
+      "file": "agent-056.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3"
+    },
+    {
+      "file": "agent-056.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/sonnet/run-3/q08.md"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/prompts/haiku/run-2/q04.txt"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/dist/"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace/.claude/commands/context-inspect-search.md"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "builds/context/workspace"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2/q04.md"
+    },
+    {
+      "file": "agent-027.jsonl",
+      "tool": "Bash",
+      "path": "answers/context/haiku/run-2"
+    }
+  ]
+}

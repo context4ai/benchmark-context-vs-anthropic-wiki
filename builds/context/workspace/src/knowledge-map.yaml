@@ -1,0 +1,103 @@
+protocol: context.knowledge-map/v1
+entries:
+  - key: deal
+    parent: null
+    title: Deal terms and timeline
+    order: 2
+  - key: deal-1
+    parent: deal
+    title: Background and price timeline
+    order: 1
+    target:
+      artifact_ref: <session>
+  - key: deal-2
+    parent: deal
+    title: Original merger agreement terms
+    order: 2
+    target:
+      artifact_ref: <session>
+  - key: deal-3
+    parent: deal
+    title: September 2024 amendment
+    order: 3
+    target:
+      artifact_ref: <session>
+  - key: deal-4
+    parent: deal
+    title: Support, tender-and-support and rollover agreements
+    order: 4
+    target:
+      artifact_ref: <session>
+  - key: deal-5
+    parent: deal
+    title: Financing and closing
+    order: 5
+    target:
+      artifact_ref: <session>
+  - key: deal-6
+    parent: deal
+    title: Fairness opinion and valuation
+    order: 6
+    target:
+      artifact_ref: <session>
+  - key: financials
+    parent: null
+    title: Financials and governance
+    order: 3
+  - key: financials-1
+    parent: financials
+    title: Reported financials
+    order: 1
+    target:
+      artifact_ref: <session>
+  - key: financials-2
+    parent: financials
+    title: EBITDA and metric definitions
+    order: 2
+    target:
+      artifact_ref: <session>
+  - key: financials-3
+    parent: financials
+    title: Dual-class control, ownership and pay
+    order: 3
+    target:
+      artifact_ref: <session>
+  - key: parties
+    parent: null
+    title: Parties and entities
+    order: 1
+  - key: parties-1
+    parent: parties
+    title: Entity register and all names
+    order: 1
+    target:
+      artifact_ref: <session>
+  - key: parties-2
+    parent: parties
+    title: Rollover holders and insiders
+    order: 2
+    target:
+      artifact_ref: <session>
+  - key: parties-3
+    parent: parties
+    title: Advisors, lenders and counterparties
+    order: 3
+    target:
+      artifact_ref: <session>
+  - key: risks
+    parent: null
+    title: Red flags and provenance
+    order: 4
+  - key: risks-1
+    parent: risks
+    title: Conflicts, red flags and open questions
+    order: 1
+    target:
+      artifact_ref: <session>
+  - key: risks-2
+    parent: risks
+    title: Document register
+    order: 2
+    target:
+      artifact_ref: <session>
+revision: sha256:0ba2a3b18991f525befcde595e72e70d89ec19f1c4cd956fe062d7a90039a41b

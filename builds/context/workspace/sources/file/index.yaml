@@ -1,0 +1,23 @@
+sources:
+  - name: "20261201"
+    modules:
+      - name: 10k-fy2022
+        local: ../raw/10k_fy2022.md
+      - name: 10k-fy2023
+        local: ../raw/10k_fy2023.md
+      - name: 10q-q1-2024
+        local: ../raw/10q_q1_2024.md
+      - name: 8k-amended-agreement
+        local: ../raw/8k_amended_agreement.md
+      - name: 8k-closing
+        local: ../raw/8k_closing.md
+      - name: 8k-merger-announcement
+        local: ../raw/8k_merger_announcement.md
+      - name: analyst-note
+        local: ../raw/analyst_note.md
+      - name: data-provider-extract
+        local: ../raw/data_provider_extract.md
+      - name: def14a-2024
+        local: ../raw/def14a_2024.md
+      - name: defm14a-merger-proxy
+        local: ../raw/defm14a_merger_proxy.md

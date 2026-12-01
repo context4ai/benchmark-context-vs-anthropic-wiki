@@ -1,0 +1,156 @@
+{
+ "package": "dist/squarespace-dd-kb",
+ "package_name": "squarespace-dd-kb",
+ "file_count": 26,
+ "total_bytes": 450368,
+ "approved_pages_under_knowledge": 14,
+ "approved_page_paths": [
+  "knowledge/business/deal-background-and-price-timeline.md",
+  "knowledge/business/deal-fairness-opinion-and-valuation.md",
+  "knowledge/business/deal-financing-and-closing.md",
+  "knowledge/business/deal-original-merger-agreement-terms.md",
+  "knowledge/business/deal-september-2024-amendment.md",
+  "knowledge/business/deal-support-and-rollover-agreements.md",
+  "knowledge/business/financials-ebitda-and-metric-definitions.md",
+  "knowledge/business/financials-reported-financials.md",
+  "knowledge/business/governance-dual-class-ownership-and-compensation.md",
+  "knowledge/business/parties-advisors-lenders-and-counterparties.md",
+  "knowledge/business/parties-entity-register.md",
+  "knowledge/business/parties-rollover-holders-and-insiders.md",
+  "knowledge/business/sources-document-register.md",
+  "knowledge/faq/conflicts-red-flags-and-open-questions.md"
+ ],
+ "workspace_version": "0.1.1",
+ "files": [
+  {
+   "path": "dist/squarespace-dd-kb/AGENTS.md",
+   "bytes": 1412,
+   "sha256": "b0a85d867cc83d6313b8698e65528f91dbe64aa0f57d3651755d74f07a0b3ca2"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/CHANGELOG.md",
+   "bytes": 1220,
+   "sha256": "9e9ce4868b9c47ff697613157d78e542864cf4491a7a3c2576c97b398dc13f3e"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/context-build-inventory.json",
+   "bytes": 14122,
+   "sha256": "967c2745e07ddc16f677b5603f319498d75b5d9893597a0f9fa288f02996b9d7"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/context-knowledge-map.json",
+   "bytes": 3488,
+   "sha256": "152315d6d5adb93bc6c110a19021d4a643c2f86d7332489a903a115b94856c6f"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/context-version.json",
+   "bytes": 20,
+   "sha256": "c8e9853cbba111f817ff02dd05c7db77aac5671e5dcaede62ccecb97b4d2f19d"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/guides/faq/conflicts-red-flags-and-open-questions.md",
+   "bytes": 33778,
+   "sha256": "eb0e98d604cb53342b2e503526cc2be1755299d1f48a8eb50eadc6c23cd4ada0"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/guides/index.md",
+   "bytes": 765,
+   "sha256": "fb22ae3af7c4ec10988d141d422fb75f5e71692da926935f5b913f28794ed64b"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/index.md",
+   "bytes": 1455,
+   "sha256": "e912c581c74e9b7776b1d739d8d4ebcda372327f265ab002b5e79bad21fbd13b"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/others/context/context-build-inventory.json",
+   "bytes": 14122,
+   "sha256": "967c2745e07ddc16f677b5603f319498d75b5d9893597a0f9fa288f02996b9d7"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/others/context/search-guide.md",
+   "bytes": 626,
+   "sha256": "d8f20088b9f6217cb2dd313ffec555e91a2e24ccbe6d86a7acf2eaaf8f299b3d"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/skills/context-knowledge-query/SKILL.md",
+   "bytes": 13183,
+   "sha256": "d19df6629db18f951189687d44d143962055ffee574c9ead35041b5e43b6784d"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/skills/context-knowledge-query/scripts/search.mjs",
+   "bytes": 13798,
+   "sha256": "e396b151737eb0b467c48cc37f0573098743d37eafe8b0f99b3a57af7e8d34dc"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/deal-background-and-price-timeline.md",
+   "bytes": 29039,
+   "sha256": "12feed235253ab83f4467d1937bf211fcfd6202caa171e71553e703b1a2d165d"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/deal-fairness-opinion-and-valuation.md",
+   "bytes": 26486,
+   "sha256": "194cacd76394f5fc6d99b7eaf95d1770cbb4e2515276febedca657443647bc55"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/deal-financing-and-closing.md",
+   "bytes": 25843,
+   "sha256": "ea60c2484ab07a676dfdc7eea9640bf21561d440f7923f98665ba247cfdb71c0"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/deal-original-merger-agreement-terms.md",
+   "bytes": 34187,
+   "sha256": "5bbe85916c0f240c6dd88764c76800761bb9612515fae74b17c8a60c34c0d7d3"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/deal-september-2024-amendment.md",
+   "bytes": 26230,
+   "sha256": "5ed335223365af4d296ea70d640818ef811a19dc44daa54bd8095f2fd664c563"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/deal-support-and-rollover-agreements.md",
+   "bytes": 28131,
+   "sha256": "06ced1a7a44711a5f7cbfc2a844343e02e25620308703de5aee5376f1ee66279"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/financials-ebitda-and-metric-definitions.md",
+   "bytes": 20197,
+   "sha256": "a994276ea2998a20383432a9451fb5913c76f6a1184b908b73c10cc8d017e0a7"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/financials-reported-financials.md",
+   "bytes": 23438,
+   "sha256": "98a6bf320319a9cf68096845d3a6382dadb3058516860e69c9b2239886082f3c"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/governance-dual-class-ownership-and-compensation.md",
+   "bytes": 35932,
+   "sha256": "36c2233863c7ea4a4d5fc2c04a46e1809bcf19401860f665a0ecd0ca96fa39f0"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/parties-advisors-lenders-and-counterparties.md",
+   "bytes": 24439,
+   "sha256": "80c0425961ee232eda3bb9c720947a107dfc17bdbd1c663bf84fd0fd47586998"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/parties-entity-register.md",
+   "bytes": 25724,
+   "sha256": "98b056cfbe61f81f0a4d6f4632bbc044fea3c9e54cf7f22b2c388a252cbf3029"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/parties-rollover-holders-and-insiders.md",
+   "bytes": 24881,
+   "sha256": "523eb7d916c44f631446822f0bc508340f64a4595b4c496e9646992bb73f3559"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/business/sources-document-register.md",
+   "bytes": 20414,
+   "sha256": "75d6329b87bf0f60443e202a45019ee91fc779859e6b7db3b6dff5b1c2b2eb6e"
+  },
+  {
+   "path": "dist/squarespace-dd-kb/wikis/index.md",
+   "bytes": 7438,
+   "sha256": "18a719eefc6912f30902d7241f229fa439533cb83b232b585a91729d2572f22a"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+locale: zh-CN
+entries:
+  deal:
+    title: 交易条款与时间线
+    source_digest: 44ead2cf513bdfcbc28612da1db7aa6e44dac6a31b729dcea1cf0aa1857d7198
+  deal-1:
+    title: 背景与报价时间线
+    source_digest: 3169012675d92f246e63c4af7dc15c96e5172efa59954e83da0496f9306c28d8
+  deal-2:
+    title: 原始合并协议条款
+    source_digest: d84cbcf25fa0dc2beaf72e300aac2447a287f1df9b3c12eabc024bbbfe1cbaaf
+  deal-3:
+    title: 2024 年 9 月修订
+    source_digest: 951d24046affd688d36cc5374fd1d7c4eeafd4fb97b4ec5afdfdd514efcfb7dd
+  deal-4:
+    title: 支持协议、要约与支持协议及股权转投协议
+    source_digest: 8783ff951e6e34701a99625e016d8319f26dffc329cec242452362e80af8d1bc
+  deal-5:
+    title: 融资与交割
+    source_digest: 70418fea0722003704bc96a3ccaa04bad1b927fb6a48cd87b08cfad3ef47e427
+  deal-6:
+    title: 公允性意见与估值
+    source_digest: 1843e7e86edd70d2236015ab2c843b263051b9e151707564e19bde9a47e4dbcd
+  financials:
+    title: 财务与公司治理
+    source_digest: 114281a645aba1047ccbf7f32fd057ff7f8af5c1c05cccf847d1f6680ab0d2f6
+  financials-1:
+    title: 已披露财务数据
+    source_digest: 76814413fea75dccc5859278156fdca03b2261f7c903da9bdd1cad5fd32f38ad
+  financials-2:
+    title: EBITDA 与指标定义
+    source_digest: 6d442bf2e36e510c01faadcd7152eae192327f424e10dd60160356aef1ac81a6
+  financials-3:
+    title: 双层股权控制、持股与薪酬
+    source_digest: 6117b1ded4645bc9f08fe84b615051b15866d807f72ca36cc73b9847e2ccaf7d
+  parties:
+    title: 当事方与主体
+    source_digest: 2f7a0f7b88607faa66fa51705eb89aacb9457bda56c402155c8cfa3457b8d1ba
+  parties-1:
+    title: 主体登记表与全部名称
+    source_digest: 035b95e5e159d4270197987c4967c6997bd106e268327dee66c80b986158792e
+  parties-2:
+    title: 转投股东与内部人
+    source_digest: 60f35f2767cef64ce428f632d4b6125760677eefc888ded7d5552a7e465b0798
+  parties-3:
+    title: 顾问、贷款方与交易对手
+    source_digest: ec6b1be9f357c3054ea1595fbb1ff9da7ce41d0ebeacd0a48873c4d5c22122c6
+  risks:
+    title: 风险点与出处
+    source_digest: dbbdd044a45e878f8c9792398492cc58e3b1ab7e121f91ac479b3b08bd234d5d
+  risks-1:
+    title: 冲突、风险点与待解问题
+    source_digest: 5656b727ceff2e20ac8d5f9c9ea325381212185241583b0e705c837bb6c7f437
+  risks-2:
+    title: 文件登记表
+    source_digest: 734faa634470137980ff644f7d31418cb43e1ed380fa457bc73d7ef05e16057a

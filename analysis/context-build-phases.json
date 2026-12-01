@@ -1,0 +1,67 @@
+{
+  "source": "Context build main session: timestamps of Context CLI commands and subagent launches (build window starts 2026-12-01T09:28:40Z)",
+  "phases": [
+    {
+      "phase": "Workspace check, source registration and capture",
+      "start_min": 0.0,
+      "end_min": 4.8,
+      "minutes": 4.8,
+      "what": "Register the 10 documents as file sources, capture frozen snapshots with content hashes (traceability), confirm the source boundary and read-authority gates"
+    },
+    {
+      "phase": "Reading notes (9 Haiku note-takers in parallel)",
+      "start_min": 5.4,
+      "end_min": 13.2,
+      "minutes": 7.8,
+      "what": "One pass over the corpus into structured fact notes with provenance"
+    },
+    {
+      "phase": "Requirements and plan",
+      "start_min": 13.2,
+      "end_min": 14.6,
+      "minutes": 1.4,
+      "what": "Indexer requirements, 14-article plan in 4 batches, plan gate (delegated) and work-start report"
+    },
+    {
+      "phase": "Drafting batch 1 (4 articles)",
+      "start_min": 14.6,
+      "end_min": 27.1,
+      "minutes": 12.5,
+      "what": "Haiku drafters; Sonnet previews each candidate, the CLI validates every citation locator against the frozen sources, then submits; plan amended where drafts cited sources outside the plan"
+    },
+    {
+      "phase": "Drafting batch 2 (4 articles)",
+      "start_min": 27.3,
+      "end_min": 36.5,
+      "minutes": 9.1,
+      "what": "Same draft, validate, submit cycle"
+    },
+    {
+      "phase": "Drafting batch 3 (4 articles)",
+      "start_min": 36.6,
+      "end_min": 46.4,
+      "minutes": 9.8,
+      "what": "Same draft, validate, submit cycle"
+    },
+    {
+      "phase": "Drafting batch 4 (2 articles)",
+      "start_min": 46.5,
+      "end_min": 58.9,
+      "minutes": 12.4,
+      "what": "Same draft, validate, submit cycle"
+    },
+    {
+      "phase": "Review, close, map, version, package, verify",
+      "start_min": 59.0,
+      "end_min": 62.2,
+      "minutes": 3.2,
+      "what": "HTML review report and approval (delegated), close into approved knowledge, knowledge map for navigation, SemVer version and changelog (0.1.0, 0.1.1), KB package with query skill and build inventory, final verify"
+    }
+  ],
+  "summary": {
+    "governance_setup_min": 4.8,
+    "governance_close_min": 3.2,
+    "drafting_min": 43.8,
+    "notes_min": 7.8
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "protocol": "context.knowledge-map-output/v1",
+  "knowledge_map_revision": "sha256:0ba2a3b18991f525befcde595e72e70d89ec19f1c4cd956fe062d7a90039a41b",
+  "entries": [
+    {
+      "key": "parties",
+      "title": "Parties and entities",
+      "children": [
+        {
+          "key": "parties-1",
+          "title": "Entity register and all names",
+          "href": "./wikis/business/parties-entity-register.md",
+          "children": []
+        },
+        {
+          "key": "parties-2",
+          "title": "Rollover holders and insiders",
+          "href": "./wikis/business/parties-rollover-holders-and-insiders.md",
+          "children": []
+        },
+        {
+          "key": "parties-3",
+          "title": "Advisors, lenders and counterparties",
+          "href": "./wikis/business/parties-advisors-lenders-and-counterparties.md",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "deal",
+      "title": "Deal terms and timeline",
+      "children": [
+        {
+          "key": "deal-1",
+          "title": "Background and price timeline",
+          "href": "./wikis/business/deal-background-and-price-timeline.md",
+          "children": []
+        },
+        {
+          "key": "deal-2",
+          "title": "Original merger agreement terms",
+          "href": "./wikis/business/deal-original-merger-agreement-terms.md",
+          "children": []
+        },
+        {
+          "key": "deal-3",
+          "title": "September 2024 amendment",
+          "href": "./wikis/business/deal-september-2024-amendment.md",
+          "children": []
+        },
+        {
+          "key": "deal-4",
+          "title": "Support, tender-and-support and rollover agreements",
+          "href": "./wikis/business/deal-support-and-rollover-agreements.md",
+          "children": []
+        },
+        {
+          "key": "deal-5",
+          "title": "Financing and closing",
+          "href": "./wikis/business/deal-financing-and-closing.md",
+          "children": []
+        },
+        {
+          "key": "deal-6",
+          "title": "Fairness opinion and valuation",
+          "href": "./wikis/business/deal-fairness-opinion-and-valuation.md",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "financials",
+      "title": "Financials and governance",
+      "children": [
+        {
+          "key": "financials-1",
+          "title": "Reported financials",
+          "href": "./wikis/business/financials-reported-financials.md",
+          "children": []
+        },
+        {
+          "key": "financials-2",
+          "title": "EBITDA and metric definitions",
+          "href": "./wikis/business/financials-ebitda-and-metric-definitions.md",
+          "children": []
+        },
+        {
+          "key": "financials-3",
+          "title": "Dual-class control, ownership and pay",
+          "href": "./wikis/business/governance-dual-class-ownership-and-compensation.md",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Red flags and provenance",
+      "children": [
+        {
+          "key": "risks-1",
+          "title": "Conflicts, red flags and open questions",
+          "href": "./guides/faq/conflicts-red-flags-and-open-questions.md",
+          "children": []
+        },
+        {
+          "key": "risks-2",
+          "title": "Document register",
+          "href": "./wikis/business/sources-document-register.md",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "hidden": []
+}

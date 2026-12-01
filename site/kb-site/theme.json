@@ -1,0 +1,20 @@
+{
+  "light": {
+    "brand": "#0b1f3a",
+    "accent": "#0b7a5e",
+    "background": "#fbfaf7",
+    "surface": "#f3f1ea",
+    "text": "#14213d",
+    "mutedText": "#5b6475",
+    "border": "#e2dfd4"
+  },
+  "dark": {
+    "brand": "#9dbbe6",
+    "accent": "#3cc79f",
+    "background": "#0d1522",
+    "surface": "#131d2d",
+    "text": "#e4e9f2",
+    "mutedText": "#9aa8bc",
+    "border": "#263349"
+  }
+}

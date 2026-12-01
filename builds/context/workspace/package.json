@@ -1,0 +1,22 @@
+{
+  "name": "awk-context-kb",
+  "private": true,
+  "type": "module",
+  "context": {
+    "project": true,
+    "entry": "src/index.ts",
+    "convertVisuals": true,
+    "language": "en"
+  },
+  "scripts": {
+    "check": "context status"
+  },
+  "dependencies": {
+    "@c4a/context": "0.7.109"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@c4a/context-cli": "0.7.109"
+  },
+  "version": "0.1.1"
+}

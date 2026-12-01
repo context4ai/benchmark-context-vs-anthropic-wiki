@@ -1,0 +1,26 @@
+requirements:
+  - id: dd-readers
+    purpose: >-
+      Give a due-diligence team evaluating the Permira take-private of Squarespace, Inc. (SQSP),
+      and the agents that later answer their questions from the knowledge base alone, resolved
+      parties with all names, deal terms with their evolution and superseded values, quoted
+      operative language, financial figures with period/unit/basis, affiliate and advisor profiles,
+      conflicts and red flags, and provenance for every fact.
+    reader_goals:
+      - Resolve every party to one entity with all names it appears under and how entities relate
+      - Track deal terms over time, keeping superseded values with dates and sources
+      - Quote operative language where wording matters
+      - Keep financial figures with period, unit and basis, never merging bases
+      - Surface conflicts, red flags and open questions with document-level provenance
+    target_scope:
+      targets:
+        - source_ref: file:20261201/10k-fy2022
+        - source_ref: file:20261201/10k-fy2023
+        - source_ref: file:20261201/10q-q1-2024
+        - source_ref: file:20261201/8k-amended-agreement
+        - source_ref: file:20261201/8k-closing
+        - source_ref: file:20261201/8k-merger-announcement
+        - source_ref: file:20261201/analyst-note
+        - source_ref: file:20261201/data-provider-extract
+        - source_ref: file:20261201/def14a-2024
+        - source_ref: file:20261201/defm14a-merger-proxy
