@@ -62,6 +62,9 @@ const ticker = {
       </template>
       <span class="caption" aria-hidden="true"><span v-for="(text, tag) in caption" :key="tag" :data-context-locales="tag" :lang="tag">{{ text }}</span></span>
     </div>
+    <ol class="deal-legend" aria-hidden="true">
+      <li v-for="(e, i) in events" :key="i"><span v-for="(text, tag) in e.text" :key="tag" :data-context-locales="tag" :lang="tag">{{ text }}</span></li>
+    </ol>
     <div v-for="(h, tag) in hero" :key="tag" class="deal-hero__body" :data-context-locales="tag" :lang="tag">
       <h1 class="name">{{ h.title }}</h1>
       <p class="text">{{ h.slogan }}</p>
@@ -150,10 +153,21 @@ const ticker = {
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 /* below 1200px the copy narrows to the left half; below 1000px the chart sits faintly behind it without tags */
 @media (max-width: 1199px) { .deal-hero__body { max-width: calc(50% - 40px); } .deal-hero__chart { left: 50%; } }
+/* below 1000px the copy comes first and the chart follows at full width; below 600px the date chips move into a legend under the chart */
+.deal-legend { display: none; }
 @media (max-width: 999px) {
+  .deal-hero { display: flex; flex-direction: column; padding-bottom: 76px; }
   .deal-hero__body { max-width: 760px; }
-  .deal-hero__chart { left: 30%; opacity: 0.35; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); }
-  .tag, .caption, .level-label { display: none; }
+  .deal-hero__chart { order: 1; position: relative; top: auto; bottom: auto; left: auto; right: auto; width: 100%; height: clamp(220px, 42vw, 340px); margin: 36px 0 30px; }
+  .deal-legend { order: 2; }
 }
-@media (max-width: 640px) { .deal-hero { padding: 40px 16px 84px; } .deal-hero__chart { left: 0; right: 16px; } }
+@media (max-width: 599px) {
+  .deal-hero { padding: 40px 16px 84px; }
+  .deal-hero__chart { height: 210px; margin: 28px 0 28px; }
+  .tag { display: none; }
+  .level-label { right: auto; left: 0; }
+  .deal-legend { display: grid; gap: 6px; margin: 2px 0 8px; padding: 0; list-style: none; font-size: 12.5px; line-height: 1.4; color: var(--context-text); }
+  .deal-legend li { display: flex; align-items: baseline; gap: 8px; }
+  .deal-legend li::before { content: ''; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--deal-gold); transform: translateY(-1px); }
+}
 </style>

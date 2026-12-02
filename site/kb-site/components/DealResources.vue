@@ -1,13 +1,14 @@
 <script setup>
 // Homepage resources in every site language: the configured cards plus a card back to the benchmark site, whose
-// address is the site base without its last segment (the knowledge site is served at <benchmark>/kb/).
+// address is the site base without its last segment (the knowledge site is served at <benchmark>/kb/). That card
+// is outside the knowledge site, so it carries target="_self": the VitePress router then leaves it to the browser.
 import { computed } from 'vue'
 import { useData, withBase } from 'vitepress'
 import home from '../home.json'
 const { site } = useData()
 const zh = tag => tag.startsWith('zh')
 const grids = computed(() => Object.entries(home).map(([tag, h]) => [tag, [
-  { ...h.benchmark, href: site.value.base.replace(/[^/]+\/$/, ''), action: zh(tag) ? '访问' : 'Open', internal: true },
+  { ...h.benchmark, href: site.value.base.replace(/[^/]+\/$/, ''), action: zh(tag) ? '访问' : 'Open', outside: true },
   ...h.resources.map(r => ({ ...r, action: zh(tag) ? '访问' : 'Open' })),
   { title: 'LLM Docs', description: zh(tag) ? '面向 Agent 和模型的结构化知识入口。' : 'Structured knowledge entry points for agents and models.', href: withBase('/llms/index.html'), action: zh(tag) ? '打开文档' : 'Open docs', internal: true },
   { title: 'Changelog', description: zh(tag) ? '查看知识内容的版本变化与更新时间。' : 'Review knowledge versions and update history.', href: withBase('/changelog.html'), action: zh(tag) ? '查看更新' : 'View updates', internal: true },
@@ -25,7 +26,7 @@ const grids = computed(() => Object.entries(home).map(([tag, h]) => [tag, [
         <div class="context-home-resource-heading">
           <h3>{{ c.title }}</h3>
           <div class="context-home-resource-actions">
-            <a class="context-home-resource-action" :href="c.href" v-bind="c.internal ? {} : { target: '_blank', rel: 'noopener noreferrer' }">{{ c.action }}</a>
+            <a class="context-home-resource-action" :href="c.href" v-bind="c.outside ? { target: '_self' } : c.internal ? {} : { target: '_blank', rel: 'noopener noreferrer' }">{{ c.action }}</a>
           </div>
         </div>
         <p>{{ c.description }}</p>
