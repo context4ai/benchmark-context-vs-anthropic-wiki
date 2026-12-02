@@ -523,7 +523,6 @@ html[data-theme=dark],html[data-theme=dark] body{background:var(--bg);color:var(
 .vol-card.shared{grid-column:1 / -1;background:var(--soft)}.vol-card.awk{border-top:3px solid var(--c-awk)}.vol-card.ctx{border-top:3px solid var(--c-ctx)}
 .vol-title{font-size:11px;color:var(--muted);font-weight:600;margin-bottom:4px}.vol-main{font-size:15px;font-weight:650}.vol-main a{color:inherit}
 .vol-sub{margin-top:6px;font-size:12px;color:var(--muted)}.vol-sub code{font-size:11px}
-.vol-reads .comp-row{grid-template-columns:150px minmax(0,1fr) 70px}
 .scale-demo{--step:.45s;--idx:.6s;margin-top:8px}
 .scale-demo[data-scale="10"]{--idx:1.4s}.scale-demo[data-scale="100"]{--idx:2.6s}
 .scale-ctl{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:12px;font-size:12px;color:var(--muted)}
@@ -566,3 +565,16 @@ html[data-theme=dark],html[data-theme=dark] body{background:var(--bg);color:var(
 .scale-text{margin:18px 0 0;max-width:860px;font-size:14px;line-height:1.7}
 @media(prefers-reduced-motion:reduce){.scale-demo.run .qstep,.scale-demo.run .qfill{animation:none}.sb-seg,.sb-over{transition:none}}
 @media(max-width:900px){.qpath{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.qlabel{grid-column:1 / -1}.qpath-note{margin-left:0}.sb-chart{grid-template-columns:96px minmax(0,1fr) 70px}.vol-grid{grid-template-columns:1fr}}
+/* narrow screens: the query paths run top to bottom, the projection chart keeps a usable track, its reference labels move into a key */
+.sb-refs-key{display:none}
+@media(max-width:600px){
+  .qpath{grid-template-columns:1fr;gap:14px}
+  .qstep:not(:last-child)::after{right:auto;left:22px;top:100%;width:0;height:9px;border-top:0;border-left:1px solid #94a3b8}
+  .qstep:not(:last-child)::before{right:auto;left:18.5px;top:calc(100% + 6px);border:3.5px solid transparent;border-top:5px solid #94a3b8;border-bottom:0}
+  .sb-chart{grid-template-columns:72px minmax(0,1fr) 64px;column-gap:8px;margin-top:16px}
+  .sb-label{font-size:11px}.sb-val{font-size:11px}
+  .sb-refs i{top:-6px}.sb-refs span{display:none}
+  .sb-axis span:nth-child(2),.sb-axis span:nth-child(4),.sb-axis span:nth-child(6){display:none}
+  .sb-refs-key{display:flex;flex-direction:column;gap:4px;margin:10px 0 0;font-size:11px;color:var(--muted)}
+  .sb-refs-key span{display:inline-flex;align-items:center;gap:8px}.sb-refs-key i{width:0;height:12px;border-left:1px dashed var(--muted)}
+}
